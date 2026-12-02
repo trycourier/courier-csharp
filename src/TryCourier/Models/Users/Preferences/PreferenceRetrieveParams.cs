@@ -9,8 +9,8 @@ using TryCourier.Core;
 namespace TryCourier.Models.Users.Preferences;
 
 /// <summary>
-/// Returns a user's preference overrides with paging, one entry per subscription
-/// topic they have set a choice for.
+/// Returns every subscription topic for a user, with paging: the user's own choice
+/// where they have set one, and the topic's default otherwise.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that

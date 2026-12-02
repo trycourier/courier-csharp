@@ -138,7 +138,7 @@ public record class MessageListParams : ParamsBase
     }
 
     /// <summary>
-    /// A unique identifier representing the recipient associated with the requested profile.
+    /// The recipient's user id or email address. Matches either.
     /// </summary>
     public string? Recipient
     {

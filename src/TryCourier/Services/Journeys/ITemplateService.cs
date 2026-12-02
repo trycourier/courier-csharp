@@ -56,7 +56,8 @@ public interface ITemplateService
 
     /// <summary>
     /// Returns a journey's own notification template with its name, brand, subscription
-    /// topic, and content. Defaults to the published version.
+    /// topic, and content. Defaults to the published version. Pass `version: draft` for
+    /// a template that was never published.
     /// </summary>
     Task<JourneyTemplateGetResponse> Retrieve(
         TemplateRetrieveParams parameters,

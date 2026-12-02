@@ -10,7 +10,8 @@ namespace TryCourier.Models.Journeys.Templates;
 
 /// <summary>
 /// Returns a journey's own notification template with its name, brand, subscription
-/// topic, and content. Defaults to the published version.
+/// topic, and content. Defaults to the published version. Pass `version: draft`
+/// for a template that was never published.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
@@ -21,6 +22,28 @@ public record class TemplateRetrieveParams : ParamsBase
     public required string TemplateID { get; init; }
 
     public string? NotificationID { get; init; }
+
+    /// <summary>
+    /// Version to retrieve. One of "draft", "published", or a version string like
+    /// "v001". Defaults to "published", so a template that was never published needs "draft".
+    /// </summary>
+    public string? Version
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableClass<string>("version");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawQueryData.Set("version", value);
+        }
+    }
 
     public TemplateRetrieveParams() { }
 
