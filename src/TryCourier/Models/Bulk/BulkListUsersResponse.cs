@@ -182,6 +182,13 @@ public sealed record class Item : JsonModel
         }
     }
 
+    /// <summary>
+    /// Whether this user's message was handed to the send pipeline, not whether
+    /// it was delivered. PENDING: not processed yet. ENQUEUED: the message was created,
+    /// and this is final for the bulk record, so read delivery status from `GET
+    /// /messages/{message_id}` with the user's `messageId`. ERROR: the message couldn't
+    /// be created.
+    /// </summary>
     public required ApiEnum<string, Status> Status
     {
         get
@@ -269,6 +276,13 @@ class ItemFromRaw : IFromRawJson<Item>
 [JsonConverter(typeof(JsonModelConverter<IntersectionMember1, IntersectionMember1FromRaw>))]
 public sealed record class IntersectionMember1 : JsonModel
 {
+    /// <summary>
+    /// Whether this user's message was handed to the send pipeline, not whether
+    /// it was delivered. PENDING: not processed yet. ENQUEUED: the message was created,
+    /// and this is final for the bulk record, so read delivery status from `GET
+    /// /messages/{message_id}` with the user's `messageId`. ERROR: the message couldn't
+    /// be created.
+    /// </summary>
     public required ApiEnum<string, Status> Status
     {
         get
@@ -340,6 +354,12 @@ class IntersectionMember1FromRaw : IFromRawJson<IntersectionMember1>
         IntersectionMember1.FromRawUnchecked(rawData);
 }
 
+/// <summary>
+/// Whether this user's message was handed to the send pipeline, not whether it was
+/// delivered. PENDING: not processed yet. ENQUEUED: the message was created, and
+/// this is final for the bulk record, so read delivery status from `GET /messages/{message_id}`
+/// with the user's `messageId`. ERROR: the message couldn't be created.
+/// </summary>
 [JsonConverter(typeof(StatusConverter))]
 public enum Status
 {
