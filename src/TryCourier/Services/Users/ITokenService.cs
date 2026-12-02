@@ -87,8 +87,9 @@ public interface ITokenService
     );
 
     /// <summary>
-    /// Registers several device tokens for a user in one call, overwriting any stored
-    /// token with a matching value.
+    /// Replaces a user's device tokens with the list you send. Every stored token that
+    /// isn't in the list is deleted. To add or update one token and keep the rest, use
+    /// `PUT /users/{user_id}/tokens/{token}`.
     /// </summary>
     Task AddMultiple(
         TokenAddMultipleParams parameters,
@@ -98,7 +99,7 @@ public interface ITokenService
     /// <inheritdoc cref="AddMultiple(TokenAddMultipleParams, CancellationToken)"/>
     Task AddMultiple(
         string userID,
-        TokenAddMultipleParams? parameters = null,
+        TokenAddMultipleParams parameters,
         CancellationToken cancellationToken = default
     );
 
@@ -205,7 +206,7 @@ public interface ITokenServiceWithRawResponse
     /// <inheritdoc cref="AddMultiple(TokenAddMultipleParams, CancellationToken)"/>
     Task<HttpResponse> AddMultiple(
         string userID,
-        TokenAddMultipleParams? parameters = null,
+        TokenAddMultipleParams parameters,
         CancellationToken cancellationToken = default
     );
 

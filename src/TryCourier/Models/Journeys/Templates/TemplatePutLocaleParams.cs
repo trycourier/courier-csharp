@@ -3,6 +3,7 @@ using System.Collections.Frozen;
 using System.Collections.Generic;
 using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
+using System.Linq;
 using System.Net.Http;
 using System.Text;
 using System.Text.Json;
@@ -216,6 +217,16 @@ public record class TemplatePutLocaleParams : ParamsBase
     }
 }
 
+/// <summary>
+/// One element's translated fields. Send the element's `id` and only the fields
+/// its type localizes, never `type` or other structural fields, which the default
+/// content already sets. A text element localizes `content` and `elements`. An action
+/// localizes `content` and `href`. An image localizes `href` and `src`. A meta element
+/// localizes `title`. A channel localizes `elements` and `raw`. Quote and html elements
+/// localize `content`. Columns, column and list elements localize `elements`. A list
+/// item localizes `content` and `elements`. Group, divider, jsonnet, partial and
+/// comment elements can't be localized.
+/// </summary>
 [JsonConverter(typeof(JsonModelConverter<Element, ElementFromRaw>))]
 public sealed record class Element : JsonModel
 {
@@ -232,10 +243,157 @@ public sealed record class Element : JsonModel
         init { this._rawData.Set("id", value); }
     }
 
+    /// <summary>
+    /// Localized text.
+    /// </summary>
+    public string? Content
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("content");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("content", value);
+        }
+    }
+
+    /// <summary>
+    /// Localized child elements.
+    /// </summary>
+    public IReadOnlyList<IReadOnlyDictionary<string, JsonElement>>? Elements
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<
+                ImmutableArray<FrozenDictionary<string, JsonElement>>
+            >("elements");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set<ImmutableArray<FrozenDictionary<string, JsonElement>>?>(
+                "elements",
+                value == null
+                    ? null
+                    : ImmutableArray.ToImmutableArray(
+                        Enumerable.Select(
+                            value,
+                            (item) => FrozenDictionary.ToFrozenDictionary(item)
+                        )
+                    )
+            );
+        }
+    }
+
+    /// <summary>
+    /// Localized link.
+    /// </summary>
+    public string? Href
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("href");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("href", value);
+        }
+    }
+
+    /// <summary>
+    /// Localized raw channel content.
+    /// </summary>
+    public IReadOnlyDictionary<string, JsonElement>? Raw
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, JsonElement>>("raw");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set<FrozenDictionary<string, JsonElement>?>(
+                "raw",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// Localized image source.
+    /// </summary>
+    public string? Src
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("src");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("src", value);
+        }
+    }
+
+    /// <summary>
+    /// Localized title, for a meta element.
+    /// </summary>
+    public string? Title
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("title");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("title", value);
+        }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         _ = this.ID;
+        _ = this.Content;
+        _ = this.Elements;
+        _ = this.Href;
+        _ = this.Raw;
+        _ = this.Src;
+        _ = this.Title;
     }
 
     public Element() { }

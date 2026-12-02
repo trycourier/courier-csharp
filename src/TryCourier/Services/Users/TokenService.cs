@@ -126,12 +126,10 @@ public sealed class TokenService : ITokenService
     /// <inheritdoc/>
     public async Task AddMultiple(
         string userID,
-        TokenAddMultipleParams? parameters = null,
+        TokenAddMultipleParams parameters,
         CancellationToken cancellationToken = default
     )
     {
-        parameters ??= new();
-
         await this.AddMultiple(parameters with { UserID = userID }, cancellationToken)
             .ConfigureAwait(false);
     }
@@ -341,12 +339,10 @@ public sealed class TokenServiceWithRawResponse : ITokenServiceWithRawResponse
     /// <inheritdoc/>
     public Task<HttpResponse> AddMultiple(
         string userID,
-        TokenAddMultipleParams? parameters = null,
+        TokenAddMultipleParams parameters,
         CancellationToken cancellationToken = default
     )
     {
-        parameters ??= new();
-
         return this.AddMultiple(parameters with { UserID = userID }, cancellationToken);
     }
 

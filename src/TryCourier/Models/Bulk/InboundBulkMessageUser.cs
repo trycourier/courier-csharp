@@ -63,7 +63,8 @@ public sealed record class InboundBulkMessageUser : JsonModel
     }
 
     /// <summary>
-    /// User ID (legacy field, use profile or to.user_id instead)
+    /// The user's ID. With `message.event`, this is who the message goes to. With
+    /// `message.message`, the message goes to `to`.
     /// </summary>
     public string? Recipient
     {
@@ -76,9 +77,8 @@ public sealed record class InboundBulkMessageUser : JsonModel
     }
 
     /// <summary>
-    /// Optional recipient information. Note: For email provider routing, use  `profile.email`
-    /// instead of `to.email`. The `to` field is primarily used  for recipient identification
-    /// and data merging.
+    /// Who the message goes to with `message.message`. For email routing, put the
+    /// address in `profile.email`, not `to.email`.
     /// </summary>
     public UserRecipient? To
     {

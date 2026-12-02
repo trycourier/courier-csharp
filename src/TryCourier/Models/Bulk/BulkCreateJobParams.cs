@@ -10,13 +10,11 @@ using TryCourier.Core;
 namespace TryCourier.Models.Bulk;
 
 /// <summary>
-/// Creates a new bulk job for sending messages to multiple recipients.
-///
-/// <para>**Required**: `message.event` (event ID or notification ID)</para>
-///
-/// <para>**Optional (V2 format)**: `message.template` (notification ID) or `message.content`
-/// (Elemental content)  can be provided to override the notification associated
-/// with the event.</para>
+/// Creates a bulk job that sends one message to many users. `{"message": {"event":
+/// "..."}}` sends the template an event maps to, to each user's `recipient`. To
+/// send a send-style message to each user's `to` instead, add `message.message` with
+/// a `template` or `content`: the job then ignores `message.event`, which is still
+/// required. Add users with `POST /bulk/{job_id}`, then start the job with `POST /bulk/{job_id}/run`.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
@@ -31,9 +29,10 @@ public record class BulkCreateJobParams : ParamsBase
     }
 
     /// <summary>
-    /// Bulk message definition. Supports two formats: - V1 format: Requires `event`
-    /// field (event ID or notification ID) - V2 format: Optionally use `template`
-    /// (notification ID) or `content` (Elemental content) in addition to `event`
+    /// The message every user in the job gets. By default the job sends the template
+    /// that `event` maps to, to each user's `recipient`. Set `message` instead to
+    /// send a send-style message (a `template` or `content`) to each user's `to`.
+    /// `event` is still required then, but ignored.
     /// </summary>
     public required InboundBulkMessage Message
     {
