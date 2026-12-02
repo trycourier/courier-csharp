@@ -43,13 +43,12 @@ public interface IBulkService
     );
 
     /// <summary>
-    /// Creates a new bulk job for sending messages to multiple recipients.
-    ///
-    /// <para>**Required**: `message.event` (event ID or notification ID)</para>
-    ///
-    /// <para>**Optional (V2 format)**: `message.template` (notification ID) or
-    /// `message.content` (Elemental content)  can be provided to override the notification
-    /// associated with the event. </para>
+    /// Creates a bulk job that sends one message to many users. `{"message": {"event":
+    /// "..."}}` sends the template an event maps to, to each user's `recipient`. To
+    /// send a send-style message to each user's `to` instead, add `message.message`
+    /// with a `template` or `content`: the job then ignores `message.event`, which is
+    /// still required. Add users with `POST /bulk/{job_id}`, then start the job with
+    /// `POST /bulk/{job_id}/run`.
     /// </summary>
     Task<BulkCreateJobResponse> CreateJob(
         BulkCreateJobParams parameters,

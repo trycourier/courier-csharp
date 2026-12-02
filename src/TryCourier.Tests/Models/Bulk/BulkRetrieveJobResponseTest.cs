@@ -35,6 +35,86 @@ public class BulkRetrieveJobResponseTest : TestBase
                             }
                         },
                     },
+                    Message = new()
+                    {
+                        BrandID = "brand_id",
+                        Channels = new Dictionary<string, Channel>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    BrandID = "brand_id",
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Providers = ["string"],
+                                    RoutingMethod = RoutingMethod.All,
+                                    Timeouts = new() { Channel = 0, Provider = 0 },
+                                }
+                            },
+                        },
+                        Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                        Data = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Metadata = new()
+                        {
+                            Event = "event",
+                            Tags = ["string"],
+                            TraceID = "trace_id",
+                            Utm = new()
+                            {
+                                Campaign = "campaign",
+                                Content = "content",
+                                Medium = "medium",
+                                Source = "source",
+                                Term = "term",
+                            },
+                        },
+                        Providers = new Dictionary<string, MessageProvidersType>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Timeouts = 0,
+                                }
+                            },
+                        },
+                        Routing = new() { Channels = ["string"], Method = Method.All },
+                        Template = "template",
+                    },
                     Override = new Dictionary<string, JsonElement>()
                     {
                         { "foo", JsonSerializer.SerializeToElement("bar") },
@@ -68,6 +148,86 @@ public class BulkRetrieveJobResponseTest : TestBase
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         }
                     },
+                },
+                Message = new()
+                {
+                    BrandID = "brand_id",
+                    Channels = new Dictionary<string, Channel>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                BrandID = "brand_id",
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Providers = ["string"],
+                                RoutingMethod = RoutingMethod.All,
+                                Timeouts = new() { Channel = 0, Provider = 0 },
+                            }
+                        },
+                    },
+                    Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                    Data = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Metadata = new()
+                    {
+                        Event = "event",
+                        Tags = ["string"],
+                        TraceID = "trace_id",
+                        Utm = new()
+                        {
+                            Campaign = "campaign",
+                            Content = "content",
+                            Medium = "medium",
+                            Source = "source",
+                            Term = "term",
+                        },
+                    },
+                    Providers = new Dictionary<string, MessageProvidersType>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Timeouts = 0,
+                            }
+                        },
+                    },
+                    Routing = new() { Channels = ["string"], Method = Method.All },
+                    Template = "template",
                 },
                 Override = new Dictionary<string, JsonElement>()
                 {
@@ -109,6 +269,86 @@ public class BulkRetrieveJobResponseTest : TestBase
                                 { "foo", JsonSerializer.SerializeToElement("bar") },
                             }
                         },
+                    },
+                    Message = new()
+                    {
+                        BrandID = "brand_id",
+                        Channels = new Dictionary<string, Channel>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    BrandID = "brand_id",
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Providers = ["string"],
+                                    RoutingMethod = RoutingMethod.All,
+                                    Timeouts = new() { Channel = 0, Provider = 0 },
+                                }
+                            },
+                        },
+                        Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                        Data = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Metadata = new()
+                        {
+                            Event = "event",
+                            Tags = ["string"],
+                            TraceID = "trace_id",
+                            Utm = new()
+                            {
+                                Campaign = "campaign",
+                                Content = "content",
+                                Medium = "medium",
+                                Source = "source",
+                                Term = "term",
+                            },
+                        },
+                        Providers = new Dictionary<string, MessageProvidersType>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Timeouts = 0,
+                                }
+                            },
+                        },
+                        Routing = new() { Channels = ["string"], Method = Method.All },
+                        Template = "template",
                     },
                     Override = new Dictionary<string, JsonElement>()
                     {
@@ -158,6 +398,86 @@ public class BulkRetrieveJobResponseTest : TestBase
                             }
                         },
                     },
+                    Message = new()
+                    {
+                        BrandID = "brand_id",
+                        Channels = new Dictionary<string, Channel>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    BrandID = "brand_id",
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Providers = ["string"],
+                                    RoutingMethod = RoutingMethod.All,
+                                    Timeouts = new() { Channel = 0, Provider = 0 },
+                                }
+                            },
+                        },
+                        Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                        Data = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Metadata = new()
+                        {
+                            Event = "event",
+                            Tags = ["string"],
+                            TraceID = "trace_id",
+                            Utm = new()
+                            {
+                                Campaign = "campaign",
+                                Content = "content",
+                                Medium = "medium",
+                                Source = "source",
+                                Term = "term",
+                            },
+                        },
+                        Providers = new Dictionary<string, MessageProvidersType>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Timeouts = 0,
+                                }
+                            },
+                        },
+                        Routing = new() { Channels = ["string"], Method = Method.All },
+                        Template = "template",
+                    },
                     Override = new Dictionary<string, JsonElement>()
                     {
                         { "foo", JsonSerializer.SerializeToElement("bar") },
@@ -198,6 +518,86 @@ public class BulkRetrieveJobResponseTest : TestBase
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         }
                     },
+                },
+                Message = new()
+                {
+                    BrandID = "brand_id",
+                    Channels = new Dictionary<string, Channel>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                BrandID = "brand_id",
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Providers = ["string"],
+                                RoutingMethod = RoutingMethod.All,
+                                Timeouts = new() { Channel = 0, Provider = 0 },
+                            }
+                        },
+                    },
+                    Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                    Data = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Metadata = new()
+                    {
+                        Event = "event",
+                        Tags = ["string"],
+                        TraceID = "trace_id",
+                        Utm = new()
+                        {
+                            Campaign = "campaign",
+                            Content = "content",
+                            Medium = "medium",
+                            Source = "source",
+                            Term = "term",
+                        },
+                    },
+                    Providers = new Dictionary<string, MessageProvidersType>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Timeouts = 0,
+                            }
+                        },
+                    },
+                    Routing = new() { Channels = ["string"], Method = Method.All },
+                    Template = "template",
                 },
                 Override = new Dictionary<string, JsonElement>()
                 {
@@ -240,6 +640,86 @@ public class BulkRetrieveJobResponseTest : TestBase
                             }
                         },
                     },
+                    Message = new()
+                    {
+                        BrandID = "brand_id",
+                        Channels = new Dictionary<string, Channel>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    BrandID = "brand_id",
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Providers = ["string"],
+                                    RoutingMethod = RoutingMethod.All,
+                                    Timeouts = new() { Channel = 0, Provider = 0 },
+                                }
+                            },
+                        },
+                        Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                        Data = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Metadata = new()
+                        {
+                            Event = "event",
+                            Tags = ["string"],
+                            TraceID = "trace_id",
+                            Utm = new()
+                            {
+                                Campaign = "campaign",
+                                Content = "content",
+                                Medium = "medium",
+                                Source = "source",
+                                Term = "term",
+                            },
+                        },
+                        Providers = new Dictionary<string, MessageProvidersType>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Timeouts = 0,
+                                }
+                            },
+                        },
+                        Routing = new() { Channels = ["string"], Method = Method.All },
+                        Template = "template",
+                    },
                     Override = new Dictionary<string, JsonElement>()
                     {
                         { "foo", JsonSerializer.SerializeToElement("bar") },
@@ -281,6 +761,86 @@ public class BulkRetrieveJobResponseTest : TestBase
                                 { "foo", JsonSerializer.SerializeToElement("bar") },
                             }
                         },
+                    },
+                    Message = new()
+                    {
+                        BrandID = "brand_id",
+                        Channels = new Dictionary<string, Channel>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    BrandID = "brand_id",
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Providers = ["string"],
+                                    RoutingMethod = RoutingMethod.All,
+                                    Timeouts = new() { Channel = 0, Provider = 0 },
+                                }
+                            },
+                        },
+                        Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                        Data = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Metadata = new()
+                        {
+                            Event = "event",
+                            Tags = ["string"],
+                            TraceID = "trace_id",
+                            Utm = new()
+                            {
+                                Campaign = "campaign",
+                                Content = "content",
+                                Medium = "medium",
+                                Source = "source",
+                                Term = "term",
+                            },
+                        },
+                        Providers = new Dictionary<string, MessageProvidersType>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    If = "if",
+                                    Metadata = new()
+                                    {
+                                        Utm = new()
+                                        {
+                                            Campaign = "campaign",
+                                            Content = "content",
+                                            Medium = "medium",
+                                            Source = "source",
+                                            Term = "term",
+                                        },
+                                    },
+                                    Override = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Timeouts = 0,
+                                }
+                            },
+                        },
+                        Routing = new() { Channels = ["string"], Method = Method.All },
+                        Template = "template",
                     },
                     Override = new Dictionary<string, JsonElement>()
                     {
@@ -327,6 +887,86 @@ public class JobTest : TestBase
                         }
                     },
                 },
+                Message = new()
+                {
+                    BrandID = "brand_id",
+                    Channels = new Dictionary<string, Channel>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                BrandID = "brand_id",
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Providers = ["string"],
+                                RoutingMethod = RoutingMethod.All,
+                                Timeouts = new() { Channel = 0, Provider = 0 },
+                            }
+                        },
+                    },
+                    Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                    Data = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Metadata = new()
+                    {
+                        Event = "event",
+                        Tags = ["string"],
+                        TraceID = "trace_id",
+                        Utm = new()
+                        {
+                            Campaign = "campaign",
+                            Content = "content",
+                            Medium = "medium",
+                            Source = "source",
+                            Term = "term",
+                        },
+                    },
+                    Providers = new Dictionary<string, MessageProvidersType>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Timeouts = 0,
+                            }
+                        },
+                    },
+                    Routing = new() { Channels = ["string"], Method = Method.All },
+                    Template = "template",
+                },
                 Override = new Dictionary<string, JsonElement>()
                 {
                     { "foo", JsonSerializer.SerializeToElement("bar") },
@@ -357,6 +997,86 @@ public class JobTest : TestBase
                         { "foo", JsonSerializer.SerializeToElement("bar") },
                     }
                 },
+            },
+            Message = new()
+            {
+                BrandID = "brand_id",
+                Channels = new Dictionary<string, Channel>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            BrandID = "brand_id",
+                            If = "if",
+                            Metadata = new()
+                            {
+                                Utm = new()
+                                {
+                                    Campaign = "campaign",
+                                    Content = "content",
+                                    Medium = "medium",
+                                    Source = "source",
+                                    Term = "term",
+                                },
+                            },
+                            Override = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Providers = ["string"],
+                            RoutingMethod = RoutingMethod.All,
+                            Timeouts = new() { Channel = 0, Provider = 0 },
+                        }
+                    },
+                },
+                Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                Data = new Dictionary<string, JsonElement>()
+                {
+                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                },
+                Metadata = new()
+                {
+                    Event = "event",
+                    Tags = ["string"],
+                    TraceID = "trace_id",
+                    Utm = new()
+                    {
+                        Campaign = "campaign",
+                        Content = "content",
+                        Medium = "medium",
+                        Source = "source",
+                        Term = "term",
+                    },
+                },
+                Providers = new Dictionary<string, MessageProvidersType>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            If = "if",
+                            Metadata = new()
+                            {
+                                Utm = new()
+                                {
+                                    Campaign = "campaign",
+                                    Content = "content",
+                                    Medium = "medium",
+                                    Source = "source",
+                                    Term = "term",
+                                },
+                            },
+                            Override = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Timeouts = 0,
+                        }
+                    },
+                },
+                Routing = new() { Channels = ["string"], Method = Method.All },
+                Template = "template",
             },
             Override = new Dictionary<string, JsonElement>()
             {
@@ -400,6 +1120,86 @@ public class JobTest : TestBase
                         }
                     },
                 },
+                Message = new()
+                {
+                    BrandID = "brand_id",
+                    Channels = new Dictionary<string, Channel>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                BrandID = "brand_id",
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Providers = ["string"],
+                                RoutingMethod = RoutingMethod.All,
+                                Timeouts = new() { Channel = 0, Provider = 0 },
+                            }
+                        },
+                    },
+                    Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                    Data = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Metadata = new()
+                    {
+                        Event = "event",
+                        Tags = ["string"],
+                        TraceID = "trace_id",
+                        Utm = new()
+                        {
+                            Campaign = "campaign",
+                            Content = "content",
+                            Medium = "medium",
+                            Source = "source",
+                            Term = "term",
+                        },
+                    },
+                    Providers = new Dictionary<string, MessageProvidersType>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Timeouts = 0,
+                            }
+                        },
+                    },
+                    Routing = new() { Channels = ["string"], Method = Method.All },
+                    Template = "template",
+                },
                 Override = new Dictionary<string, JsonElement>()
                 {
                     { "foo", JsonSerializer.SerializeToElement("bar") },
@@ -442,6 +1242,86 @@ public class JobTest : TestBase
                         }
                     },
                 },
+                Message = new()
+                {
+                    BrandID = "brand_id",
+                    Channels = new Dictionary<string, Channel>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                BrandID = "brand_id",
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Providers = ["string"],
+                                RoutingMethod = RoutingMethod.All,
+                                Timeouts = new() { Channel = 0, Provider = 0 },
+                            }
+                        },
+                    },
+                    Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                    Data = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Metadata = new()
+                    {
+                        Event = "event",
+                        Tags = ["string"],
+                        TraceID = "trace_id",
+                        Utm = new()
+                        {
+                            Campaign = "campaign",
+                            Content = "content",
+                            Medium = "medium",
+                            Source = "source",
+                            Term = "term",
+                        },
+                    },
+                    Providers = new Dictionary<string, MessageProvidersType>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Timeouts = 0,
+                            }
+                        },
+                    },
+                    Routing = new() { Channels = ["string"], Method = Method.All },
+                    Template = "template",
+                },
                 Override = new Dictionary<string, JsonElement>()
                 {
                     { "foo", JsonSerializer.SerializeToElement("bar") },
@@ -476,6 +1356,86 @@ public class JobTest : TestBase
                         { "foo", JsonSerializer.SerializeToElement("bar") },
                     }
                 },
+            },
+            Message = new()
+            {
+                BrandID = "brand_id",
+                Channels = new Dictionary<string, Channel>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            BrandID = "brand_id",
+                            If = "if",
+                            Metadata = new()
+                            {
+                                Utm = new()
+                                {
+                                    Campaign = "campaign",
+                                    Content = "content",
+                                    Medium = "medium",
+                                    Source = "source",
+                                    Term = "term",
+                                },
+                            },
+                            Override = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Providers = ["string"],
+                            RoutingMethod = RoutingMethod.All,
+                            Timeouts = new() { Channel = 0, Provider = 0 },
+                        }
+                    },
+                },
+                Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                Data = new Dictionary<string, JsonElement>()
+                {
+                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                },
+                Metadata = new()
+                {
+                    Event = "event",
+                    Tags = ["string"],
+                    TraceID = "trace_id",
+                    Utm = new()
+                    {
+                        Campaign = "campaign",
+                        Content = "content",
+                        Medium = "medium",
+                        Source = "source",
+                        Term = "term",
+                    },
+                },
+                Providers = new Dictionary<string, MessageProvidersType>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            If = "if",
+                            Metadata = new()
+                            {
+                                Utm = new()
+                                {
+                                    Campaign = "campaign",
+                                    Content = "content",
+                                    Medium = "medium",
+                                    Source = "source",
+                                    Term = "term",
+                                },
+                            },
+                            Override = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Timeouts = 0,
+                        }
+                    },
+                },
+                Routing = new() { Channels = ["string"], Method = Method.All },
+                Template = "template",
             },
             Override = new Dictionary<string, JsonElement>()
             {
@@ -519,6 +1479,86 @@ public class JobTest : TestBase
                         }
                     },
                 },
+                Message = new()
+                {
+                    BrandID = "brand_id",
+                    Channels = new Dictionary<string, Channel>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                BrandID = "brand_id",
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Providers = ["string"],
+                                RoutingMethod = RoutingMethod.All,
+                                Timeouts = new() { Channel = 0, Provider = 0 },
+                            }
+                        },
+                    },
+                    Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                    Data = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Metadata = new()
+                    {
+                        Event = "event",
+                        Tags = ["string"],
+                        TraceID = "trace_id",
+                        Utm = new()
+                        {
+                            Campaign = "campaign",
+                            Content = "content",
+                            Medium = "medium",
+                            Source = "source",
+                            Term = "term",
+                        },
+                    },
+                    Providers = new Dictionary<string, MessageProvidersType>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Timeouts = 0,
+                            }
+                        },
+                    },
+                    Routing = new() { Channels = ["string"], Method = Method.All },
+                    Template = "template",
+                },
                 Override = new Dictionary<string, JsonElement>()
                 {
                     { "foo", JsonSerializer.SerializeToElement("bar") },
@@ -557,6 +1597,86 @@ public class JobTest : TestBase
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         }
                     },
+                },
+                Message = new()
+                {
+                    BrandID = "brand_id",
+                    Channels = new Dictionary<string, Channel>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                BrandID = "brand_id",
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Providers = ["string"],
+                                RoutingMethod = RoutingMethod.All,
+                                Timeouts = new() { Channel = 0, Provider = 0 },
+                            }
+                        },
+                    },
+                    Content = new ElementalContentSugar() { Body = "body", Title = "title" },
+                    Data = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Metadata = new()
+                    {
+                        Event = "event",
+                        Tags = ["string"],
+                        TraceID = "trace_id",
+                        Utm = new()
+                        {
+                            Campaign = "campaign",
+                            Content = "content",
+                            Medium = "medium",
+                            Source = "source",
+                            Term = "term",
+                        },
+                    },
+                    Providers = new Dictionary<string, MessageProvidersType>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                If = "if",
+                                Metadata = new()
+                                {
+                                    Utm = new()
+                                    {
+                                        Campaign = "campaign",
+                                        Content = "content",
+                                        Medium = "medium",
+                                        Source = "source",
+                                        Term = "term",
+                                    },
+                                },
+                                Override = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Timeouts = 0,
+                            }
+                        },
+                    },
+                    Routing = new() { Channels = ["string"], Method = Method.All },
+                    Template = "template",
                 },
                 Override = new Dictionary<string, JsonElement>()
                 {

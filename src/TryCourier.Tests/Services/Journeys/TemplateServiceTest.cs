@@ -213,7 +213,47 @@ public class TemplateServiceTest : TestBase
             {
                 TemplateID = "x",
                 NotificationID = "x",
-                Elements = [new("elem_1"), new("elem_2")],
+                Elements =
+                [
+                    new()
+                    {
+                        ID = "elem_1",
+                        Content = "Hola {{data.name}}.",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    },
+                    new()
+                    {
+                        ID = "elem_2",
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "Bienvenido!",
+                    },
+                ],
             },
             TestContext.Current.CancellationToken
         );

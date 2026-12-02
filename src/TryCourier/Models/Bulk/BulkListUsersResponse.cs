@@ -151,7 +151,8 @@ public sealed record class Item : JsonModel
     }
 
     /// <summary>
-    /// User ID (legacy field, use profile or to.user_id instead)
+    /// The user's ID. With `message.event`, this is who the message goes to. With
+    /// `message.message`, the message goes to `to`.
     /// </summary>
     public string? Recipient
     {

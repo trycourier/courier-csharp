@@ -1,3 +1,4 @@
+using System.Text.Json;
 using System.Threading.Tasks;
 using TryCourier.Models.Users.Tokens;
 
@@ -64,7 +65,35 @@ public class TokenServiceTest : TestBase
     {
         await this.client.Users.Tokens.AddMultiple(
             "user_id",
-            new(),
+            new()
+            {
+                Tokens =
+                [
+                    new()
+                    {
+                        Token = "token",
+                        ProviderKey = UserTokenProviderKey.FirebaseFcm,
+                        Device = new()
+                        {
+                            AdID = "ad_id",
+                            AppID = "app_id",
+                            DeviceID = "device_id",
+                            Manufacturer = "manufacturer",
+                            Model = "model",
+                            Platform = "platform",
+                        },
+                        ExpiryDate = "string",
+                        Properties = JsonSerializer.Deserialize<JsonElement>("{}"),
+                        Tracking = new()
+                        {
+                            IP = "ip",
+                            Lat = "lat",
+                            Long = "long",
+                            OsVersion = "os_version",
+                        },
+                    },
+                ],
+            },
             TestContext.Current.CancellationToken
         );
     }
