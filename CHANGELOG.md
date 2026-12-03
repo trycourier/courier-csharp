@@ -1,5 +1,17 @@
 # Changelog
 
+## [8.4.3](https://github.com/trycourier/courier-csharp/compare/v8.4.2...v8.4.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **api:** metrics take lookback or start/end, not both, and lookback has no default ([#162](https://github.com/trycourier/courier-csharp/issues/162)) ([706181d](https://github.com/trycourier/courier-csharp/commit/706181daf25e576c1ef65f8b3872bd036f79d2b1))
+
+
+### Chores
+
+* **api:** regenerate SDK ([#160](https://github.com/trycourier/courier-csharp/issues/160)) ([2b45206](https://github.com/trycourier/courier-csharp/commit/2b45206ce6fcb142fcfdeeb8d04c5f3e73a6024f))
+
 ## [8.4.2](https://github.com/trycourier/courier-csharp/compare/v8.4.1...v8.4.2) (2026-12-03)
 
 
