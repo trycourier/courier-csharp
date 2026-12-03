@@ -30,7 +30,7 @@ public record class NotificationPutContentParams : ParamsBase
     public string? ID { get; init; }
 
     /// <summary>
-    /// Elemental content payload. The server defaults `version` when omitted.
+    /// Elemental content payload. It replaces the template's draft content.
     /// </summary>
     public required Content Content
     {
@@ -187,7 +187,7 @@ public record class NotificationPutContentParams : ParamsBase
 }
 
 /// <summary>
-/// Elemental content payload. The server defaults `version` when omitted.
+/// Elemental content payload. It replaces the template's draft content.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<Content, ContentFromRaw>))]
 public sealed record class Content : JsonModel
@@ -209,25 +209,16 @@ public sealed record class Content : JsonModel
     }
 
     /// <summary>
-    /// Content version identifier (e.g., `2022-01-01`). Optional; server defaults
-    /// when omitted.
+    /// The Elemental content version. Use `2022-01-01`. A request without it is rejected.
     /// </summary>
-    public string? Version
+    public required string Version
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("version");
+            return this._rawData.GetNotNullClass<string>("version");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("version", value);
-        }
+        init { this._rawData.Set("version", value); }
     }
 
     /// <inheritdoc/>
@@ -265,13 +256,6 @@ public sealed record class Content : JsonModel
     public static Content FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-
-    [SetsRequiredMembers]
-    public Content(IReadOnlyList<ElementalNode> elements)
-        : this()
-    {
-        this.Elements = elements;
     }
 }
 
