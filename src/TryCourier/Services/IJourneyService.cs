@@ -128,7 +128,8 @@ public interface IJourneyService
 
     /// <summary>
     /// Publishes a journey's current draft as a new version, making it live for new
-    /// runs. Pass a version instead to roll back to an earlier one.
+    /// runs. Pass a version instead to roll back to an earlier one. A rollback also
+    /// replaces the draft with that version, so unpublished changes are lost.
     /// </summary>
     Task<JourneyResponse> Publish(
         JourneyPublishParams parameters,
@@ -144,7 +145,9 @@ public interface IJourneyService
 
     /// <summary>
     /// Replaces a journey's working draft, leaving the published version live until you
-    /// publish. Reach for this when editing a journey already running.
+    /// publish. Reach for this when editing a journey already running. Start from the
+    /// draft (`GET /journeys/{templateId}?version=draft`), not the published version,
+    /// or unpublished changes are lost.
     /// </summary>
     Task<JourneyResponse> Replace(
         JourneyReplaceParams parameters,

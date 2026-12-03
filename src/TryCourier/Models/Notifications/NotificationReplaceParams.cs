@@ -13,7 +13,9 @@ namespace TryCourier.Models.Notifications;
 
 /// <summary>
 /// Replaces a notification template in full, so send every field rather than only
-/// the ones you want changed. Publish separately to make it live.
+/// the ones you want changed. Publish separately to make it live. To edit, start
+/// from the draft (`GET /notifications/{id}?version=draft`), not the published version,
+/// or unpublished changes are lost.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that

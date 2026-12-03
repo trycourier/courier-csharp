@@ -11,7 +11,9 @@ namespace TryCourier.Models.Notifications;
 
 /// <summary>
 /// Publish a notification template. Publishes the current draft by default. Pass
-/// a version in the request body to publish a specific historical version.
+/// a version in the request body to publish a specific historical version. Publishing
+/// a historical version also replaces the draft with it, so unpublished changes
+/// are lost.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that

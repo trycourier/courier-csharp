@@ -65,7 +65,7 @@ public sealed record class BaseTemplateTenantAssociation : JsonModel
     }
 
     /// <summary>
-    /// The version of the template
+    /// The version of the template: "v" followed by an ISO 8601 timestamp (e.g., "v2026-11-20T15:04:05.123Z").
     /// </summary>
     public required string Version
     {

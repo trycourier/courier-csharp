@@ -31,8 +31,8 @@ public interface IVersionService
     IVersionService WithOptions(Func<ClientOptions, ClientOptions> modifier);
 
     /// <summary>
-    /// Returns one version of a tenant template, addressed by version number or by
-    /// latest, with its content and publish timestamp.
+    /// Returns one version of a tenant template, addressed by its version string or by
+    /// `latest` or `published`, with its content and publish timestamp.
     /// </summary>
     Task<BaseTemplateTenantAssociation> Retrieve(
         VersionRetrieveParams parameters,
