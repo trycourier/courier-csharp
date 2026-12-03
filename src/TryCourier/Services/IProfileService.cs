@@ -49,8 +49,10 @@ public interface IProfileService
     );
 
     /// <summary>
-    /// Returns a user's stored profile and preferences, including the email address,
-    /// phone number, and push tokens Courier can reach them on.
+    /// Returns a user's stored profile, including the email address, phone number, and
+    /// push tokens Courier can reach them on. `preferences` holds the legacy
+    /// per-notification and per-category preferences, which sends still apply. For
+    /// subscription topic preferences, use `GET /users/{user_id}/preferences`.
     /// </summary>
     Task<ProfileRetrieveResponse> Retrieve(
         ProfileRetrieveParams parameters,
@@ -92,7 +94,9 @@ public interface IProfileService
 
     /// <summary>
     /// Overwrites a user profile in full, removing any key absent from the request
-    /// body. Use the patch endpoint when changing a single field.
+    /// body. Use the patch endpoint when changing a single field. The legacy
+    /// `preferences` are kept apart from `profile` on the user's record, so a replace
+    /// leaves them unchanged.
     /// </summary>
     Task<ProfileReplaceResponse> Replace(
         ProfileReplaceParams parameters,
