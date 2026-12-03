@@ -1,5 +1,19 @@
 # Changelog
 
+## [8.4.2](https://github.com/trycourier/courier-csharp/compare/v8.4.1...v8.4.2) (2026-12-03)
+
+
+### Chores
+
+* **api:** regenerate SDK ([#155](https://github.com/trycourier/courier-csharp/issues/155)) ([13d6c9e](https://github.com/trycourier/courier-csharp/commit/13d6c9edc17d8819766c4cf034538c05d7227d0c))
+
+
+### Documentation
+
+* **api:** say profile preferences are the legacy store and a replace keeps them [C-22760] ([#158](https://github.com/trycourier/courier-csharp/issues/158)) ([d980455](https://github.com/trycourier/courier-csharp/commit/d980455c5cd3b1f555b2d514ddb1babcb321012b))
+* **api:** say replaces start from the draft and rollbacks replace it; real tenant template versions [C-22756] ([#157](https://github.com/trycourier/courier-csharp/issues/157)) ([c25dbe8](https://github.com/trycourier/courier-csharp/commit/c25dbe8fcd3e720f30f71cfb63c58c5c8bb4843a))
+* **api:** say template name and tags aren't versioned, and tenant template reads report v0 [C-22756] ([#159](https://github.com/trycourier/courier-csharp/issues/159)) ([033776b](https://github.com/trycourier/courier-csharp/commit/033776b39aa9ef82a5c8485f2e37d2afde1f087c))
+
 ## [8.4.1](https://github.com/trycourier/courier-csharp/compare/v8.4.0...v8.4.1) (2026-12-03)
 
 
