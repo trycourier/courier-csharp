@@ -1,5 +1,24 @@
 # Changelog
 
+## [8.4.0](https://github.com/trycourier/courier-csharp/compare/v8.3.0...v8.4.0) (2026-12-03)
+
+
+### Features
+
+* **api:** journey template versions, optional recipient _type, accurate descriptions ([#151](https://github.com/trycourier/courier-csharp/issues/151)) ([21d3b68](https://github.com/trycourier/courier-csharp/commit/21d3b6885d21b31b2c2f7a5ba9add3f12e1ca748))
+
+
+### Bug Fixes
+
+* **api:** content replace requires version ([#152](https://github.com/trycourier/courier-csharp/issues/152)) ([e3f8968](https://github.com/trycourier/courier-csharp/commit/e3f8968aafac6cd4f33979d070f9acfff4304ae4))
+* **api:** correct request shapes the MCP end-to-end run found ([#150](https://github.com/trycourier/courier-csharp/issues/150)) ([287a31d](https://github.com/trycourier/courier-csharp/commit/287a31dd73039ec120af1c385fd40d6e91427b3f))
+* **api:** say what deleting a provider does to routing strategies ([#286](https://github.com/trycourier/courier-csharp/issues/286)) ([#149](https://github.com/trycourier/courier-csharp/issues/149)) ([b9c92dd](https://github.com/trycourier/courier-csharp/commit/b9c92dda9d0a8d41327335308fae6c2a76ca5c0b))
+
+
+### Chores
+
+* **api:** regenerate SDK ([#147](https://github.com/trycourier/courier-csharp/issues/147)) ([b7edcfa](https://github.com/trycourier/courier-csharp/commit/b7edcfa9fdc4add5d25ab961fa3b2f429fb6a600))
+
 ## [8.3.0](https://github.com/trycourier/courier-csharp/compare/v8.2.0...v8.3.0) (2026-11-24)
 
 
