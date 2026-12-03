@@ -17,7 +17,7 @@ namespace TryCourier.Models.Notifications;
 public sealed record class NotificationContentPutRequest : JsonModel
 {
     /// <summary>
-    /// Elemental content payload. The server defaults `version` when omitted.
+    /// Elemental content payload. It replaces the template's draft content.
     /// </summary>
     public required NotificationContentPutRequestContent Content
     {
@@ -107,7 +107,7 @@ class NotificationContentPutRequestFromRaw : IFromRawJson<NotificationContentPut
 }
 
 /// <summary>
-/// Elemental content payload. The server defaults `version` when omitted.
+/// Elemental content payload. It replaces the template's draft content.
 /// </summary>
 [JsonConverter(
     typeof(JsonModelConverter<
@@ -134,25 +134,16 @@ public sealed record class NotificationContentPutRequestContent : JsonModel
     }
 
     /// <summary>
-    /// Content version identifier (e.g., `2022-01-01`). Optional; server defaults
-    /// when omitted.
+    /// The Elemental content version. Use `2022-01-01`. A request without it is rejected.
     /// </summary>
-    public string? Version
+    public required string Version
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("version");
+            return this._rawData.GetNotNullClass<string>("version");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("version", value);
-        }
+        init { this._rawData.Set("version", value); }
     }
 
     /// <inheritdoc/>
@@ -194,13 +185,6 @@ public sealed record class NotificationContentPutRequestContent : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-
-    [SetsRequiredMembers]
-    public NotificationContentPutRequestContent(IReadOnlyList<ElementalNode> elements)
-        : this()
-    {
-        this.Elements = elements;
     }
 }
 
