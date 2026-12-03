@@ -112,7 +112,7 @@ public interface IJourneyService
 
     /// <summary>
     /// Lists a journey's published versions, most recent first, so you have a version
-    /// id to roll back to. Paged by cursor.
+    /// id to roll back to. Every version comes back in one page.
     /// </summary>
     Task<JourneyVersionsListResponse> ListVersions(
         JourneyListVersionsParams parameters,

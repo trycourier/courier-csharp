@@ -13,6 +13,10 @@ namespace TryCourier.Models.Journeys;
 [JsonConverter(typeof(JsonModelConverter<JourneyVersionItem, JourneyVersionItemFromRaw>))]
 public sealed record class JourneyVersionItem : JsonModel
 {
+    /// <summary>
+    /// When the journey was created, in epoch milliseconds. It's the same on every
+    /// version, so use `published` for when this version went live.
+    /// </summary>
     public required long? Created
     {
         get
@@ -43,6 +47,9 @@ public sealed record class JourneyVersionItem : JsonModel
         init { this._rawData.Set("name", value); }
     }
 
+    /// <summary>
+    /// When this version was published, in epoch milliseconds.
+    /// </summary>
     public required long? Published
     {
         get
@@ -53,6 +60,9 @@ public sealed record class JourneyVersionItem : JsonModel
         init { this._rawData.Set("published", value); }
     }
 
+    /// <summary>
+    /// The version id, such as `v2`. Pass it to publish to roll back to this version.
+    /// </summary>
     public required string Version
     {
         get
