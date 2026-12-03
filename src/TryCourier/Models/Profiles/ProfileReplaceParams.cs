@@ -11,7 +11,8 @@ namespace TryCourier.Models.Profiles;
 
 /// <summary>
 /// Overwrites a user profile in full, removing any key absent from the request body.
-/// Use the patch endpoint when changing a single field.
+/// Use the patch endpoint when changing a single field. The legacy `preferences`
+/// are kept apart from `profile` on the user's record, so a replace leaves them unchanged.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
