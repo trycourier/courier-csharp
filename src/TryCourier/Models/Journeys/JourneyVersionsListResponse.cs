@@ -9,7 +9,7 @@ using TryCourier.Core;
 namespace TryCourier.Models.Journeys;
 
 /// <summary>
-/// Paged list of published journey versions, most recent first.
+/// A journey's published versions, most recent first, all in one page.
 /// </summary>
 [JsonConverter(
     typeof(JsonModelConverter<JourneyVersionsListResponse, JourneyVersionsListResponseFromRaw>)
