@@ -9,8 +9,8 @@ using TryCourier.Core;
 namespace TryCourier.Models.Tenants.Templates.Versions;
 
 /// <summary>
-/// Returns one version of a tenant template, addressed by version number or by latest,
-/// with its content and publish timestamp.
+/// Returns one version of a tenant template, addressed by its version string or by
+/// `latest` or `published`, with its content and publish timestamp.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that

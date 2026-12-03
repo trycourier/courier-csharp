@@ -11,7 +11,8 @@ namespace TryCourier.Models.Journeys;
 
 /// <summary>
 /// Publishes a journey's current draft as a new version, making it live for new
-/// runs. Pass a version instead to roll back to an earlier one.
+/// runs. Pass a version instead to roll back to an earlier one. A rollback also replaces
+/// the draft with that version, so unpublished changes are lost.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that

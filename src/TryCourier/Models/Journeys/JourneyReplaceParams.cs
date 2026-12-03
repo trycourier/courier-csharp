@@ -12,7 +12,9 @@ namespace TryCourier.Models.Journeys;
 
 /// <summary>
 /// Replaces a journey's working draft, leaving the published version live until you
-/// publish. Reach for this when editing a journey already running.
+/// publish. Reach for this when editing a journey already running. Start from the
+/// draft (`GET /journeys/{templateId}?version=draft`), not the published version,
+/// or unpublished changes are lost.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that

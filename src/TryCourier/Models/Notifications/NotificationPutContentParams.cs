@@ -13,7 +13,9 @@ namespace TryCourier.Models.Notifications;
 
 /// <summary>
 /// Replaces all Elemental content in a template, overwriting every existing element.
-/// Supported for V2 templates only, not V1 blocks and channels.
+/// Supported for V2 templates only, not V1 blocks and channels. To edit, start from
+/// the draft's content (`GET /notifications/{id}/content?version=draft`), or unpublished
+/// changes are lost.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
