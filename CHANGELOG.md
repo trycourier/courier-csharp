@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.4.1](https://github.com/trycourier/courier-csharp/compare/v8.4.0...v8.4.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **api:** say journey versions come back in one page, with the journey's created time ([#153](https://github.com/trycourier/courier-csharp/issues/153)) ([b84f302](https://github.com/trycourier/courier-csharp/commit/b84f3020618105fcc0b7058cf6a3d092539a0e3d))
+
 ## [8.4.0](https://github.com/trycourier/courier-csharp/compare/v8.3.0...v8.4.0) (2026-12-03)
 
 
