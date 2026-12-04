@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.4.4](https://github.com/trycourier/courier-csharp/compare/v8.4.3...v8.4.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **agent-tools:** keep slash ids in one path segment, drop null and empty query values, refuse misplaced arguments ([#163](https://github.com/trycourier/courier-csharp/issues/163)) ([363a0ea](https://github.com/trycourier/courier-csharp/commit/363a0ea699e5ac4c4b070946b05ab6eaae71aaf8))
+
 ## [8.4.3](https://github.com/trycourier/courier-csharp/compare/v8.4.2...v8.4.3) (2026-12-03)
 
 
