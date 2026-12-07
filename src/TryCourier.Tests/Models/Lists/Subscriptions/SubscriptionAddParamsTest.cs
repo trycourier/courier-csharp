@@ -81,7 +81,7 @@ public class SubscriptionAddParamsTest : TestBase
                 },
             ],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedListID = "list_id";
@@ -151,7 +151,7 @@ public class SubscriptionAddParamsTest : TestBase
             },
         ];
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedListID, parameters.ListID);
         Assert.Equal(expectedRecipients.Count, parameters.Recipients.Count);
@@ -478,7 +478,7 @@ public class SubscriptionAddParamsTest : TestBase
                 },
             ],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -487,7 +487,7 @@ public class SubscriptionAddParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -562,7 +562,7 @@ public class SubscriptionAddParamsTest : TestBase
                 },
             ],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         SubscriptionAddParams copied = new(parameters);

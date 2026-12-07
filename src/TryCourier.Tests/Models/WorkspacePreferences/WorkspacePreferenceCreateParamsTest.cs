@@ -19,7 +19,7 @@ public class WorkspacePreferenceCreateParamsTest : TestBase
             HasCustomRouting = true,
             RoutingOptions = [ChannelClassification.DirectMessage],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedName = "Account Notifications";
@@ -30,7 +30,7 @@ public class WorkspacePreferenceCreateParamsTest : TestBase
             ChannelClassification.DirectMessage,
         ];
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedName, parameters.Name);
         Assert.Equal(expectedDescription, parameters.Description);
@@ -90,7 +90,7 @@ public class WorkspacePreferenceCreateParamsTest : TestBase
         {
             Name = "Account Notifications",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Assert.Null(parameters.Description);
@@ -108,7 +108,7 @@ public class WorkspacePreferenceCreateParamsTest : TestBase
         {
             Name = "Account Notifications",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
 
             Description = null,
             HasCustomRouting = null,
@@ -143,7 +143,7 @@ public class WorkspacePreferenceCreateParamsTest : TestBase
         {
             Name = "Account Notifications",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -152,7 +152,7 @@ public class WorkspacePreferenceCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -165,7 +165,7 @@ public class WorkspacePreferenceCreateParamsTest : TestBase
             HasCustomRouting = true,
             RoutingOptions = [ChannelClassification.DirectMessage],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         WorkspacePreferenceCreateParams copied = new(parameters);

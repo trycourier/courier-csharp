@@ -1551,7 +1551,7 @@ public sealed record class JourneyBatchNode : JsonModel
 
     /// <summary>
     /// ISO 8601 duration. Quiet window that releases the batch when it elapses with
-    /// no new contributing events. Must be less than `max_wait_period`.
+    /// no new contributing events. Can't be longer than `max_wait_period`.
     /// </summary>
     public required string WaitPeriod
     {

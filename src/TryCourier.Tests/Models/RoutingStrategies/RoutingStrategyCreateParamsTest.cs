@@ -71,7 +71,7 @@ public class RoutingStrategyCreateParamsTest : TestBase
             },
             Tags = ["production", "email"],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedName = "Email via SendGrid";
@@ -131,7 +131,7 @@ public class RoutingStrategyCreateParamsTest : TestBase
         };
         List<string> expectedTags = ["production", "email"];
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedName, parameters.Name);
         Assert.Equal(expectedRouting, parameters.Routing);
@@ -312,7 +312,7 @@ public class RoutingStrategyCreateParamsTest : TestBase
             Name = "Email via SendGrid",
             Routing = new() { Channels = ["email"], Method = Method.Single },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Assert.Null(parameters.Channels);
@@ -333,7 +333,7 @@ public class RoutingStrategyCreateParamsTest : TestBase
             Name = "Email via SendGrid",
             Routing = new() { Channels = ["email"], Method = Method.Single },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
 
             Channels = null,
             Description = null,
@@ -374,7 +374,7 @@ public class RoutingStrategyCreateParamsTest : TestBase
             Name = "Email via SendGrid",
             Routing = new() { Channels = ["email"], Method = Method.Single },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -383,7 +383,7 @@ public class RoutingStrategyCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -448,7 +448,7 @@ public class RoutingStrategyCreateParamsTest : TestBase
             },
             Tags = ["production", "email"],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         RoutingStrategyCreateParams copied = new(parameters);

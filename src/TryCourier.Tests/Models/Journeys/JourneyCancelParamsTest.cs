@@ -13,12 +13,12 @@ public class JourneyCancelParamsTest : TestBase
         {
             CancelJourneyRequest = new ByCancelationToken("order-1234"),
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         CancelJourneyRequest expectedCancelJourneyRequest = new ByCancelationToken("order-1234");
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedCancelJourneyRequest, parameters.CancelJourneyRequest);
         Assert.Equal(expectedIdempotencyKey, parameters.IdempotencyKey);
@@ -78,7 +78,7 @@ public class JourneyCancelParamsTest : TestBase
         {
             CancelJourneyRequest = new ByCancelationToken("order-1234"),
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -87,7 +87,7 @@ public class JourneyCancelParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -97,7 +97,7 @@ public class JourneyCancelParamsTest : TestBase
         {
             CancelJourneyRequest = new ByCancelationToken("order-1234"),
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         JourneyCancelParams copied = new(parameters);

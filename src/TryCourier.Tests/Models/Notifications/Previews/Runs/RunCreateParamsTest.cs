@@ -23,7 +23,7 @@ public class RunCreateParamsTest : TestBase
             Locale = "locale",
             TemplateVersion = "draft",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedID = "id";
@@ -40,7 +40,7 @@ public class RunCreateParamsTest : TestBase
         string expectedLocale = "locale";
         string expectedTemplateVersion = "draft";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedID, parameters.ID);
         Assert.NotNull(parameters.Data);
@@ -141,7 +141,7 @@ public class RunCreateParamsTest : TestBase
         {
             ID = "id",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -150,7 +150,7 @@ public class RunCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -168,7 +168,7 @@ public class RunCreateParamsTest : TestBase
             Locale = "locale",
             TemplateVersion = "draft",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         RunCreateParams copied = new(parameters);

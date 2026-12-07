@@ -165,7 +165,7 @@ public class SendMessageParamsTest : TestBase
                 },
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Message expectedMessage = new()
@@ -317,7 +317,7 @@ public class SendMessageParamsTest : TestBase
             },
         };
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedMessage, parameters.Message);
         Assert.Equal(expectedIdempotencyKey, parameters.IdempotencyKey);
@@ -965,7 +965,7 @@ public class SendMessageParamsTest : TestBase
                 },
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -974,7 +974,7 @@ public class SendMessageParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -1131,7 +1131,7 @@ public class SendMessageParamsTest : TestBase
                 },
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         SendMessageParams copied = new(parameters);

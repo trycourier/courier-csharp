@@ -95,7 +95,7 @@ public class JourneyCreateParamsTest : TestBase
             Enabled = true,
             State = JourneyState.Draft,
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedName = "Welcome Journey";
@@ -179,7 +179,7 @@ public class JourneyCreateParamsTest : TestBase
         bool expectedEnabled = true;
         ApiEnum<string, JourneyState> expectedState = JourneyState.Draft;
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedName, parameters.Name);
         Assert.Equal(expectedNodes.Count, parameters.Nodes.Count);
@@ -566,7 +566,7 @@ public class JourneyCreateParamsTest : TestBase
                 new JourneyExitNode() { Type = JourneyExitNodeType.Exit, ID = "exit-1" },
             ],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -575,7 +575,7 @@ public class JourneyCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -664,7 +664,7 @@ public class JourneyCreateParamsTest : TestBase
             Enabled = true,
             State = JourneyState.Draft,
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         JourneyCreateParams copied = new(parameters);

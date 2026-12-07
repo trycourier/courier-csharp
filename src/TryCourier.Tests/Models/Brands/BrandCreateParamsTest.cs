@@ -74,7 +74,7 @@ public class BrandCreateParamsTest : TestBase
             ID = "id",
             Snippets = new() { Items = [new() { Name = "name", Value = "value" }] },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedName = "My Brand";
@@ -143,7 +143,7 @@ public class BrandCreateParamsTest : TestBase
             Items = [new() { Name = "name", Value = "value" }],
         };
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedName, parameters.Name);
         Assert.Equal(expectedSettings, parameters.Settings);
@@ -373,7 +373,7 @@ public class BrandCreateParamsTest : TestBase
                 },
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Assert.Null(parameters.ID);
@@ -448,7 +448,7 @@ public class BrandCreateParamsTest : TestBase
                 },
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
 
             ID = null,
             Snippets = null,
@@ -599,7 +599,7 @@ public class BrandCreateParamsTest : TestBase
                 },
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -608,7 +608,7 @@ public class BrandCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -679,7 +679,7 @@ public class BrandCreateParamsTest : TestBase
             ID = "id",
             Snippets = new() { Items = [new() { Name = "name", Value = "value" }] },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         BrandCreateParams copied = new(parameters);

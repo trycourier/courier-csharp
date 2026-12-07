@@ -163,7 +163,7 @@ public class NotificationCreateParamsTest : TestBase
             },
             State = State.Draft,
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         NotificationTemplateWritePayload expectedNotification = new()
@@ -309,7 +309,7 @@ public class NotificationCreateParamsTest : TestBase
         };
         ApiEnum<string, State> expectedState = State.Draft;
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedNotification, parameters.Notification);
         Assert.Equal(expectedState, parameters.State);
@@ -951,7 +951,7 @@ public class NotificationCreateParamsTest : TestBase
                 Alias = "welcome",
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -960,7 +960,7 @@ public class NotificationCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -1115,7 +1115,7 @@ public class NotificationCreateParamsTest : TestBase
             },
             State = State.Draft,
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         NotificationCreateParams copied = new(parameters);

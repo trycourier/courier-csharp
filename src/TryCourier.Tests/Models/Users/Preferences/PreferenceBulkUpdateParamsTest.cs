@@ -36,7 +36,7 @@ public class PreferenceBulkUpdateParamsTest : TestBase
             ],
             TenantID = "tenant_id",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedUserID = "user_id";
@@ -59,7 +59,7 @@ public class PreferenceBulkUpdateParamsTest : TestBase
         ];
         string expectedTenantID = "tenant_id";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedUserID, parameters.UserID);
         Assert.Equal(expectedTopics.Count, parameters.Topics.Count);
@@ -164,7 +164,7 @@ public class PreferenceBulkUpdateParamsTest : TestBase
                 },
             ],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Assert.Null(parameters.TenantID);
@@ -195,7 +195,7 @@ public class PreferenceBulkUpdateParamsTest : TestBase
                 },
             ],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
 
             TenantID = null,
         };
@@ -265,7 +265,7 @@ public class PreferenceBulkUpdateParamsTest : TestBase
                 },
             ],
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -274,7 +274,7 @@ public class PreferenceBulkUpdateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -302,7 +302,7 @@ public class PreferenceBulkUpdateParamsTest : TestBase
             ],
             TenantID = "tenant_id",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         PreferenceBulkUpdateParams copied = new(parameters);

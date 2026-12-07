@@ -15,14 +15,14 @@ public class WorkspacePreferencePublishParamsTest : TestBase
             Description = "Choose what you hear from us about.",
             Heading = "Notification Preferences",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedBrandID = "bnd_01kx4mrd0pfzw8wt7pn7p2fzag";
         string expectedDescription = "Choose what you hear from us about.";
         string expectedHeading = "Notification Preferences";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedBrandID, parameters.BrandID);
         Assert.Equal(expectedDescription, parameters.Description);
@@ -73,7 +73,7 @@ public class WorkspacePreferencePublishParamsTest : TestBase
         var parameters = new WorkspacePreferencePublishParams
         {
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Assert.Null(parameters.BrandID);
@@ -90,7 +90,7 @@ public class WorkspacePreferencePublishParamsTest : TestBase
         var parameters = new WorkspacePreferencePublishParams
         {
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
 
             BrandID = null,
             Description = null,
@@ -124,7 +124,7 @@ public class WorkspacePreferencePublishParamsTest : TestBase
         WorkspacePreferencePublishParams parameters = new()
         {
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -133,7 +133,7 @@ public class WorkspacePreferencePublishParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -145,7 +145,7 @@ public class WorkspacePreferencePublishParamsTest : TestBase
             Description = "Choose what you hear from us about.",
             Heading = "Notification Preferences",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         WorkspacePreferencePublishParams copied = new(parameters);
