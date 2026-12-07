@@ -31,7 +31,6 @@ public class NotificationPutContentParamsTest : TestBase
                             new Models::UnionMember1()
                             {
                                 Channels = ["string"],
-                                If = "if",
                                 Loop = "loop",
                                 Ref = "ref",
                                 Title = "Welcome!",
@@ -93,7 +92,6 @@ public class NotificationPutContentParamsTest : TestBase
                         new Models::UnionMember1()
                         {
                             Channels = ["string"],
-                            If = "if",
                             Loop = "loop",
                             Ref = "ref",
                             Title = "Welcome!",
@@ -164,7 +162,6 @@ public class NotificationPutContentParamsTest : TestBase
                             new Models::UnionMember1()
                             {
                                 Channels = ["string"],
-                                If = "if",
                                 Loop = "loop",
                                 Ref = "ref",
                                 Title = "Welcome!",
@@ -234,7 +231,6 @@ public class NotificationPutContentParamsTest : TestBase
                             new Models::UnionMember1()
                             {
                                 Channels = ["string"],
-                                If = "if",
                                 Loop = "loop",
                                 Ref = "ref",
                                 Title = "Welcome!",
@@ -307,7 +303,6 @@ public class NotificationPutContentParamsTest : TestBase
                             new Models::UnionMember1()
                             {
                                 Channels = ["string"],
-                                If = "if",
                                 Loop = "loop",
                                 Ref = "ref",
                                 Title = "Welcome!",
@@ -380,7 +375,6 @@ public class NotificationPutContentParamsTest : TestBase
                             new Models::UnionMember1()
                             {
                                 Channels = ["string"],
-                                If = "if",
                                 Loop = "loop",
                                 Ref = "ref",
                                 Title = "Welcome!",

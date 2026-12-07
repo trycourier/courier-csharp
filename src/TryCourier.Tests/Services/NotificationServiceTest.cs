@@ -32,7 +32,6 @@ public class NotificationServiceTest : TestBase
                                     new UnionMember1()
                                     {
                                         Channels = ["string"],
-                                        If = "if",
                                         Loop = "loop",
                                         Ref = "ref",
                                         Title = "Welcome!",
@@ -171,7 +170,6 @@ public class NotificationServiceTest : TestBase
                                 new UnionMember1()
                                 {
                                     Channels = ["string"],
-                                    If = "if",
                                     Loop = "loop",
                                     Ref = "ref",
                                     Title = "Welcome!",
@@ -311,7 +309,6 @@ public class NotificationServiceTest : TestBase
                                     new UnionMember1()
                                     {
                                         Channels = ["string"],
-                                        If = "if",
                                         Loop = "loop",
                                         Ref = "ref",
                                         Title = "Updated",

@@ -156,7 +156,6 @@ public class TemplateServiceTest : TestBase
                                 new UnionMember1()
                                 {
                                     Channels = ["string"],
-                                    If = "if",
                                     Loop = "loop",
                                     Ref = "ref",
                                     Title = "Welcome!",

@@ -34,29 +34,13 @@ public record class ElementalNodeNonChannel : ModelBase
         }
     }
 
-    public IReadOnlyList<string>? Channels
-    {
-        get
-        {
-            return Match<IReadOnlyList<string>?>(
-                unionMember0: (x) => x.Channels,
-                unionMember1: (x) => x.Channels,
-                unionMember2: (x) => x.Channels,
-                unionMember3: (x) => x.Channels,
-                unionMember4: (x) => x.Channels,
-                unionMember5: (x) => x.Channels,
-                unionMember6: (x) => x.Channels
-            );
-        }
-    }
-
     public string? If
     {
         get
         {
             return Match<string?>(
                 unionMember0: (x) => x.If,
-                unionMember1: (x) => x.If,
+                unionMember1: (_) => null,
                 unionMember2: (x) => x.If,
                 unionMember3: (x) => x.If,
                 unionMember4: (x) => x.If,
@@ -857,7 +841,6 @@ sealed class ElementalNodeNonChannelConverter : JsonConverter<ElementalNodeNonCh
                             element.EnumerateObject(),
                             property =>
                                 property.Name == "channels"
-                                || property.Name == "if"
                                 || property.Name == "loop"
                                 || property.Name == "ref"
                                 || property.Name == "title"
@@ -1383,7 +1366,9 @@ sealed class UnionMember0IntersectionMember1TypeConverter
 /// <summary>
 /// The meta element contains information describing the notification that may  be
 /// used by a particular channel or provider. One important field is the title  field
-/// which will be used as the title for channels that support it.
+/// which will be used as the title for channels that support it. Unlike other elements,
+/// meta does not support `if`. For a conditional subject, use Handlebars in `title`,
+/// for example `{{#if data.isUrgent}}Urgent{{else}}Update{{/if}}`.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<UnionMember1, UnionMember1FromRaw>))]
 public sealed record class UnionMember1 : JsonModel
@@ -1402,16 +1387,6 @@ public sealed record class UnionMember1 : JsonModel
                 value == null ? null : ImmutableArray.ToImmutableArray(value)
             );
         }
-    }
-
-    public string? If
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("if");
-        }
-        init { this._rawData.Set("if", value); }
     }
 
     public string? Loop
@@ -1436,6 +1411,7 @@ public sealed record class UnionMember1 : JsonModel
 
     /// <summary>
     /// The title to be displayed by supported channels. For example, the email subject.
+    /// Supports Handlebars, which is how to make it conditional.
     /// </summary>
     public string? Title
     {
@@ -1471,7 +1447,6 @@ public sealed record class UnionMember1 : JsonModel
         new()
         {
             Channels = unionMember1.Channels,
-            If = unionMember1.If,
             Loop = unionMember1.Loop,
             Ref = unionMember1.Ref,
             Title = unionMember1.Title,
@@ -1481,7 +1456,6 @@ public sealed record class UnionMember1 : JsonModel
     public override void Validate()
     {
         _ = this.Channels;
-        _ = this.If;
         _ = this.Loop;
         _ = this.Ref;
         _ = this.Title;
