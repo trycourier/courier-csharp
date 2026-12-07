@@ -224,14 +224,15 @@ public sealed record class Item : JsonModel
     }
 
     /// <summary>
-    /// The timestamp at which the template was published
+    /// The timestamp at which the template was published. Null when the template
+    /// has never been published.
     /// </summary>
-    public required string PublishedAt
+    public required string? PublishedAt
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNotNullClass<string>("published_at");
+            return this._rawData.GetNullableClass<string>("published_at");
         }
         init { this._rawData.Set("published_at", value); }
     }
@@ -251,7 +252,8 @@ public sealed record class Item : JsonModel
 
     /// <summary>
     /// The template's version. Listing or reading the tenant's templates returns
-    /// "v0", the published version. Creating, replacing or publishing returns the
+    /// "v0", the published version. A template that has never been published returns
+    /// its draft version instead. Creating, replacing or publishing returns the
     /// version as "v" followed by an ISO 8601 timestamp (e.g., "v2026-11-20T15:04:05.123Z").
     /// </summary>
     public required string Version
