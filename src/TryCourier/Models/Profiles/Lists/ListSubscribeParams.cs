@@ -12,7 +12,10 @@ namespace TryCourier.Models.Profiles.Lists;
 
 /// <summary>
 /// Subscribes a user to one or more lists, creating any list that does not yet exist.
-/// Optional preferences apply to each subscription.
+/// Optional preferences apply to each subscription. For a list the user is already
+/// on, the stored subscription preferences are kept, and any preferences you send
+/// are merged into them: each notification you include is updated, and the others
+/// stay as they are. Returns 409 if a subscription keeps changing while it is being updated.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
