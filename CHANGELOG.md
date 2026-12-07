@@ -1,5 +1,19 @@
 # Changelog
 
+## [8.5.0](https://github.com/trycourier/courier-csharp/compare/v8.4.3...v8.5.0) (2026-12-07)
+
+
+### Features
+
+* **api:** accept automation step conditions, Elemental text runs, typed audience values and JSON Patch values ([#167](https://github.com/trycourier/courier-csharp/issues/167)) ([11be0f0](https://github.com/trycourier/courier-csharp/commit/11be0f05e7ac45ec8eb78181146b1ef32e6f9d6e))
+
+
+### Bug Fixes
+
+* **agent-tools:** keep slash ids in one path segment, drop null and empty query values, refuse misplaced arguments ([#163](https://github.com/trycourier/courier-csharp/issues/163)) ([363a0ea](https://github.com/trycourier/courier-csharp/commit/363a0ea699e5ac4c4b070946b05ab6eaae71aaf8))
+* **api:** drop `if` from ElementalMetaNode [C-23114] ([#165](https://github.com/trycourier/courier-csharp/issues/165)) ([2d7b7e8](https://github.com/trycourier/courier-csharp/commit/2d7b7e83abd3f477ce39f8471bf8a7d04a03ff1d))
+* **api:** tenant template published_at is null for a never-published draft [C-23174] ([#166](https://github.com/trycourier/courier-csharp/issues/166)) ([dccc4df](https://github.com/trycourier/courier-csharp/commit/dccc4dfa305cd5cbea08f1cf0f132cca7cc1b92e))
+
 ## [8.4.3](https://github.com/trycourier/courier-csharp/compare/v8.4.2...v8.4.3) (2026-12-03)
 
 
