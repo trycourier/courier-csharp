@@ -25,7 +25,7 @@ public class JourneyInvokeParamsTest : TestBase
             },
             UserID = "user-123",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedTemplateID = "templateId";
@@ -40,7 +40,7 @@ public class JourneyInvokeParamsTest : TestBase
         };
         string expectedUserID = "user-123";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedTemplateID, parameters.TemplateID);
         Assert.NotNull(parameters.Data);
@@ -128,7 +128,7 @@ public class JourneyInvokeParamsTest : TestBase
         {
             TemplateID = "templateId",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -137,7 +137,7 @@ public class JourneyInvokeParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -157,7 +157,7 @@ public class JourneyInvokeParamsTest : TestBase
             },
             UserID = "user-123",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         JourneyInvokeParams copied = new(parameters);

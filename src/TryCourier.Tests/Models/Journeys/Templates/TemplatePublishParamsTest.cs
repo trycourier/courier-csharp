@@ -15,14 +15,14 @@ public class TemplatePublishParamsTest : TestBase
             NotificationID = "x",
             Version = "v321669910225",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedTemplateID = "x";
         string expectedNotificationID = "x";
         string expectedVersion = "v321669910225";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedTemplateID, parameters.TemplateID);
         Assert.Equal(expectedNotificationID, parameters.NotificationID);
@@ -90,7 +90,7 @@ public class TemplatePublishParamsTest : TestBase
             TemplateID = "x",
             NotificationID = "x",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -99,7 +99,7 @@ public class TemplatePublishParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -111,7 +111,7 @@ public class TemplatePublishParamsTest : TestBase
             NotificationID = "x",
             Version = "v321669910225",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         TemplatePublishParams copied = new(parameters);

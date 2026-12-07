@@ -21,7 +21,7 @@ public class ProviderCreateParamsTest : TestBase
             },
             Title = "Production SendGrid",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedProvider = "sendgrid";
@@ -32,7 +32,7 @@ public class ProviderCreateParamsTest : TestBase
         };
         string expectedTitle = "Production SendGrid";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedProvider, parameters.Provider);
         Assert.Equal(expectedAlias, parameters.Alias);
@@ -111,7 +111,7 @@ public class ProviderCreateParamsTest : TestBase
         {
             Provider = "sendgrid",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -120,7 +120,7 @@ public class ProviderCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -136,7 +136,7 @@ public class ProviderCreateParamsTest : TestBase
             },
             Title = "Production SendGrid",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         ProviderCreateParams copied = new(parameters);

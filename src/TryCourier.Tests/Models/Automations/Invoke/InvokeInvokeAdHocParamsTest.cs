@@ -65,7 +65,7 @@ public class InvokeInvokeAdHocParamsTest : TestBase
             Recipient = "user-yes",
             Template = "template",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Invoke::Automation expectedAutomation = new()
@@ -118,7 +118,7 @@ public class InvokeInvokeAdHocParamsTest : TestBase
         string expectedRecipient = "user-yes";
         string expectedTemplate = "template";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedAutomation, parameters.Automation);
         Assert.Equal(expectedBrand, parameters.Brand);
@@ -316,7 +316,7 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                 CancelationToken = "delay-send--user-yes--abc-123",
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Assert.Null(parameters.Brand);
@@ -375,7 +375,7 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                 CancelationToken = "delay-send--user-yes--abc-123",
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
 
             Brand = null,
             Data = null,
@@ -491,7 +491,7 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                 CancelationToken = "delay-send--user-yes--abc-123",
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -500,7 +500,7 @@ public class InvokeInvokeAdHocParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -558,7 +558,7 @@ public class InvokeInvokeAdHocParamsTest : TestBase
             Recipient = "user-yes",
             Template = "template",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Invoke::InvokeInvokeAdHocParams copied = new(parameters);

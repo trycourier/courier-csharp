@@ -148,7 +148,7 @@ public class TemplateCreateParamsTest : TestBase
             ProviderKey = "x",
             State = "state",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         string expectedTemplateID = "x";
@@ -280,7 +280,7 @@ public class TemplateCreateParamsTest : TestBase
         string expectedProviderKey = "x";
         string expectedState = "state";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
-        string expectedXIdempotencyExpiration = "1785312000";
+        string expectedXIdempotencyExpiration = "604800";
 
         Assert.Equal(expectedTemplateID, parameters.TemplateID);
         Assert.Equal(expectedChannel, parameters.Channel);
@@ -868,7 +868,7 @@ public class TemplateCreateParamsTest : TestBase
                 Tags = ["string"],
             },
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         parameters.AddHeadersToRequest(requestMessage, new() { ApiKey = "My API Key" });
@@ -877,7 +877,7 @@ public class TemplateCreateParamsTest : TestBase
             ["order-ORD-456-user-123"],
             requestMessage.Headers.GetValues("Idempotency-Key")
         );
-        Assert.Equal(["1785312000"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
+        Assert.Equal(["604800"], requestMessage.Headers.GetValues("x-idempotency-expiration"));
     }
 
     [Fact]
@@ -1017,7 +1017,7 @@ public class TemplateCreateParamsTest : TestBase
             ProviderKey = "x",
             State = "state",
             IdempotencyKey = "order-ORD-456-user-123",
-            XIdempotencyExpiration = "1785312000",
+            XIdempotencyExpiration = "604800",
         };
 
         Templates::TemplateCreateParams copied = new(parameters);
