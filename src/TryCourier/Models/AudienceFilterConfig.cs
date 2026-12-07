@@ -5,49 +5,52 @@ using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using TryCourier.Core;
-using TryCourier.Exceptions;
-using System = System;
 
 namespace TryCourier.Models;
 
 /// <summary>
-/// Filter configuration for audience membership containing an array of filter rules
+/// The audience's filter: a group of rules (`operator` and `filters`), or a single
+/// condition (`operator`, `path` and `value`).
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<AudienceFilterConfig, AudienceFilterConfigFromRaw>))]
 public sealed record class AudienceFilterConfig : JsonModel
 {
     /// <summary>
-    /// Array of filter rules (single conditions or nested groups)
+    /// Array of filter rules (single conditions or nested groups). Used for a group.
     /// </summary>
-    public required IReadOnlyList<FilterConfig> Filters
+    public IReadOnlyList<FilterConfig>? Filters
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNotNullStruct<ImmutableArray<FilterConfig>>("filters");
+            return this._rawData.GetNullableStruct<ImmutableArray<FilterConfig>>("filters");
         }
         init
         {
-            this._rawData.Set<ImmutableArray<FilterConfig>>(
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set<ImmutableArray<FilterConfig>?>(
                 "filters",
-                ImmutableArray.ToImmutableArray(value)
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
             );
         }
     }
 
     /// <summary>
-    /// The logical operator (AND/OR) combining the rules in `filters`. Required
-    /// when `filters` contains more than one rule. If omitted, the top-level `operator`
-    /// field on the request is used instead.
+    /// For a group, the logical operator (AND/OR) combining the rules in `filters`.
+    /// Required when `filters` contains more than one rule. If omitted, the top-level
+    /// `operator` field on the request is used instead. For a single condition,
+    /// a comparison operator such as `EQ` or `GT`.
     /// </summary>
-    public ApiEnum<string, AudienceFilterConfigOperator>? Operator
+    public string? Operator
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, AudienceFilterConfigOperator>>(
-                "operator"
-            );
+            return this._rawData.GetNullableClass<string>("operator");
         }
         init
         {
@@ -60,14 +63,61 @@ public sealed record class AudienceFilterConfig : JsonModel
         }
     }
 
+    /// <summary>
+    /// The attribute path from the user profile to filter on. Used for a single condition.
+    /// </summary>
+    public string? Path
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("path");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("path", value);
+        }
+    }
+
+    /// <summary>
+    /// The value to compare against: a string, number or boolean. Send numbers and
+    /// booleans as JSON numbers and booleans, because `EQ` compares types too, so
+    /// `"true"` doesn't match `true`. Required for single filter conditions, not
+    /// used for nested filter groups.
+    /// </summary>
+    public FilterValue? Value
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FilterValue>("value");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("value", value);
+        }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
-        foreach (var item in this.Filters)
+        foreach (var item in this.Filters ?? [])
         {
             item.Validate();
         }
-        this.Operator?.Validate();
+        _ = this.Operator;
+        _ = this.Path;
+        this.Value?.Validate();
     }
 
     public AudienceFilterConfig() { }
@@ -98,13 +148,6 @@ public sealed record class AudienceFilterConfig : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
-
-    [SetsRequiredMembers]
-    public AudienceFilterConfig(IReadOnlyList<FilterConfig> filters)
-        : this()
-    {
-        this.Filters = filters;
-    }
 }
 
 class AudienceFilterConfigFromRaw : IFromRawJson<AudienceFilterConfig>
@@ -113,53 +156,4 @@ class AudienceFilterConfigFromRaw : IFromRawJson<AudienceFilterConfig>
     public AudienceFilterConfig FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => AudienceFilterConfig.FromRawUnchecked(rawData);
-}
-
-/// <summary>
-/// The logical operator (AND/OR) combining the rules in `filters`. Required when
-/// `filters` contains more than one rule. If omitted, the top-level `operator` field
-/// on the request is used instead.
-/// </summary>
-[JsonConverter(typeof(AudienceFilterConfigOperatorConverter))]
-public enum AudienceFilterConfigOperator
-{
-    And,
-    Or,
-}
-
-sealed class AudienceFilterConfigOperatorConverter : JsonConverter<AudienceFilterConfigOperator>
-{
-    public override AudienceFilterConfigOperator Read(
-        ref Utf8JsonReader reader,
-        System::Type typeToConvert,
-        JsonSerializerOptions options
-    )
-    {
-        return JsonSerializer.Deserialize<string>(ref reader, options) switch
-        {
-            "AND" => AudienceFilterConfigOperator.And,
-            "OR" => AudienceFilterConfigOperator.Or,
-            _ => (AudienceFilterConfigOperator)(-1),
-        };
-    }
-
-    public override void Write(
-        Utf8JsonWriter writer,
-        AudienceFilterConfigOperator value,
-        JsonSerializerOptions options
-    )
-    {
-        JsonSerializer.Serialize(
-            writer,
-            value switch
-            {
-                AudienceFilterConfigOperator.And => "AND",
-                AudienceFilterConfigOperator.Or => "OR",
-                _ => throw new CourierInvalidDataException(
-                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
-                ),
-            },
-            options
-        );
-    }
 }

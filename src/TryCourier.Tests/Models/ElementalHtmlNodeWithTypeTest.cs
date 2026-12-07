@@ -18,7 +18,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Type = ElementalHtmlNodeWithTypeIntersectionMember1Type.Html,
         };
 
@@ -27,7 +50,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         ApiEnum<string, ElementalHtmlNodeWithTypeIntersectionMember1Type> expectedType =
             ElementalHtmlNodeWithTypeIntersectionMember1Type.Html;
 
@@ -62,7 +108,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Type = ElementalHtmlNodeWithTypeIntersectionMember1Type.Html,
         };
 
@@ -85,7 +154,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Type = ElementalHtmlNodeWithTypeIntersectionMember1Type.Html,
         };
 
@@ -101,7 +193,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         ApiEnum<string, ElementalHtmlNodeWithTypeIntersectionMember1Type> expectedType =
             ElementalHtmlNodeWithTypeIntersectionMember1Type.Html;
 
@@ -136,7 +251,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Type = ElementalHtmlNodeWithTypeIntersectionMember1Type.Html,
         };
 
@@ -153,7 +291,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         Assert.Null(model.Type);
@@ -170,7 +331,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         model.Validate();
@@ -186,7 +370,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -206,7 +413,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -303,7 +533,30 @@ public class ElementalHtmlNodeWithTypeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Type = ElementalHtmlNodeWithTypeIntersectionMember1Type.Html,
         };
 

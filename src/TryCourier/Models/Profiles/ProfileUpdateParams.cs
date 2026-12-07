@@ -168,11 +168,14 @@ public record class ProfileUpdateParams : ParamsBase
     }
 }
 
+/// <summary>
+/// One JSON Patch (RFC 6902) operation.
+/// </summary>
 [JsonConverter(typeof(JsonModelConverter<Patch, PatchFromRaw>))]
 public sealed record class Patch : JsonModel
 {
     /// <summary>
-    /// The operation to perform.
+    /// The operation to perform: `add`, `remove`, `replace`, `move`, `copy` or `test`.
     /// </summary>
     public required string Op
     {
@@ -185,7 +188,7 @@ public sealed record class Patch : JsonModel
     }
 
     /// <summary>
-    /// The JSON path specifying the part of the profile to operate on.
+    /// The JSON Pointer to the part of the profile to operate on, such as `/email`.
     /// </summary>
     public required string Path
     {
@@ -198,16 +201,46 @@ public sealed record class Patch : JsonModel
     }
 
     /// <summary>
-    /// The value for the operation.
+    /// The JSON Pointer to copy or move from, for `move` and `copy`.
     /// </summary>
-    public required string Value
+    public string? From
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNotNullClass<string>("value");
+            return this._rawData.GetNullableClass<string>("from");
         }
-        init { this._rawData.Set("value", value); }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("from", value);
+        }
+    }
+
+    /// <summary>
+    /// The value for `add`, `replace` and `test`, as any JSON value: a string, number,
+    /// boolean, object, array or null. `remove`, `move` and `copy` take no value.
+    /// </summary>
+    public JsonElement? Value
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<JsonElement>("value");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("value", value);
+        }
     }
 
     /// <inheritdoc/>
@@ -215,6 +248,7 @@ public sealed record class Patch : JsonModel
     {
         _ = this.Op;
         _ = this.Path;
+        _ = this.From;
         _ = this.Value;
     }
 

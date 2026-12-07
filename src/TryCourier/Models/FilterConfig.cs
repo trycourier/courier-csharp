@@ -79,15 +79,17 @@ public sealed record class FilterConfig : JsonModel
     }
 
     /// <summary>
-    /// The value to compare against. Required for single filter conditions,  not
+    /// The value to compare against: a string, number or boolean. Send numbers and
+    /// booleans as JSON numbers and booleans, because `EQ` compares types too, so
+    /// `"true"` doesn't match `true`. Required for single filter conditions, not
     /// used for nested filter groups.
     /// </summary>
-    public string? Value
+    public FilterValue? Value
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("value");
+            return this._rawData.GetNullableClass<FilterValue>("value");
         }
         init
         {
@@ -109,7 +111,7 @@ public sealed record class FilterConfig : JsonModel
             item.Validate();
         }
         _ = this.Path;
-        _ = this.Value;
+        this.Value?.Validate();
     }
 
     public FilterConfig() { }

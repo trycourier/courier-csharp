@@ -50,13 +50,59 @@ public class NotificationReplaceParamsTest : TestBase
                                     Bold = "bold",
                                     Color = "color",
                                     Content = "Updated content.",
+                                    Elements =
+                                    [
+                                        new()
+                                        {
+                                            Type = Models::ElementalTextContentType.String,
+                                            AltText = "alt_text",
+                                            Bold = true,
+                                            Color = "color",
+                                            Content = "content",
+                                            DisableTracking = true,
+                                            FontSize = "font_size",
+                                            Highlight = "highlight",
+                                            Href = "href",
+                                            Italic = true,
+                                            Src = "src",
+                                            Strikethrough = true,
+                                            Underline = true,
+                                            Width = "width",
+                                        },
+                                    ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
                                     Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
-                                        { "foo", new("content") },
+                                        {
+                                            "foo",
+                                            new()
+                                            {
+                                                Content = "content",
+                                                Elements =
+                                                [
+                                                    new Dictionary<string, JsonElement>()
+                                                    {
+                                                        {
+                                                            "foo",
+                                                            JsonSerializer.SerializeToElement("bar")
+                                                        },
+                                                    },
+                                                ],
+                                                Href = "href",
+                                                Raw = new Dictionary<string, JsonElement>()
+                                                {
+                                                    {
+                                                        "foo",
+                                                        JsonSerializer.SerializeToElement("bar")
+                                                    },
+                                                },
+                                                Src = "src",
+                                                Title = "title",
+                                            }
+                                        },
                                     },
                                     Strikethrough = "strikethrough",
                                     TextStyle = Models::TextStyle.Text,
@@ -64,8 +110,33 @@ public class NotificationReplaceParamsTest : TestBase
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
+                            FontFamily = "font_family",
                             FontSize = "font_size",
                             LineHeight = "line_height",
+                            Locales = new Dictionary<string, Models::LocalesItem>()
+                            {
+                                {
+                                    "foo",
+                                    new()
+                                    {
+                                        Content = "content",
+                                        Elements =
+                                        [
+                                            new Dictionary<string, JsonElement>()
+                                            {
+                                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                                            },
+                                        ],
+                                        Href = "href",
+                                        Raw = new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                        Src = "src",
+                                        Title = "title",
+                                    }
+                                },
+                            },
                             Padding = "padding",
                             Raw = new Dictionary<string, JsonElement>()
                             {
@@ -128,13 +199,56 @@ public class NotificationReplaceParamsTest : TestBase
                                 Bold = "bold",
                                 Color = "color",
                                 Content = "Updated content.",
+                                Elements =
+                                [
+                                    new()
+                                    {
+                                        Type = Models::ElementalTextContentType.String,
+                                        AltText = "alt_text",
+                                        Bold = true,
+                                        Color = "color",
+                                        Content = "content",
+                                        DisableTracking = true,
+                                        FontSize = "font_size",
+                                        Highlight = "highlight",
+                                        Href = "href",
+                                        Italic = true,
+                                        Src = "src",
+                                        Strikethrough = true,
+                                        Underline = true,
+                                        Width = "width",
+                                    },
+                                ],
                                 FontSize = "font_size",
                                 Format = Models::Format.Markdown,
                                 Italic = "italic",
                                 LineHeight = "line_height",
                                 Locales = new Dictionary<string, Models::LocalesItem>()
                                 {
-                                    { "foo", new("content") },
+                                    {
+                                        "foo",
+                                        new()
+                                        {
+                                            Content = "content",
+                                            Elements =
+                                            [
+                                                new Dictionary<string, JsonElement>()
+                                                {
+                                                    {
+                                                        "foo",
+                                                        JsonSerializer.SerializeToElement("bar")
+                                                    },
+                                                },
+                                            ],
+                                            Href = "href",
+                                            Raw = new Dictionary<string, JsonElement>()
+                                            {
+                                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                                            },
+                                            Src = "src",
+                                            Title = "title",
+                                        }
+                                    },
                                 },
                                 Strikethrough = "strikethrough",
                                 TextStyle = Models::TextStyle.Text,
@@ -142,8 +256,33 @@ public class NotificationReplaceParamsTest : TestBase
                                 Type = Models::UnionMember0IntersectionMember1Type.Text,
                             },
                         ],
+                        FontFamily = "font_family",
                         FontSize = "font_size",
                         LineHeight = "line_height",
+                        Locales = new Dictionary<string, Models::LocalesItem>()
+                        {
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
+                        },
                         Padding = "padding",
                         Raw = new Dictionary<string, JsonElement>()
                         {
@@ -215,13 +354,59 @@ public class NotificationReplaceParamsTest : TestBase
                                     Bold = "bold",
                                     Color = "color",
                                     Content = "Updated content.",
+                                    Elements =
+                                    [
+                                        new()
+                                        {
+                                            Type = Models::ElementalTextContentType.String,
+                                            AltText = "alt_text",
+                                            Bold = true,
+                                            Color = "color",
+                                            Content = "content",
+                                            DisableTracking = true,
+                                            FontSize = "font_size",
+                                            Highlight = "highlight",
+                                            Href = "href",
+                                            Italic = true,
+                                            Src = "src",
+                                            Strikethrough = true,
+                                            Underline = true,
+                                            Width = "width",
+                                        },
+                                    ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
                                     Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
-                                        { "foo", new("content") },
+                                        {
+                                            "foo",
+                                            new()
+                                            {
+                                                Content = "content",
+                                                Elements =
+                                                [
+                                                    new Dictionary<string, JsonElement>()
+                                                    {
+                                                        {
+                                                            "foo",
+                                                            JsonSerializer.SerializeToElement("bar")
+                                                        },
+                                                    },
+                                                ],
+                                                Href = "href",
+                                                Raw = new Dictionary<string, JsonElement>()
+                                                {
+                                                    {
+                                                        "foo",
+                                                        JsonSerializer.SerializeToElement("bar")
+                                                    },
+                                                },
+                                                Src = "src",
+                                                Title = "title",
+                                            }
+                                        },
                                     },
                                     Strikethrough = "strikethrough",
                                     TextStyle = Models::TextStyle.Text,
@@ -229,8 +414,33 @@ public class NotificationReplaceParamsTest : TestBase
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
+                            FontFamily = "font_family",
                             FontSize = "font_size",
                             LineHeight = "line_height",
+                            Locales = new Dictionary<string, Models::LocalesItem>()
+                            {
+                                {
+                                    "foo",
+                                    new()
+                                    {
+                                        Content = "content",
+                                        Elements =
+                                        [
+                                            new Dictionary<string, JsonElement>()
+                                            {
+                                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                                            },
+                                        ],
+                                        Href = "href",
+                                        Raw = new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                        Src = "src",
+                                        Title = "title",
+                                    }
+                                },
+                            },
                             Padding = "padding",
                             Raw = new Dictionary<string, JsonElement>()
                             {
@@ -301,13 +511,59 @@ public class NotificationReplaceParamsTest : TestBase
                                     Bold = "bold",
                                     Color = "color",
                                     Content = "Updated content.",
+                                    Elements =
+                                    [
+                                        new()
+                                        {
+                                            Type = Models::ElementalTextContentType.String,
+                                            AltText = "alt_text",
+                                            Bold = true,
+                                            Color = "color",
+                                            Content = "content",
+                                            DisableTracking = true,
+                                            FontSize = "font_size",
+                                            Highlight = "highlight",
+                                            Href = "href",
+                                            Italic = true,
+                                            Src = "src",
+                                            Strikethrough = true,
+                                            Underline = true,
+                                            Width = "width",
+                                        },
+                                    ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
                                     Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
-                                        { "foo", new("content") },
+                                        {
+                                            "foo",
+                                            new()
+                                            {
+                                                Content = "content",
+                                                Elements =
+                                                [
+                                                    new Dictionary<string, JsonElement>()
+                                                    {
+                                                        {
+                                                            "foo",
+                                                            JsonSerializer.SerializeToElement("bar")
+                                                        },
+                                                    },
+                                                ],
+                                                Href = "href",
+                                                Raw = new Dictionary<string, JsonElement>()
+                                                {
+                                                    {
+                                                        "foo",
+                                                        JsonSerializer.SerializeToElement("bar")
+                                                    },
+                                                },
+                                                Src = "src",
+                                                Title = "title",
+                                            }
+                                        },
                                     },
                                     Strikethrough = "strikethrough",
                                     TextStyle = Models::TextStyle.Text,
@@ -315,8 +571,33 @@ public class NotificationReplaceParamsTest : TestBase
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
+                            FontFamily = "font_family",
                             FontSize = "font_size",
                             LineHeight = "line_height",
+                            Locales = new Dictionary<string, Models::LocalesItem>()
+                            {
+                                {
+                                    "foo",
+                                    new()
+                                    {
+                                        Content = "content",
+                                        Elements =
+                                        [
+                                            new Dictionary<string, JsonElement>()
+                                            {
+                                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                                            },
+                                        ],
+                                        Href = "href",
+                                        Raw = new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                        Src = "src",
+                                        Title = "title",
+                                    }
+                                },
+                            },
                             Padding = "padding",
                             Raw = new Dictionary<string, JsonElement>()
                             {
@@ -390,13 +671,59 @@ public class NotificationReplaceParamsTest : TestBase
                                     Bold = "bold",
                                     Color = "color",
                                     Content = "Updated content.",
+                                    Elements =
+                                    [
+                                        new()
+                                        {
+                                            Type = Models::ElementalTextContentType.String,
+                                            AltText = "alt_text",
+                                            Bold = true,
+                                            Color = "color",
+                                            Content = "content",
+                                            DisableTracking = true,
+                                            FontSize = "font_size",
+                                            Highlight = "highlight",
+                                            Href = "href",
+                                            Italic = true,
+                                            Src = "src",
+                                            Strikethrough = true,
+                                            Underline = true,
+                                            Width = "width",
+                                        },
+                                    ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
                                     Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
-                                        { "foo", new("content") },
+                                        {
+                                            "foo",
+                                            new()
+                                            {
+                                                Content = "content",
+                                                Elements =
+                                                [
+                                                    new Dictionary<string, JsonElement>()
+                                                    {
+                                                        {
+                                                            "foo",
+                                                            JsonSerializer.SerializeToElement("bar")
+                                                        },
+                                                    },
+                                                ],
+                                                Href = "href",
+                                                Raw = new Dictionary<string, JsonElement>()
+                                                {
+                                                    {
+                                                        "foo",
+                                                        JsonSerializer.SerializeToElement("bar")
+                                                    },
+                                                },
+                                                Src = "src",
+                                                Title = "title",
+                                            }
+                                        },
                                     },
                                     Strikethrough = "strikethrough",
                                     TextStyle = Models::TextStyle.Text,
@@ -404,8 +731,33 @@ public class NotificationReplaceParamsTest : TestBase
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
+                            FontFamily = "font_family",
                             FontSize = "font_size",
                             LineHeight = "line_height",
+                            Locales = new Dictionary<string, Models::LocalesItem>()
+                            {
+                                {
+                                    "foo",
+                                    new()
+                                    {
+                                        Content = "content",
+                                        Elements =
+                                        [
+                                            new Dictionary<string, JsonElement>()
+                                            {
+                                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                                            },
+                                        ],
+                                        Href = "href",
+                                        Raw = new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                        Src = "src",
+                                        Title = "title",
+                                    }
+                                },
+                            },
                             Padding = "padding",
                             Raw = new Dictionary<string, JsonElement>()
                             {
@@ -477,13 +829,59 @@ public class NotificationReplaceParamsTest : TestBase
                                     Bold = "bold",
                                     Color = "color",
                                     Content = "Updated content.",
+                                    Elements =
+                                    [
+                                        new()
+                                        {
+                                            Type = Models::ElementalTextContentType.String,
+                                            AltText = "alt_text",
+                                            Bold = true,
+                                            Color = "color",
+                                            Content = "content",
+                                            DisableTracking = true,
+                                            FontSize = "font_size",
+                                            Highlight = "highlight",
+                                            Href = "href",
+                                            Italic = true,
+                                            Src = "src",
+                                            Strikethrough = true,
+                                            Underline = true,
+                                            Width = "width",
+                                        },
+                                    ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
                                     Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
-                                        { "foo", new("content") },
+                                        {
+                                            "foo",
+                                            new()
+                                            {
+                                                Content = "content",
+                                                Elements =
+                                                [
+                                                    new Dictionary<string, JsonElement>()
+                                                    {
+                                                        {
+                                                            "foo",
+                                                            JsonSerializer.SerializeToElement("bar")
+                                                        },
+                                                    },
+                                                ],
+                                                Href = "href",
+                                                Raw = new Dictionary<string, JsonElement>()
+                                                {
+                                                    {
+                                                        "foo",
+                                                        JsonSerializer.SerializeToElement("bar")
+                                                    },
+                                                },
+                                                Src = "src",
+                                                Title = "title",
+                                            }
+                                        },
                                     },
                                     Strikethrough = "strikethrough",
                                     TextStyle = Models::TextStyle.Text,
@@ -491,8 +889,33 @@ public class NotificationReplaceParamsTest : TestBase
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
+                            FontFamily = "font_family",
                             FontSize = "font_size",
                             LineHeight = "line_height",
+                            Locales = new Dictionary<string, Models::LocalesItem>()
+                            {
+                                {
+                                    "foo",
+                                    new()
+                                    {
+                                        Content = "content",
+                                        Elements =
+                                        [
+                                            new Dictionary<string, JsonElement>()
+                                            {
+                                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                                            },
+                                        ],
+                                        Href = "href",
+                                        Raw = new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                        Src = "src",
+                                        Title = "title",
+                                    }
+                                },
+                            },
                             Padding = "padding",
                             Raw = new Dictionary<string, JsonElement>()
                             {

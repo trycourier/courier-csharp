@@ -21,11 +21,54 @@ public class ElementalNodeNonChannelTest : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -88,7 +131,30 @@ public class ElementalNodeNonChannelTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
             Type = UnionMember3IntersectionMember1Type.Action,
@@ -125,7 +191,30 @@ public class ElementalNodeNonChannelTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = UnionMember5IntersectionMember1Type.Quote,
         };
@@ -141,9 +230,121 @@ public class ElementalNodeNonChannelTest : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+        value.Validate();
+    }
+
+    [Fact]
+    public void UnionMember7ValidationWorks()
+    {
+        ElementalNodeNonChannel value = new UnionMember7()
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
         value.Validate();
     }
@@ -161,11 +362,54 @@ public class ElementalNodeNonChannelTest : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -246,7 +490,30 @@ public class ElementalNodeNonChannelTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
             Type = UnionMember3IntersectionMember1Type.Action,
@@ -295,7 +562,30 @@ public class ElementalNodeNonChannelTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = UnionMember5IntersectionMember1Type.Quote,
         };
@@ -317,9 +607,127 @@ public class ElementalNodeNonChannelTest : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+        string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ElementalNodeNonChannel>(
+            element,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void UnionMember7SerializationRoundtripWorks()
+    {
+        ElementalNodeNonChannel value = new UnionMember7()
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ElementalNodeNonChannel>(
@@ -346,11 +754,54 @@ public class UnionMember0Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -365,11 +816,54 @@ public class UnionMember0Test : TestBase
         string expectedBold = "bold";
         string expectedColor = "color";
         string expectedContent = "content";
+        List<ElementalTextContent> expectedElements =
+        [
+            new()
+            {
+                Type = ElementalTextContentType.String,
+                AltText = "alt_text",
+                Bold = true,
+                Color = "color",
+                Content = "content",
+                DisableTracking = true,
+                FontSize = "font_size",
+                Highlight = "highlight",
+                Href = "href",
+                Italic = true,
+                Src = "src",
+                Strikethrough = true,
+                Underline = true,
+                Width = "width",
+            },
+        ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
         string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedStrikethrough = "strikethrough";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         string expectedUnderline = "underline";
@@ -389,6 +883,12 @@ public class UnionMember0Test : TestBase
         Assert.Equal(expectedBold, model.Bold);
         Assert.Equal(expectedColor, model.Color);
         Assert.Equal(expectedContent, model.Content);
+        Assert.NotNull(model.Elements);
+        Assert.Equal(expectedElements.Count, model.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], model.Elements[i]);
+        }
         Assert.Equal(expectedFontSize, model.FontSize);
         Assert.Equal(expectedFormat, model.Format);
         Assert.Equal(expectedItalic, model.Italic);
@@ -420,11 +920,54 @@ public class UnionMember0Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -453,11 +996,54 @@ public class UnionMember0Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -479,11 +1065,54 @@ public class UnionMember0Test : TestBase
         string expectedBold = "bold";
         string expectedColor = "color";
         string expectedContent = "content";
+        List<ElementalTextContent> expectedElements =
+        [
+            new()
+            {
+                Type = ElementalTextContentType.String,
+                AltText = "alt_text",
+                Bold = true,
+                Color = "color",
+                Content = "content",
+                DisableTracking = true,
+                FontSize = "font_size",
+                Highlight = "highlight",
+                Href = "href",
+                Italic = true,
+                Src = "src",
+                Strikethrough = true,
+                Underline = true,
+                Width = "width",
+            },
+        ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
         string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedStrikethrough = "strikethrough";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         string expectedUnderline = "underline";
@@ -503,6 +1132,12 @@ public class UnionMember0Test : TestBase
         Assert.Equal(expectedBold, deserialized.Bold);
         Assert.Equal(expectedColor, deserialized.Color);
         Assert.Equal(expectedContent, deserialized.Content);
+        Assert.NotNull(deserialized.Elements);
+        Assert.Equal(expectedElements.Count, deserialized.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], deserialized.Elements[i]);
+        }
         Assert.Equal(expectedFontSize, deserialized.FontSize);
         Assert.Equal(expectedFormat, deserialized.Format);
         Assert.Equal(expectedItalic, deserialized.Italic);
@@ -534,11 +1169,54 @@ public class UnionMember0Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -559,11 +1237,54 @@ public class UnionMember0Test : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
         };
@@ -589,11 +1310,54 @@ public class UnionMember0Test : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
         };
@@ -612,11 +1376,54 @@ public class UnionMember0Test : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
 
@@ -648,11 +1455,54 @@ public class UnionMember0Test : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
 
@@ -689,6 +1539,8 @@ public class UnionMember0Test : TestBase
         Assert.False(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
         Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Elements);
+        Assert.False(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.False(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
@@ -735,6 +1587,7 @@ public class UnionMember0Test : TestBase
             Ref = null,
             Bold = null,
             Color = null,
+            Elements = null,
             FontSize = null,
             Format = null,
             Italic = null,
@@ -756,6 +1609,8 @@ public class UnionMember0Test : TestBase
         Assert.True(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
         Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Elements);
+        Assert.True(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.True(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
@@ -788,6 +1643,7 @@ public class UnionMember0Test : TestBase
             Ref = null,
             Bold = null,
             Color = null,
+            Elements = null,
             FontSize = null,
             Format = null,
             Italic = null,
@@ -813,11 +1669,54 @@ public class UnionMember0Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -2027,7 +2926,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
             Type = UnionMember3IntersectionMember1Type.Action,
@@ -2046,7 +2968,30 @@ public class UnionMember3Test : TestBase
         string expectedBorderSize = "border_size";
         bool expectedDisableTracking = true;
         string expectedFontSize = "font_size";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedPadding = "padding";
         ApiEnum<string, Style> expectedStyle = Style.Button;
         ApiEnum<string, UnionMember3IntersectionMember1Type> expectedType =
@@ -2101,7 +3046,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
             Type = UnionMember3IntersectionMember1Type.Action,
@@ -2134,7 +3102,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
             Type = UnionMember3IntersectionMember1Type.Action,
@@ -2160,7 +3151,30 @@ public class UnionMember3Test : TestBase
         string expectedBorderSize = "border_size";
         bool expectedDisableTracking = true;
         string expectedFontSize = "font_size";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedPadding = "padding";
         ApiEnum<string, Style> expectedStyle = Style.Button;
         ApiEnum<string, UnionMember3IntersectionMember1Type> expectedType =
@@ -2215,7 +3229,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
             Type = UnionMember3IntersectionMember1Type.Action,
@@ -2241,7 +3278,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -2269,7 +3329,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -2294,7 +3377,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
 
@@ -2326,7 +3432,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
 
@@ -2490,7 +3619,30 @@ public class UnionMember3Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
             Type = UnionMember3IntersectionMember1Type.Action,
@@ -3134,7 +4286,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = UnionMember5IntersectionMember1Type.Quote,
         };
@@ -3148,7 +4323,30 @@ public class UnionMember5Test : TestBase
         string expectedBorderColor = "border_color";
         string expectedFontSize = "font_size";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         ApiEnum<string, UnionMember5IntersectionMember1Type> expectedType =
             UnionMember5IntersectionMember1Type.Quote;
@@ -3193,7 +4391,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = UnionMember5IntersectionMember1Type.Quote,
         };
@@ -3221,7 +4442,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = UnionMember5IntersectionMember1Type.Quote,
         };
@@ -3242,7 +4486,30 @@ public class UnionMember5Test : TestBase
         string expectedBorderColor = "border_color";
         string expectedFontSize = "font_size";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         ApiEnum<string, UnionMember5IntersectionMember1Type> expectedType =
             UnionMember5IntersectionMember1Type.Quote;
@@ -3287,7 +4554,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = UnionMember5IntersectionMember1Type.Quote,
         };
@@ -3308,7 +4598,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         Assert.Null(model.Align);
@@ -3332,7 +4645,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         model.Validate();
@@ -3351,7 +4687,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -3380,7 +4739,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -3509,7 +4891,30 @@ public class UnionMember5Test : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = UnionMember5IntersectionMember1Type.Quote,
         };
@@ -3704,9 +5109,1545 @@ public class UnionMember6Test : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        List<string> expectedChannels = ["string"];
+        string expectedIf = "if";
+        string expectedLoop = "loop";
+        string expectedRef = "ref";
+        List<ElementalListItemNode> expectedElements =
+        [
+            new()
+            {
+                Elements =
+                [
+                    new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                ],
+                Type = ElementalListItemNodeType.ListItem,
+                ID = "id",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
+                If = "if",
+                Locales = new Dictionary<string, LocalesItem>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            Content = "content",
+                            Elements =
+                            [
+                                new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                            ],
+                            Href = "href",
+                            Raw = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Src = "src",
+                            Title = "title",
+                        }
+                    },
+                },
+                Loop = "loop",
+                Padding = "padding",
+            },
+        ];
+        ApiEnum<string, ListType> expectedListType = ListType.Ordered;
+        string expectedFontSize = "font_size";
+        string expectedImgHref = "imgHref";
+        string expectedImgSrc = "imgSrc";
+        string expectedLineHeight = "line_height";
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
+        string expectedPadding = "padding";
+        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
+            UnionMember6IntersectionMember1Type.List;
+
+        Assert.NotNull(model.Channels);
+        Assert.Equal(expectedChannels.Count, model.Channels.Count);
+        for (int i = 0; i < expectedChannels.Count; i++)
+        {
+            Assert.Equal(expectedChannels[i], model.Channels[i]);
+        }
+        Assert.Equal(expectedIf, model.If);
+        Assert.Equal(expectedLoop, model.Loop);
+        Assert.Equal(expectedRef, model.Ref);
+        Assert.Equal(expectedElements.Count, model.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], model.Elements[i]);
+        }
+        Assert.Equal(expectedListType, model.ListType);
+        Assert.Equal(expectedFontSize, model.FontSize);
+        Assert.Equal(expectedImgHref, model.ImgHref);
+        Assert.Equal(expectedImgSrc, model.ImgSrc);
+        Assert.Equal(expectedLineHeight, model.LineHeight);
+        Assert.NotNull(model.Locales);
+        Assert.Equal(expectedLocales.Count, model.Locales.Count);
+        foreach (var item in expectedLocales)
+        {
+            Assert.True(model.Locales.TryGetValue(item.Key, out var value));
+
+            Assert.Equal(value, model.Locales[item.Key]);
+        }
+        Assert.Equal(expectedPadding, model.Padding);
+        Assert.Equal(expectedType, model.Type);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<UnionMember6>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<UnionMember6>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        List<string> expectedChannels = ["string"];
+        string expectedIf = "if";
+        string expectedLoop = "loop";
+        string expectedRef = "ref";
+        List<ElementalListItemNode> expectedElements =
+        [
+            new()
+            {
+                Elements =
+                [
+                    new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                ],
+                Type = ElementalListItemNodeType.ListItem,
+                ID = "id",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
+                If = "if",
+                Locales = new Dictionary<string, LocalesItem>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            Content = "content",
+                            Elements =
+                            [
+                                new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                            ],
+                            Href = "href",
+                            Raw = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Src = "src",
+                            Title = "title",
+                        }
+                    },
+                },
+                Loop = "loop",
+                Padding = "padding",
+            },
+        ];
+        ApiEnum<string, ListType> expectedListType = ListType.Ordered;
+        string expectedFontSize = "font_size";
+        string expectedImgHref = "imgHref";
+        string expectedImgSrc = "imgSrc";
+        string expectedLineHeight = "line_height";
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
+        string expectedPadding = "padding";
+        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
+            UnionMember6IntersectionMember1Type.List;
+
+        Assert.NotNull(deserialized.Channels);
+        Assert.Equal(expectedChannels.Count, deserialized.Channels.Count);
+        for (int i = 0; i < expectedChannels.Count; i++)
+        {
+            Assert.Equal(expectedChannels[i], deserialized.Channels[i]);
+        }
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.Equal(expectedLoop, deserialized.Loop);
+        Assert.Equal(expectedRef, deserialized.Ref);
+        Assert.Equal(expectedElements.Count, deserialized.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], deserialized.Elements[i]);
+        }
+        Assert.Equal(expectedListType, deserialized.ListType);
+        Assert.Equal(expectedFontSize, deserialized.FontSize);
+        Assert.Equal(expectedImgHref, deserialized.ImgHref);
+        Assert.Equal(expectedImgSrc, deserialized.ImgSrc);
+        Assert.Equal(expectedLineHeight, deserialized.LineHeight);
+        Assert.NotNull(deserialized.Locales);
+        Assert.Equal(expectedLocales.Count, deserialized.Locales.Count);
+        foreach (var item in expectedLocales)
+        {
+            Assert.True(deserialized.Locales.TryGetValue(item.Key, out var value));
+
+            Assert.Equal(value, deserialized.Locales[item.Key]);
+        }
+        Assert.Equal(expectedPadding, deserialized.Padding);
+        Assert.Equal(expectedType, deserialized.Type);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+        };
+
+        Assert.Null(model.Type);
+        Assert.False(model.RawData.ContainsKey("type"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+
+            // Null should be interpreted as omitted for these properties
+            Type = null,
+        };
+
+        Assert.Null(model.Type);
+        Assert.False(model.RawData.ContainsKey("type"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+
+            // Null should be interpreted as omitted for these properties
+            Type = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new UnionMember6
+        {
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        Assert.Null(model.Channels);
+        Assert.False(model.RawData.ContainsKey("channels"));
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Loop);
+        Assert.False(model.RawData.ContainsKey("loop"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
+        Assert.Null(model.FontSize);
+        Assert.False(model.RawData.ContainsKey("font_size"));
+        Assert.Null(model.ImgHref);
+        Assert.False(model.RawData.ContainsKey("imgHref"));
+        Assert.Null(model.ImgSrc);
+        Assert.False(model.RawData.ContainsKey("imgSrc"));
+        Assert.Null(model.LineHeight);
+        Assert.False(model.RawData.ContainsKey("line_height"));
+        Assert.Null(model.Locales);
+        Assert.False(model.RawData.ContainsKey("locales"));
+        Assert.Null(model.Padding);
+        Assert.False(model.RawData.ContainsKey("padding"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new UnionMember6
+        {
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new UnionMember6
+        {
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            Type = UnionMember6IntersectionMember1Type.List,
+
+            Channels = null,
+            If = null,
+            Loop = null,
+            Ref = null,
+            FontSize = null,
+            ImgHref = null,
+            ImgSrc = null,
+            LineHeight = null,
+            Locales = null,
+            Padding = null,
+        };
+
+        Assert.Null(model.Channels);
+        Assert.True(model.RawData.ContainsKey("channels"));
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Loop);
+        Assert.True(model.RawData.ContainsKey("loop"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
+        Assert.Null(model.FontSize);
+        Assert.True(model.RawData.ContainsKey("font_size"));
+        Assert.Null(model.ImgHref);
+        Assert.True(model.RawData.ContainsKey("imgHref"));
+        Assert.Null(model.ImgSrc);
+        Assert.True(model.RawData.ContainsKey("imgSrc"));
+        Assert.Null(model.LineHeight);
+        Assert.True(model.RawData.ContainsKey("line_height"));
+        Assert.Null(model.Locales);
+        Assert.True(model.RawData.ContainsKey("locales"));
+        Assert.Null(model.Padding);
+        Assert.True(model.RawData.ContainsKey("padding"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new UnionMember6
+        {
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            Type = UnionMember6IntersectionMember1Type.List,
+
+            Channels = null,
+            If = null,
+            Loop = null,
+            Ref = null,
+            FontSize = null,
+            ImgHref = null,
+            ImgSrc = null,
+            LineHeight = null,
+            Locales = null,
+            Padding = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new UnionMember6
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
+            Elements =
+            [
+                new()
+                {
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Type = ElementalListItemNodeType.ListItem,
+                    ID = "id",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
+                    If = "if",
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
+                    Loop = "loop",
+                    Padding = "padding",
+                },
+            ],
+            ListType = ListType.Ordered,
+            FontSize = "font_size",
+            ImgHref = "imgHref",
+            ImgSrc = "imgSrc",
+            LineHeight = "line_height",
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Padding = "padding",
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        UnionMember6 copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class UnionMember6IntersectionMember1Test : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new UnionMember6IntersectionMember1
+        {
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
+            UnionMember6IntersectionMember1Type.List;
+
+        Assert.Equal(expectedType, model.Type);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new UnionMember6IntersectionMember1
+        {
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<UnionMember6IntersectionMember1>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new UnionMember6IntersectionMember1
+        {
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<UnionMember6IntersectionMember1>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
+            UnionMember6IntersectionMember1Type.List;
+
+        Assert.Equal(expectedType, deserialized.Type);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new UnionMember6IntersectionMember1
+        {
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new UnionMember6IntersectionMember1 { };
+
+        Assert.Null(model.Type);
+        Assert.False(model.RawData.ContainsKey("type"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new UnionMember6IntersectionMember1 { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new UnionMember6IntersectionMember1
+        {
+            // Null should be interpreted as omitted for these properties
+            Type = null,
+        };
+
+        Assert.Null(model.Type);
+        Assert.False(model.RawData.ContainsKey("type"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new UnionMember6IntersectionMember1
+        {
+            // Null should be interpreted as omitted for these properties
+            Type = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new UnionMember6IntersectionMember1
+        {
+            Type = UnionMember6IntersectionMember1Type.List,
+        };
+
+        UnionMember6IntersectionMember1 copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class UnionMember6IntersectionMember1TypeTest : TestBase
+{
+    [Theory]
+    [InlineData(UnionMember6IntersectionMember1Type.List)]
+    public void Validation_Works(UnionMember6IntersectionMember1Type rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, UnionMember6IntersectionMember1Type> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, UnionMember6IntersectionMember1Type>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(UnionMember6IntersectionMember1Type.List)]
+    public void SerializationRoundtrip_Works(UnionMember6IntersectionMember1Type rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, UnionMember6IntersectionMember1Type> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, UnionMember6IntersectionMember1Type>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, UnionMember6IntersectionMember1Type>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, UnionMember6IntersectionMember1Type>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class UnionMember7Test : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new UnionMember7
+        {
+            Channels = ["string"],
+            If = "if",
+            Loop = "loop",
+            Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         List<string> expectedChannels = ["string"];
@@ -3714,9 +6655,32 @@ public class UnionMember6Test : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
-        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
-            UnionMember6IntersectionMember1Type.Html;
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
+        ApiEnum<string, UnionMember7IntersectionMember1Type> expectedType =
+            UnionMember7IntersectionMember1Type.Html;
 
         Assert.NotNull(model.Channels);
         Assert.Equal(expectedChannels.Count, model.Channels.Count);
@@ -3742,19 +6706,42 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<UnionMember6>(
+        var deserialized = JsonSerializer.Deserialize<UnionMember7>(
             json,
             ModelBase.SerializerOptions
         );
@@ -3765,19 +6752,42 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<UnionMember6>(
+        var deserialized = JsonSerializer.Deserialize<UnionMember7>(
             element,
             ModelBase.SerializerOptions
         );
@@ -3788,9 +6798,32 @@ public class UnionMember6Test : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
-        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
-            UnionMember6IntersectionMember1Type.Html;
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
+        ApiEnum<string, UnionMember7IntersectionMember1Type> expectedType =
+            UnionMember7IntersectionMember1Type.Html;
 
         Assert.NotNull(deserialized.Channels);
         Assert.Equal(expectedChannels.Count, deserialized.Channels.Count);
@@ -3816,15 +6849,38 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         model.Validate();
@@ -3833,14 +6889,37 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         Assert.Null(model.Type);
@@ -3850,14 +6929,37 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesUnsetValidation_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         model.Validate();
@@ -3866,14 +6968,37 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -3886,14 +7011,37 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -3905,10 +7053,10 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Content = "content",
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         Assert.Null(model.Channels);
@@ -3926,10 +7074,10 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNullablePropertiesUnsetValidation_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Content = "content",
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         model.Validate();
@@ -3938,10 +7086,10 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Content = "content",
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
 
             Channels = null,
             If = null,
@@ -3965,10 +7113,10 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Content = "content",
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
 
             Channels = null,
             If = null,
@@ -3983,35 +7131,58 @@ public class UnionMember6Test : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new UnionMember6
+        var model = new UnionMember7
         {
             Channels = ["string"],
             If = "if",
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
-        UnionMember6 copied = new(model);
+        UnionMember7 copied = new(model);
 
         Assert.Equal(model, copied);
     }
 }
 
-public class UnionMember6IntersectionMember1Test : TestBase
+public class UnionMember7IntersectionMember1Test : TestBase
 {
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new UnionMember6IntersectionMember1
+        var model = new UnionMember7IntersectionMember1
         {
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
-        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
-            UnionMember6IntersectionMember1Type.Html;
+        ApiEnum<string, UnionMember7IntersectionMember1Type> expectedType =
+            UnionMember7IntersectionMember1Type.Html;
 
         Assert.Equal(expectedType, model.Type);
     }
@@ -4019,13 +7190,13 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new UnionMember6IntersectionMember1
+        var model = new UnionMember7IntersectionMember1
         {
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<UnionMember6IntersectionMember1>(
+        var deserialized = JsonSerializer.Deserialize<UnionMember7IntersectionMember1>(
             json,
             ModelBase.SerializerOptions
         );
@@ -4036,20 +7207,20 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new UnionMember6IntersectionMember1
+        var model = new UnionMember7IntersectionMember1
         {
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<UnionMember6IntersectionMember1>(
+        var deserialized = JsonSerializer.Deserialize<UnionMember7IntersectionMember1>(
             element,
             ModelBase.SerializerOptions
         );
         Assert.NotNull(deserialized);
 
-        ApiEnum<string, UnionMember6IntersectionMember1Type> expectedType =
-            UnionMember6IntersectionMember1Type.Html;
+        ApiEnum<string, UnionMember7IntersectionMember1Type> expectedType =
+            UnionMember7IntersectionMember1Type.Html;
 
         Assert.Equal(expectedType, deserialized.Type);
     }
@@ -4057,9 +7228,9 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new UnionMember6IntersectionMember1
+        var model = new UnionMember7IntersectionMember1
         {
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
         model.Validate();
@@ -4068,7 +7239,7 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
     {
-        var model = new UnionMember6IntersectionMember1 { };
+        var model = new UnionMember7IntersectionMember1 { };
 
         Assert.Null(model.Type);
         Assert.False(model.RawData.ContainsKey("type"));
@@ -4077,7 +7248,7 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesUnsetValidation_Works()
     {
-        var model = new UnionMember6IntersectionMember1 { };
+        var model = new UnionMember7IntersectionMember1 { };
 
         model.Validate();
     }
@@ -4085,7 +7256,7 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
     {
-        var model = new UnionMember6IntersectionMember1
+        var model = new UnionMember7IntersectionMember1
         {
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -4098,7 +7269,7 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void OptionalNonNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new UnionMember6IntersectionMember1
+        var model = new UnionMember7IntersectionMember1
         {
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -4110,25 +7281,25 @@ public class UnionMember6IntersectionMember1Test : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new UnionMember6IntersectionMember1
+        var model = new UnionMember7IntersectionMember1
         {
-            Type = UnionMember6IntersectionMember1Type.Html,
+            Type = UnionMember7IntersectionMember1Type.Html,
         };
 
-        UnionMember6IntersectionMember1 copied = new(model);
+        UnionMember7IntersectionMember1 copied = new(model);
 
         Assert.Equal(model, copied);
     }
 }
 
-public class UnionMember6IntersectionMember1TypeTest : TestBase
+public class UnionMember7IntersectionMember1TypeTest : TestBase
 {
     [Theory]
-    [InlineData(UnionMember6IntersectionMember1Type.Html)]
-    public void Validation_Works(UnionMember6IntersectionMember1Type rawValue)
+    [InlineData(UnionMember7IntersectionMember1Type.Html)]
+    public void Validation_Works(UnionMember7IntersectionMember1Type rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, UnionMember6IntersectionMember1Type> value = rawValue;
+        ApiEnum<string, UnionMember7IntersectionMember1Type> value = rawValue;
         value.Validate();
     }
 
@@ -4136,7 +7307,7 @@ public class UnionMember6IntersectionMember1TypeTest : TestBase
     public void InvalidEnumValidationThrows_Works()
     {
         var value = JsonSerializer.Deserialize<
-            ApiEnum<string, UnionMember6IntersectionMember1Type>
+            ApiEnum<string, UnionMember7IntersectionMember1Type>
         >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
 
         Assert.NotNull(value);
@@ -4144,15 +7315,15 @@ public class UnionMember6IntersectionMember1TypeTest : TestBase
     }
 
     [Theory]
-    [InlineData(UnionMember6IntersectionMember1Type.Html)]
-    public void SerializationRoundtrip_Works(UnionMember6IntersectionMember1Type rawValue)
+    [InlineData(UnionMember7IntersectionMember1Type.Html)]
+    public void SerializationRoundtrip_Works(UnionMember7IntersectionMember1Type rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, UnionMember6IntersectionMember1Type> value = rawValue;
+        ApiEnum<string, UnionMember7IntersectionMember1Type> value = rawValue;
 
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, UnionMember6IntersectionMember1Type>
+            ApiEnum<string, UnionMember7IntersectionMember1Type>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -4162,11 +7333,11 @@ public class UnionMember6IntersectionMember1TypeTest : TestBase
     public void InvalidEnumSerializationRoundtrip_Works()
     {
         var value = JsonSerializer.Deserialize<
-            ApiEnum<string, UnionMember6IntersectionMember1Type>
+            ApiEnum<string, UnionMember7IntersectionMember1Type>
         >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, UnionMember6IntersectionMember1Type>
+            ApiEnum<string, UnionMember7IntersectionMember1Type>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);

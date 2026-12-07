@@ -17,7 +17,30 @@ public class ElementalHtmlNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         List<string> expectedChannels = ["string"];
@@ -25,7 +48,30 @@ public class ElementalHtmlNodeTest : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
 
         Assert.NotNull(model.Channels);
         Assert.Equal(expectedChannels.Count, model.Channels.Count);
@@ -57,7 +103,30 @@ public class ElementalHtmlNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -79,7 +148,30 @@ public class ElementalHtmlNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -94,7 +186,30 @@ public class ElementalHtmlNodeTest : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
 
         Assert.NotNull(deserialized.Channels);
         Assert.Equal(expectedChannels.Count, deserialized.Channels.Count);
@@ -126,7 +241,30 @@ public class ElementalHtmlNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         model.Validate();
@@ -210,7 +348,30 @@ public class ElementalHtmlNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         ElementalHtmlNode copied = new(model);
@@ -227,11 +388,57 @@ public class ElementalHtmlNodeIntersectionMember1Test : TestBase
         var model = new ElementalHtmlNodeIntersectionMember1
         {
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
 
         Assert.Equal(expectedContent, model.Content);
         Assert.NotNull(model.Locales);
@@ -250,7 +457,30 @@ public class ElementalHtmlNodeIntersectionMember1Test : TestBase
         var model = new ElementalHtmlNodeIntersectionMember1
         {
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -268,7 +498,30 @@ public class ElementalHtmlNodeIntersectionMember1Test : TestBase
         var model = new ElementalHtmlNodeIntersectionMember1
         {
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -279,7 +532,30 @@ public class ElementalHtmlNodeIntersectionMember1Test : TestBase
         Assert.NotNull(deserialized);
 
         string expectedContent = "content";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
 
         Assert.Equal(expectedContent, deserialized.Content);
         Assert.NotNull(deserialized.Locales);
@@ -298,7 +574,30 @@ public class ElementalHtmlNodeIntersectionMember1Test : TestBase
         var model = new ElementalHtmlNodeIntersectionMember1
         {
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         model.Validate();
@@ -354,7 +653,30 @@ public class ElementalHtmlNodeIntersectionMember1Test : TestBase
         var model = new ElementalHtmlNodeIntersectionMember1
         {
             Content = "content",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         ElementalHtmlNodeIntersectionMember1 copied = new(model);

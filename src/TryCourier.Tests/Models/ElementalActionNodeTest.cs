@@ -26,7 +26,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -44,7 +67,30 @@ public class ElementalActionNodeTest : TestBase
         string expectedBorderSize = "border_size";
         bool expectedDisableTracking = true;
         string expectedFontSize = "font_size";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedPadding = "padding";
         ApiEnum<string, Style> expectedStyle = Style.Button;
 
@@ -96,7 +142,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -128,7 +197,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -153,7 +245,30 @@ public class ElementalActionNodeTest : TestBase
         string expectedBorderSize = "border_size";
         bool expectedDisableTracking = true;
         string expectedFontSize = "font_size";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedPadding = "padding";
         ApiEnum<string, Style> expectedStyle = Style.Button;
 
@@ -205,7 +320,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -230,7 +368,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -256,7 +417,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -281,7 +465,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
 
@@ -310,7 +517,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
 
@@ -469,7 +699,30 @@ public class ElementalActionNodeTest : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -496,7 +749,30 @@ public class IntersectionMember1Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -510,7 +786,30 @@ public class IntersectionMember1Test : TestBase
         string expectedBorderSize = "border_size";
         bool expectedDisableTracking = true;
         string expectedFontSize = "font_size";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedPadding = "padding";
         ApiEnum<string, Style> expectedStyle = Style.Button;
 
@@ -549,7 +848,30 @@ public class IntersectionMember1Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -577,7 +899,30 @@ public class IntersectionMember1Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -598,7 +943,30 @@ public class IntersectionMember1Test : TestBase
         string expectedBorderSize = "border_size";
         bool expectedDisableTracking = true;
         string expectedFontSize = "font_size";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedPadding = "padding";
         ApiEnum<string, Style> expectedStyle = Style.Button;
 
@@ -637,7 +1005,30 @@ public class IntersectionMember1Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };
@@ -759,7 +1150,30 @@ public class IntersectionMember1Test : TestBase
             BorderSize = "border_size",
             DisableTracking = true,
             FontSize = "font_size",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Padding = "padding",
             Style = Style.Button,
         };

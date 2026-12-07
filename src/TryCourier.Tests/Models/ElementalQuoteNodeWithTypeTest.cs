@@ -22,7 +22,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
         };
@@ -36,7 +59,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
         string expectedBorderColor = "border_color";
         string expectedFontSize = "font_size";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type> expectedType =
             ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote;
@@ -81,7 +127,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
         };
@@ -109,7 +178,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
         };
@@ -130,7 +222,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
         string expectedBorderColor = "border_color";
         string expectedFontSize = "font_size";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type> expectedType =
             ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote;
@@ -175,7 +290,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
         };
@@ -196,7 +334,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         Assert.Null(model.Align);
@@ -220,7 +381,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
         };
 
         model.Validate();
@@ -239,7 +423,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -268,7 +475,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -397,7 +627,30 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
             BorderColor = "border_color",
             FontSize = "font_size",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             TextStyle = TextStyle.Text,
             Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
         };

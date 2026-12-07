@@ -28,7 +28,9 @@ public class AudienceUpdateParamsTest : TestBase
                         Value = "US",
                     },
                 ],
-                Operator = Models::AudienceFilterConfigOperator.And,
+                Operator = "AND",
+                Path = "path",
+                Value = "string",
             },
             Name = "Engaged US Users",
             Operator = Operator.And,
@@ -48,7 +50,9 @@ public class AudienceUpdateParamsTest : TestBase
                     Value = "US",
                 },
             ],
-            Operator = Models::AudienceFilterConfigOperator.And,
+            Operator = "AND",
+            Path = "path",
+            Value = "string",
         };
         string expectedName = "Engaged US Users";
         ApiEnum<string, Operator> expectedOperator = Operator.And;
@@ -129,7 +133,9 @@ public class AudienceUpdateParamsTest : TestBase
                         Value = "US",
                     },
                 ],
-                Operator = Models::AudienceFilterConfigOperator.And,
+                Operator = "AND",
+                Path = "path",
+                Value = "string",
             },
             Name = "Engaged US Users",
             Operator = Operator.And,

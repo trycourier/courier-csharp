@@ -30,13 +30,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -72,11 +112,54 @@ public class JourneyTemplateGetResponseTest : TestBase
                     Bold = "bold",
                     Color = "color",
                     Content = "content",
+                    Elements =
+                    [
+                        new()
+                        {
+                            Type = ElementalTextContentType.String,
+                            AltText = "alt_text",
+                            Bold = true,
+                            Color = "color",
+                            Content = "content",
+                            DisableTracking = true,
+                            FontSize = "font_size",
+                            Highlight = "highlight",
+                            Href = "href",
+                            Italic = true,
+                            Src = "src",
+                            Strikethrough = true,
+                            Underline = true,
+                            Width = "width",
+                        },
+                    ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
                     Italic = "italic",
                     LineHeight = "line_height",
-                    Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
                     Strikethrough = "strikethrough",
                     TextStyle = TextStyle.Text,
                     Underline = "underline",
@@ -132,13 +215,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -188,13 +311,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -237,11 +400,54 @@ public class JourneyTemplateGetResponseTest : TestBase
                     Bold = "bold",
                     Color = "color",
                     Content = "content",
+                    Elements =
+                    [
+                        new()
+                        {
+                            Type = ElementalTextContentType.String,
+                            AltText = "alt_text",
+                            Bold = true,
+                            Color = "color",
+                            Content = "content",
+                            DisableTracking = true,
+                            FontSize = "font_size",
+                            Highlight = "highlight",
+                            Href = "href",
+                            Italic = true,
+                            Src = "src",
+                            Strikethrough = true,
+                            Underline = true,
+                            Width = "width",
+                        },
+                    ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
                     Italic = "italic",
                     LineHeight = "line_height",
-                    Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
                     Strikethrough = "strikethrough",
                     TextStyle = TextStyle.Text,
                     Underline = "underline",
@@ -297,13 +503,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -347,13 +593,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -398,13 +684,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -446,13 +772,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -501,13 +867,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -553,13 +959,53 @@ public class JourneyTemplateGetResponseTest : TestBase
                         Bold = "bold",
                         Color = "color",
                         Content = "content",
+                        Elements =
+                        [
+                            new()
+                            {
+                                Type = ElementalTextContentType.String,
+                                AltText = "alt_text",
+                                Bold = true,
+                                Color = "color",
+                                Content = "content",
+                                DisableTracking = true,
+                                FontSize = "font_size",
+                                Highlight = "highlight",
+                                Href = "href",
+                                Italic = true,
+                                Src = "src",
+                                Strikethrough = true,
+                                Underline = true,
+                                Width = "width",
+                            },
+                        ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
                         Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
-                            { "foo", new("content") },
+                            {
+                                "foo",
+                                new()
+                                {
+                                    Content = "content",
+                                    Elements =
+                                    [
+                                        new Dictionary<string, JsonElement>()
+                                        {
+                                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                                        },
+                                    ],
+                                    Href = "href",
+                                    Raw = new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                    Src = "src",
+                                    Title = "title",
+                                }
+                            },
                         },
                         Strikethrough = "strikethrough",
                         TextStyle = TextStyle.Text,
@@ -666,11 +1112,54 @@ public class JourneyTemplateGetResponseContentTest : TestBase
                     Bold = "bold",
                     Color = "color",
                     Content = "content",
+                    Elements =
+                    [
+                        new()
+                        {
+                            Type = ElementalTextContentType.String,
+                            AltText = "alt_text",
+                            Bold = true,
+                            Color = "color",
+                            Content = "content",
+                            DisableTracking = true,
+                            FontSize = "font_size",
+                            Highlight = "highlight",
+                            Href = "href",
+                            Italic = true,
+                            Src = "src",
+                            Strikethrough = true,
+                            Underline = true,
+                            Width = "width",
+                        },
+                    ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
                     Italic = "italic",
                     LineHeight = "line_height",
-                    Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
                     Strikethrough = "strikethrough",
                     TextStyle = TextStyle.Text,
                     Underline = "underline",
@@ -692,11 +1181,54 @@ public class JourneyTemplateGetResponseContentTest : TestBase
                 Bold = "bold",
                 Color = "color",
                 Content = "content",
+                Elements =
+                [
+                    new()
+                    {
+                        Type = ElementalTextContentType.String,
+                        AltText = "alt_text",
+                        Bold = true,
+                        Color = "color",
+                        Content = "content",
+                        DisableTracking = true,
+                        FontSize = "font_size",
+                        Highlight = "highlight",
+                        Href = "href",
+                        Italic = true,
+                        Src = "src",
+                        Strikethrough = true,
+                        Underline = true,
+                        Width = "width",
+                    },
+                ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
                 Italic = "italic",
                 LineHeight = "line_height",
-                Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                Locales = new Dictionary<string, LocalesItem>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            Content = "content",
+                            Elements =
+                            [
+                                new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                            ],
+                            Href = "href",
+                            Raw = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Src = "src",
+                            Title = "title",
+                        }
+                    },
+                },
                 Strikethrough = "strikethrough",
                 TextStyle = TextStyle.Text,
                 Underline = "underline",
@@ -731,11 +1263,54 @@ public class JourneyTemplateGetResponseContentTest : TestBase
                     Bold = "bold",
                     Color = "color",
                     Content = "content",
+                    Elements =
+                    [
+                        new()
+                        {
+                            Type = ElementalTextContentType.String,
+                            AltText = "alt_text",
+                            Bold = true,
+                            Color = "color",
+                            Content = "content",
+                            DisableTracking = true,
+                            FontSize = "font_size",
+                            Highlight = "highlight",
+                            Href = "href",
+                            Italic = true,
+                            Src = "src",
+                            Strikethrough = true,
+                            Underline = true,
+                            Width = "width",
+                        },
+                    ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
                     Italic = "italic",
                     LineHeight = "line_height",
-                    Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
                     Strikethrough = "strikethrough",
                     TextStyle = TextStyle.Text,
                     Underline = "underline",
@@ -771,11 +1346,54 @@ public class JourneyTemplateGetResponseContentTest : TestBase
                     Bold = "bold",
                     Color = "color",
                     Content = "content",
+                    Elements =
+                    [
+                        new()
+                        {
+                            Type = ElementalTextContentType.String,
+                            AltText = "alt_text",
+                            Bold = true,
+                            Color = "color",
+                            Content = "content",
+                            DisableTracking = true,
+                            FontSize = "font_size",
+                            Highlight = "highlight",
+                            Href = "href",
+                            Italic = true,
+                            Src = "src",
+                            Strikethrough = true,
+                            Underline = true,
+                            Width = "width",
+                        },
+                    ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
                     Italic = "italic",
                     LineHeight = "line_height",
-                    Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
                     Strikethrough = "strikethrough",
                     TextStyle = TextStyle.Text,
                     Underline = "underline",
@@ -804,11 +1422,54 @@ public class JourneyTemplateGetResponseContentTest : TestBase
                 Bold = "bold",
                 Color = "color",
                 Content = "content",
+                Elements =
+                [
+                    new()
+                    {
+                        Type = ElementalTextContentType.String,
+                        AltText = "alt_text",
+                        Bold = true,
+                        Color = "color",
+                        Content = "content",
+                        DisableTracking = true,
+                        FontSize = "font_size",
+                        Highlight = "highlight",
+                        Href = "href",
+                        Italic = true,
+                        Src = "src",
+                        Strikethrough = true,
+                        Underline = true,
+                        Width = "width",
+                    },
+                ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
                 Italic = "italic",
                 LineHeight = "line_height",
-                Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                Locales = new Dictionary<string, LocalesItem>()
+                {
+                    {
+                        "foo",
+                        new()
+                        {
+                            Content = "content",
+                            Elements =
+                            [
+                                new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                            ],
+                            Href = "href",
+                            Raw = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                            Src = "src",
+                            Title = "title",
+                        }
+                    },
+                },
                 Strikethrough = "strikethrough",
                 TextStyle = TextStyle.Text,
                 Underline = "underline",
@@ -843,11 +1504,54 @@ public class JourneyTemplateGetResponseContentTest : TestBase
                     Bold = "bold",
                     Color = "color",
                     Content = "content",
+                    Elements =
+                    [
+                        new()
+                        {
+                            Type = ElementalTextContentType.String,
+                            AltText = "alt_text",
+                            Bold = true,
+                            Color = "color",
+                            Content = "content",
+                            DisableTracking = true,
+                            FontSize = "font_size",
+                            Highlight = "highlight",
+                            Href = "href",
+                            Italic = true,
+                            Src = "src",
+                            Strikethrough = true,
+                            Underline = true,
+                            Width = "width",
+                        },
+                    ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
                     Italic = "italic",
                     LineHeight = "line_height",
-                    Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
                     Strikethrough = "strikethrough",
                     TextStyle = TextStyle.Text,
                     Underline = "underline",
@@ -877,11 +1581,54 @@ public class JourneyTemplateGetResponseContentTest : TestBase
                     Bold = "bold",
                     Color = "color",
                     Content = "content",
+                    Elements =
+                    [
+                        new()
+                        {
+                            Type = ElementalTextContentType.String,
+                            AltText = "alt_text",
+                            Bold = true,
+                            Color = "color",
+                            Content = "content",
+                            DisableTracking = true,
+                            FontSize = "font_size",
+                            Highlight = "highlight",
+                            Href = "href",
+                            Italic = true,
+                            Src = "src",
+                            Strikethrough = true,
+                            Underline = true,
+                            Width = "width",
+                        },
+                    ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
                     Italic = "italic",
                     LineHeight = "line_height",
-                    Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+                    Locales = new Dictionary<string, LocalesItem>()
+                    {
+                        {
+                            "foo",
+                            new()
+                            {
+                                Content = "content",
+                                Elements =
+                                [
+                                    new Dictionary<string, JsonElement>()
+                                    {
+                                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                                    },
+                                ],
+                                Href = "href",
+                                Raw = new Dictionary<string, JsonElement>()
+                                {
+                                    { "foo", JsonSerializer.SerializeToElement("bar") },
+                                },
+                                Src = "src",
+                                Title = "title",
+                            }
+                        },
+                    },
                     Strikethrough = "strikethrough",
                     TextStyle = TextStyle.Text,
                     Underline = "underline",
