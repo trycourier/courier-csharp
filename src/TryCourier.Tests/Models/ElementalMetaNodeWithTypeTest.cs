@@ -114,70 +114,6 @@ public class ElementalMetaNodeWithTypeTest : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalMetaNodeWithType
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalMetaNodeWithType
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalMetaNodeWithType
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalMetaNodeWithType
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
         var model = new ElementalMetaNodeWithType
@@ -323,48 +259,6 @@ public class ElementalMetaNodeWithTypeIntersectionMember1Test : TestBase
         var model = new ElementalMetaNodeWithTypeIntersectionMember1
         {
             Type = ElementalMetaNodeWithTypeIntersectionMember1Type.Meta,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalMetaNodeWithTypeIntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalMetaNodeWithTypeIntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalMetaNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalMetaNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();

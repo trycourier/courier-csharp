@@ -72,24 +72,16 @@ public sealed record class ElementalMetaNodeWithType : JsonModel
         init { this._rawData.Set("title", value); }
     }
 
-    public ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalMetaNode(
@@ -110,7 +102,7 @@ public sealed record class ElementalMetaNodeWithType : JsonModel
         _ = this.Loop;
         _ = this.Ref;
         _ = this.Title;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalMetaNodeWithType() { }
@@ -141,6 +133,15 @@ public sealed record class ElementalMetaNodeWithType : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
+
+    [SetsRequiredMembers]
+    public ElementalMetaNodeWithType(
+        ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
+    }
 }
 
 class ElementalMetaNodeWithTypeFromRaw : IFromRawJson<ElementalMetaNodeWithType>
@@ -159,30 +160,22 @@ class ElementalMetaNodeWithTypeFromRaw : IFromRawJson<ElementalMetaNodeWithType>
 )]
 public sealed record class ElementalMetaNodeWithTypeIntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalMetaNodeWithTypeIntersectionMember1() { }
@@ -216,6 +209,15 @@ public sealed record class ElementalMetaNodeWithTypeIntersectionMember1 : JsonMo
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public ElementalMetaNodeWithTypeIntersectionMember1(
+        ApiEnum<string, ElementalMetaNodeWithTypeIntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 

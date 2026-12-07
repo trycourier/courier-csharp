@@ -246,24 +246,16 @@ public sealed record class ElementalActionNodeWithType : JsonModel
         init { this._rawData.Set("style", value); }
     }
 
-    public ApiEnum<string, global::TryCourier.Models.Type>? Type
+    public required ApiEnum<string, global::TryCourier.Models.Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, global::TryCourier.Models.Type>>(
+            return this._rawData.GetNotNullClass<ApiEnum<string, global::TryCourier.Models.Type>>(
                 "type"
             );
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalActionNode(
@@ -314,7 +306,7 @@ public sealed record class ElementalActionNodeWithType : JsonModel
         }
         _ = this.Padding;
         this.Style?.Validate();
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalActionNodeWithType() { }
@@ -363,30 +355,22 @@ class ElementalActionNodeWithTypeFromRaw : IFromRawJson<ElementalActionNodeWithT
 )]
 public sealed record class ElementalActionNodeWithTypeIntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, global::TryCourier.Models.Type>? Type
+    public required ApiEnum<string, global::TryCourier.Models.Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, global::TryCourier.Models.Type>>(
+            return this._rawData.GetNotNullClass<ApiEnum<string, global::TryCourier.Models.Type>>(
                 "type"
             );
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalActionNodeWithTypeIntersectionMember1() { }
@@ -420,6 +404,15 @@ public sealed record class ElementalActionNodeWithTypeIntersectionMember1 : Json
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public ElementalActionNodeWithTypeIntersectionMember1(
+        ApiEnum<string, global::TryCourier.Models.Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 

@@ -77,24 +77,16 @@ public sealed record class ElementalDividerNodeWithType : JsonModel
         init { this._rawData.Set("color", value); }
     }
 
-    public ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalDividerNode(
@@ -117,7 +109,7 @@ public sealed record class ElementalDividerNodeWithType : JsonModel
         _ = this.Loop;
         _ = this.Ref;
         _ = this.Color;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalDividerNodeWithType() { }
@@ -148,6 +140,15 @@ public sealed record class ElementalDividerNodeWithType : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
+
+    [SetsRequiredMembers]
+    public ElementalDividerNodeWithType(
+        ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
+    }
 }
 
 class ElementalDividerNodeWithTypeFromRaw : IFromRawJson<ElementalDividerNodeWithType>
@@ -166,30 +167,22 @@ class ElementalDividerNodeWithTypeFromRaw : IFromRawJson<ElementalDividerNodeWit
 )]
 public sealed record class ElementalDividerNodeWithTypeIntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalDividerNodeWithTypeIntersectionMember1() { }
@@ -223,6 +216,15 @@ public sealed record class ElementalDividerNodeWithTypeIntersectionMember1 : Jso
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public ElementalDividerNodeWithTypeIntersectionMember1(
+        ApiEnum<string, ElementalDividerNodeWithTypeIntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 

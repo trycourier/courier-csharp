@@ -193,12 +193,11 @@ public class ElementalImageNodeWithTypeTest : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = ElementalImageNodeWithTypeIntersectionMember1Type.Image,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -217,6 +216,7 @@ public class ElementalImageNodeWithTypeTest : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = ElementalImageNodeWithTypeIntersectionMember1Type.Image,
         };
 
         model.Validate();
@@ -238,16 +238,14 @@ public class ElementalImageNodeWithTypeTest : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = ElementalImageNodeWithTypeIntersectionMember1Type.Image,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -266,10 +264,10 @@ public class ElementalImageNodeWithTypeTest : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = ElementalImageNodeWithTypeIntersectionMember1Type.Image,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         model.Validate();
@@ -475,48 +473,6 @@ public class ElementalImageNodeWithTypeIntersectionMember1Test : TestBase
         var model = new ElementalImageNodeWithTypeIntersectionMember1
         {
             Type = ElementalImageNodeWithTypeIntersectionMember1Type.Image,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalImageNodeWithTypeIntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalImageNodeWithTypeIntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalImageNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalImageNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();

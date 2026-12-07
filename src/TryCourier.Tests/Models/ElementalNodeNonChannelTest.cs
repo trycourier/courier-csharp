@@ -1287,6 +1287,7 @@ public class UnionMember0Test : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = UnionMember0IntersectionMember1Type.Text,
         };
 
         Assert.Null(model.Align);
@@ -1295,8 +1296,6 @@ public class UnionMember0Test : TestBase
         Assert.False(model.RawData.ContainsKey("content"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -1360,6 +1359,7 @@ public class UnionMember0Test : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = UnionMember0IntersectionMember1Type.Text,
         };
 
         model.Validate();
@@ -1426,12 +1426,12 @@ public class UnionMember0Test : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = UnionMember0IntersectionMember1Type.Text,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             Content = null,
             TextStyle = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
@@ -1440,8 +1440,6 @@ public class UnionMember0Test : TestBase
         Assert.False(model.RawData.ContainsKey("content"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -1505,12 +1503,12 @@ public class UnionMember0Test : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = UnionMember0IntersectionMember1Type.Text,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             Content = null,
             TextStyle = null,
-            Type = null,
         };
 
         model.Validate();
@@ -1795,48 +1793,6 @@ public class UnionMember0IntersectionMember1Test : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember0IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember0IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember0IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember0IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void CopyConstructor_Works()
     {
         var model = new UnionMember0IntersectionMember1
@@ -2010,70 +1966,6 @@ public class UnionMember1Test : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember1
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember1
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember1
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember1
-        {
-            Channels = ["string"],
-            Loop = "loop",
-            Ref = "ref",
-            Title = "title",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
         var model = new UnionMember1 { Type = UnionMember1IntersectionMember1Type.Meta };
@@ -2213,48 +2105,6 @@ public class UnionMember1IntersectionMember1Test : TestBase
         var model = new UnionMember1IntersectionMember1
         {
             Type = UnionMember1IntersectionMember1Type.Meta,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember1IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember1IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember1IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember1IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();
@@ -2513,12 +2363,11 @@ public class UnionMember2Test : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = UnionMember2IntersectionMember1Type.Image,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -2537,6 +2386,7 @@ public class UnionMember2Test : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = UnionMember2IntersectionMember1Type.Image,
         };
 
         model.Validate();
@@ -2558,16 +2408,14 @@ public class UnionMember2Test : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = UnionMember2IntersectionMember1Type.Image,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -2586,10 +2434,10 @@ public class UnionMember2Test : TestBase
             Href = "href",
             Padding = "padding",
             Width = "width",
+            Type = UnionMember2IntersectionMember1Type.Image,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         model.Validate();
@@ -2793,48 +2641,6 @@ public class UnionMember2IntersectionMember1Test : TestBase
         var model = new UnionMember2IntersectionMember1
         {
             Type = UnionMember2IntersectionMember1Type.Image,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember2IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember2IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember2IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember2IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();
@@ -3304,12 +3110,11 @@ public class UnionMember3Test : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = UnionMember3IntersectionMember1Type.Action,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -3355,6 +3160,7 @@ public class UnionMember3Test : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = UnionMember3IntersectionMember1Type.Action,
         };
 
         model.Validate();
@@ -3403,16 +3209,14 @@ public class UnionMember3Test : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = UnionMember3IntersectionMember1Type.Action,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -3458,10 +3262,10 @@ public class UnionMember3Test : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = UnionMember3IntersectionMember1Type.Action,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         model.Validate();
@@ -3720,48 +3524,6 @@ public class UnionMember3IntersectionMember1Test : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember3IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember3IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember3IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember3IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void CopyConstructor_Works()
     {
         var model = new UnionMember3IntersectionMember1
@@ -3943,74 +3705,6 @@ public class UnionMember4Test : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember4
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember4
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember4
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember4
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
         var model = new UnionMember4 { Type = UnionMember4IntersectionMember1Type.Divider };
@@ -4157,48 +3851,6 @@ public class UnionMember4IntersectionMember1Test : TestBase
         var model = new UnionMember4IntersectionMember1
         {
             Type = UnionMember4IntersectionMember1Type.Divider,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember4IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember4IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember4IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember4IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();
@@ -4622,14 +4274,13 @@ public class UnionMember5Test : TestBase
                     }
                 },
             },
+            Type = UnionMember5IntersectionMember1Type.Quote,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -4669,6 +4320,7 @@ public class UnionMember5Test : TestBase
                     }
                 },
             },
+            Type = UnionMember5IntersectionMember1Type.Quote,
         };
 
         model.Validate();
@@ -4711,19 +4363,17 @@ public class UnionMember5Test : TestBase
                     }
                 },
             },
+            Type = UnionMember5IntersectionMember1Type.Quote,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             TextStyle = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -4763,11 +4413,11 @@ public class UnionMember5Test : TestBase
                     }
                 },
             },
+            Type = UnionMember5IntersectionMember1Type.Quote,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             TextStyle = null,
-            Type = null,
         };
 
         model.Validate();
@@ -4985,48 +4635,6 @@ public class UnionMember5IntersectionMember1Test : TestBase
         var model = new UnionMember5IntersectionMember1
         {
             Type = UnionMember5IntersectionMember1Type.Quote,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember5IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember5IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember5IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember5IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();
@@ -5694,370 +5302,6 @@ public class UnionMember6Test : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember6
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Elements =
-            [
-                new()
-                {
-                    Elements =
-                    [
-                        new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                    ],
-                    Type = ElementalListItemNodeType.ListItem,
-                    ID = "id",
-                    BackgroundColor = "background_color",
-                    BorderColor = "border_color",
-                    BorderSize = "border_size",
-                    If = "if",
-                    Locales = new Dictionary<string, LocalesItem>()
-                    {
-                        {
-                            "foo",
-                            new()
-                            {
-                                Content = "content",
-                                Elements =
-                                [
-                                    new Dictionary<string, JsonElement>()
-                                    {
-                                        { "foo", JsonSerializer.SerializeToElement("bar") },
-                                    },
-                                ],
-                                Href = "href",
-                                Raw = new Dictionary<string, JsonElement>()
-                                {
-                                    { "foo", JsonSerializer.SerializeToElement("bar") },
-                                },
-                                Src = "src",
-                                Title = "title",
-                            }
-                        },
-                    },
-                    Loop = "loop",
-                    Padding = "padding",
-                },
-            ],
-            ListType = ListType.Ordered,
-            FontSize = "font_size",
-            ImgHref = "imgHref",
-            ImgSrc = "imgSrc",
-            LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-            Padding = "padding",
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember6
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Elements =
-            [
-                new()
-                {
-                    Elements =
-                    [
-                        new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                    ],
-                    Type = ElementalListItemNodeType.ListItem,
-                    ID = "id",
-                    BackgroundColor = "background_color",
-                    BorderColor = "border_color",
-                    BorderSize = "border_size",
-                    If = "if",
-                    Locales = new Dictionary<string, LocalesItem>()
-                    {
-                        {
-                            "foo",
-                            new()
-                            {
-                                Content = "content",
-                                Elements =
-                                [
-                                    new Dictionary<string, JsonElement>()
-                                    {
-                                        { "foo", JsonSerializer.SerializeToElement("bar") },
-                                    },
-                                ],
-                                Href = "href",
-                                Raw = new Dictionary<string, JsonElement>()
-                                {
-                                    { "foo", JsonSerializer.SerializeToElement("bar") },
-                                },
-                                Src = "src",
-                                Title = "title",
-                            }
-                        },
-                    },
-                    Loop = "loop",
-                    Padding = "padding",
-                },
-            ],
-            ListType = ListType.Ordered,
-            FontSize = "font_size",
-            ImgHref = "imgHref",
-            ImgSrc = "imgSrc",
-            LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-            Padding = "padding",
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember6
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Elements =
-            [
-                new()
-                {
-                    Elements =
-                    [
-                        new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                    ],
-                    Type = ElementalListItemNodeType.ListItem,
-                    ID = "id",
-                    BackgroundColor = "background_color",
-                    BorderColor = "border_color",
-                    BorderSize = "border_size",
-                    If = "if",
-                    Locales = new Dictionary<string, LocalesItem>()
-                    {
-                        {
-                            "foo",
-                            new()
-                            {
-                                Content = "content",
-                                Elements =
-                                [
-                                    new Dictionary<string, JsonElement>()
-                                    {
-                                        { "foo", JsonSerializer.SerializeToElement("bar") },
-                                    },
-                                ],
-                                Href = "href",
-                                Raw = new Dictionary<string, JsonElement>()
-                                {
-                                    { "foo", JsonSerializer.SerializeToElement("bar") },
-                                },
-                                Src = "src",
-                                Title = "title",
-                            }
-                        },
-                    },
-                    Loop = "loop",
-                    Padding = "padding",
-                },
-            ],
-            ListType = ListType.Ordered,
-            FontSize = "font_size",
-            ImgHref = "imgHref",
-            ImgSrc = "imgSrc",
-            LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-            Padding = "padding",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember6
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Elements =
-            [
-                new()
-                {
-                    Elements =
-                    [
-                        new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                    ],
-                    Type = ElementalListItemNodeType.ListItem,
-                    ID = "id",
-                    BackgroundColor = "background_color",
-                    BorderColor = "border_color",
-                    BorderSize = "border_size",
-                    If = "if",
-                    Locales = new Dictionary<string, LocalesItem>()
-                    {
-                        {
-                            "foo",
-                            new()
-                            {
-                                Content = "content",
-                                Elements =
-                                [
-                                    new Dictionary<string, JsonElement>()
-                                    {
-                                        { "foo", JsonSerializer.SerializeToElement("bar") },
-                                    },
-                                ],
-                                Href = "href",
-                                Raw = new Dictionary<string, JsonElement>()
-                                {
-                                    { "foo", JsonSerializer.SerializeToElement("bar") },
-                                },
-                                Src = "src",
-                                Title = "title",
-                            }
-                        },
-                    },
-                    Loop = "loop",
-                    Padding = "padding",
-                },
-            ],
-            ListType = ListType.Ordered,
-            FontSize = "font_size",
-            ImgHref = "imgHref",
-            ImgSrc = "imgSrc",
-            LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-            Padding = "padding",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
         var model = new UnionMember6
@@ -6504,48 +5748,6 @@ public class UnionMember6IntersectionMember1Test : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember6IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember6IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember6IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember6IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void CopyConstructor_Works()
     {
         var model = new UnionMember6IntersectionMember1
@@ -6887,170 +6089,6 @@ public class UnionMember7Test : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember7
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Content = "content",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember7
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Content = "content",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember7
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Content = "content",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember7
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Content = "content",
-            Locales = new Dictionary<string, LocalesItem>()
-            {
-                {
-                    "foo",
-                    new()
-                    {
-                        Content = "content",
-                        Elements =
-                        [
-                            new Dictionary<string, JsonElement>()
-                            {
-                                { "foo", JsonSerializer.SerializeToElement("bar") },
-                            },
-                        ],
-                        Href = "href",
-                        Raw = new Dictionary<string, JsonElement>()
-                        {
-                            { "foo", JsonSerializer.SerializeToElement("bar") },
-                        },
-                        Src = "src",
-                        Title = "title",
-                    }
-                },
-            },
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
         var model = new UnionMember7
@@ -7231,48 +6269,6 @@ public class UnionMember7IntersectionMember1Test : TestBase
         var model = new UnionMember7IntersectionMember1
         {
             Type = UnionMember7IntersectionMember1Type.Html,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new UnionMember7IntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new UnionMember7IntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new UnionMember7IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new UnionMember7IntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();

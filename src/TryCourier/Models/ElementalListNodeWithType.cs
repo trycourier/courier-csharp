@@ -185,24 +185,16 @@ public sealed record class ElementalListNodeWithType : JsonModel
         init { this._rawData.Set("padding", value); }
     }
 
-    public ApiEnum<string, ElementalListNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalListNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalListNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalListNode(
@@ -248,7 +240,7 @@ public sealed record class ElementalListNodeWithType : JsonModel
             }
         }
         _ = this.Padding;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalListNodeWithType() { }
@@ -297,30 +289,22 @@ class ElementalListNodeWithTypeFromRaw : IFromRawJson<ElementalListNodeWithType>
 )]
 public sealed record class ElementalListNodeWithTypeIntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, ElementalListNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalListNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalListNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalListNodeWithTypeIntersectionMember1() { }
@@ -354,6 +338,15 @@ public sealed record class ElementalListNodeWithTypeIntersectionMember1 : JsonMo
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public ElementalListNodeWithTypeIntersectionMember1(
+        ApiEnum<string, ElementalListNodeWithTypeIntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 

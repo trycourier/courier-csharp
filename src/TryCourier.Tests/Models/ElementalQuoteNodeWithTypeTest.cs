@@ -358,14 +358,13 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
                     }
                 },
             },
+            Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -405,6 +404,7 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
                     }
                 },
             },
+            Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
         };
 
         model.Validate();
@@ -447,19 +447,17 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
                     }
                 },
             },
+            Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             TextStyle = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -499,11 +497,11 @@ public class ElementalQuoteNodeWithTypeTest : TestBase
                     }
                 },
             },
+            Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             TextStyle = null,
-            Type = null,
         };
 
         model.Validate();
@@ -723,48 +721,6 @@ public class ElementalQuoteNodeWithTypeIntersectionMember1Test : TestBase
         var model = new ElementalQuoteNodeWithTypeIntersectionMember1
         {
             Type = ElementalQuoteNodeWithTypeIntersectionMember1Type.Quote,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalQuoteNodeWithTypeIntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalQuoteNodeWithTypeIntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalQuoteNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalQuoteNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();

@@ -554,6 +554,7 @@ public class ElementalTextNodeWithTypeTest : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
         };
 
         Assert.Null(model.Align);
@@ -562,8 +563,6 @@ public class ElementalTextNodeWithTypeTest : TestBase
         Assert.False(model.RawData.ContainsKey("content"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -627,6 +626,7 @@ public class ElementalTextNodeWithTypeTest : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
         };
 
         model.Validate();
@@ -693,12 +693,12 @@ public class ElementalTextNodeWithTypeTest : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             Content = null,
             TextStyle = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
@@ -707,8 +707,6 @@ public class ElementalTextNodeWithTypeTest : TestBase
         Assert.False(model.RawData.ContainsKey("content"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -772,12 +770,12 @@ public class ElementalTextNodeWithTypeTest : TestBase
             },
             Strikethrough = "strikethrough",
             Underline = "underline",
+            Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
             Content = null,
             TextStyle = null,
-            Type = null,
         };
 
         model.Validate();
@@ -1056,48 +1054,6 @@ public class ElementalTextNodeWithTypeIntersectionMember1Test : TestBase
         var model = new ElementalTextNodeWithTypeIntersectionMember1
         {
             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalTextNodeWithTypeIntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalTextNodeWithTypeIntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalTextNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalTextNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();

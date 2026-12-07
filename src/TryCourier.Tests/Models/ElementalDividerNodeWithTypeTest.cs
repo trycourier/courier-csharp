@@ -122,74 +122,6 @@ public class ElementalDividerNodeWithTypeTest : TestBase
     }
 
     [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalDividerNodeWithType
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalDividerNodeWithType
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalDividerNodeWithType
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalDividerNodeWithType
-        {
-            Channels = ["string"],
-            If = "if",
-            Loop = "loop",
-            Ref = "ref",
-            Color = "color",
-
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
         var model = new ElementalDividerNodeWithType
@@ -344,48 +276,6 @@ public class ElementalDividerNodeWithTypeIntersectionMember1Test : TestBase
         var model = new ElementalDividerNodeWithTypeIntersectionMember1
         {
             Type = ElementalDividerNodeWithTypeIntersectionMember1Type.Divider,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalDividerNodeWithTypeIntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalDividerNodeWithTypeIntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalDividerNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalDividerNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();

@@ -174,24 +174,16 @@ public sealed record class ElementalQuoteNodeWithType : JsonModel
         }
     }
 
-    public ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalQuoteNode(
@@ -232,7 +224,7 @@ public sealed record class ElementalQuoteNodeWithType : JsonModel
             }
         }
         this.TextStyle?.Validate();
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalQuoteNodeWithType() { }
@@ -263,13 +255,6 @@ public sealed record class ElementalQuoteNodeWithType : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
-
-    [SetsRequiredMembers]
-    public ElementalQuoteNodeWithType(string content)
-        : this()
-    {
-        this.Content = content;
-    }
 }
 
 class ElementalQuoteNodeWithTypeFromRaw : IFromRawJson<ElementalQuoteNodeWithType>
@@ -288,30 +273,22 @@ class ElementalQuoteNodeWithTypeFromRaw : IFromRawJson<ElementalQuoteNodeWithTyp
 )]
 public sealed record class ElementalQuoteNodeWithTypeIntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type>? Type
+    public required ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public ElementalQuoteNodeWithTypeIntersectionMember1() { }
@@ -345,6 +322,15 @@ public sealed record class ElementalQuoteNodeWithTypeIntersectionMember1 : JsonM
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public ElementalQuoteNodeWithTypeIntersectionMember1(
+        ApiEnum<string, ElementalQuoteNodeWithTypeIntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
