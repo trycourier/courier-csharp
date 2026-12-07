@@ -402,12 +402,11 @@ public class ElementalActionNodeWithTypeTest : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = Type.Action,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -453,6 +452,7 @@ public class ElementalActionNodeWithTypeTest : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = Type.Action,
         };
 
         model.Validate();
@@ -501,16 +501,14 @@ public class ElementalActionNodeWithTypeTest : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = Type.Action,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         Assert.Null(model.Align);
         Assert.False(model.RawData.ContainsKey("align"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -556,10 +554,10 @@ public class ElementalActionNodeWithTypeTest : TestBase
             },
             Padding = "padding",
             Style = Style.Button,
+            Type = Type.Action,
 
             // Null should be interpreted as omitted for these properties
             Align = null,
-            Type = null,
         };
 
         model.Validate();
@@ -801,48 +799,6 @@ public class ElementalActionNodeWithTypeIntersectionMember1Test : TestBase
     public void Validation_Works()
     {
         var model = new ElementalActionNodeWithTypeIntersectionMember1 { Type = Type.Action };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalActionNodeWithTypeIntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalActionNodeWithTypeIntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalActionNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalActionNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
 
         model.Validate();
     }

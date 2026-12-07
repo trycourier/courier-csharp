@@ -1257,24 +1257,16 @@ public sealed record class UnionMember0 : JsonModel
         init { this._rawData.Set("underline", value); }
     }
 
-    public ApiEnum<string, UnionMember0IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember0IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember0IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalTextNode(UnionMember0 unionMember0) =>
@@ -1328,7 +1320,7 @@ public sealed record class UnionMember0 : JsonModel
         _ = this.Strikethrough;
         this.TextStyle?.Validate();
         _ = this.Underline;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember0() { }
@@ -1357,6 +1349,13 @@ public sealed record class UnionMember0 : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
+
+    [SetsRequiredMembers]
+    public UnionMember0(ApiEnum<string, UnionMember0IntersectionMember1Type> type)
+        : this()
+    {
+        this.Type = type;
+    }
 }
 
 class UnionMember0FromRaw : IFromRawJson<UnionMember0>
@@ -1374,30 +1373,22 @@ class UnionMember0FromRaw : IFromRawJson<UnionMember0>
 )]
 public sealed record class UnionMember0IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember0IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember0IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember0IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember0IntersectionMember1() { }
@@ -1429,6 +1420,15 @@ public sealed record class UnionMember0IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember0IntersectionMember1(
+        ApiEnum<string, UnionMember0IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
@@ -1542,24 +1542,16 @@ public sealed record class UnionMember1 : JsonModel
         init { this._rawData.Set("title", value); }
     }
 
-    public ApiEnum<string, UnionMember1IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember1IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember1IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalMetaNode(UnionMember1 unionMember1) =>
@@ -1578,7 +1570,7 @@ public sealed record class UnionMember1 : JsonModel
         _ = this.Loop;
         _ = this.Ref;
         _ = this.Title;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember1() { }
@@ -1607,6 +1599,13 @@ public sealed record class UnionMember1 : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
+
+    [SetsRequiredMembers]
+    public UnionMember1(ApiEnum<string, UnionMember1IntersectionMember1Type> type)
+        : this()
+    {
+        this.Type = type;
+    }
 }
 
 class UnionMember1FromRaw : IFromRawJson<UnionMember1>
@@ -1624,30 +1623,22 @@ class UnionMember1FromRaw : IFromRawJson<UnionMember1>
 )]
 public sealed record class UnionMember1IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember1IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember1IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember1IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember1IntersectionMember1() { }
@@ -1679,6 +1670,15 @@ public sealed record class UnionMember1IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember1IntersectionMember1(
+        ApiEnum<string, UnionMember1IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
@@ -1893,24 +1893,16 @@ public sealed record class UnionMember2 : JsonModel
         init { this._rawData.Set("width", value); }
     }
 
-    public ApiEnum<string, UnionMember2IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember2IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember2IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalImageNode(UnionMember2 unionMember2) =>
@@ -1945,7 +1937,7 @@ public sealed record class UnionMember2 : JsonModel
         _ = this.Href;
         _ = this.Padding;
         _ = this.Width;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember2() { }
@@ -1974,13 +1966,6 @@ public sealed record class UnionMember2 : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
-
-    [SetsRequiredMembers]
-    public UnionMember2(string src)
-        : this()
-    {
-        this.Src = src;
-    }
 }
 
 class UnionMember2FromRaw : IFromRawJson<UnionMember2>
@@ -1998,30 +1983,22 @@ class UnionMember2FromRaw : IFromRawJson<UnionMember2>
 )]
 public sealed record class UnionMember2IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember2IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember2IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember2IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember2IntersectionMember1() { }
@@ -2053,6 +2030,15 @@ public sealed record class UnionMember2IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember2IntersectionMember1(
+        ApiEnum<string, UnionMember2IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
@@ -2340,24 +2326,16 @@ public sealed record class UnionMember3 : JsonModel
         init { this._rawData.Set("style", value); }
     }
 
-    public ApiEnum<string, UnionMember3IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember3IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember3IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalActionNode(UnionMember3 unionMember3) =>
@@ -2406,7 +2384,7 @@ public sealed record class UnionMember3 : JsonModel
         }
         _ = this.Padding;
         this.Style?.Validate();
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember3() { }
@@ -2452,30 +2430,22 @@ class UnionMember3FromRaw : IFromRawJson<UnionMember3>
 )]
 public sealed record class UnionMember3IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember3IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember3IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember3IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember3IntersectionMember1() { }
@@ -2507,6 +2477,15 @@ public sealed record class UnionMember3IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember3IntersectionMember1(
+        ApiEnum<string, UnionMember3IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
@@ -2625,24 +2604,16 @@ public sealed record class UnionMember4 : JsonModel
         init { this._rawData.Set("color", value); }
     }
 
-    public ApiEnum<string, UnionMember4IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember4IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember4IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalDividerNode(UnionMember4 unionMember4) =>
@@ -2663,7 +2634,7 @@ public sealed record class UnionMember4 : JsonModel
         _ = this.Loop;
         _ = this.Ref;
         _ = this.Color;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember4() { }
@@ -2692,6 +2663,13 @@ public sealed record class UnionMember4 : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
+
+    [SetsRequiredMembers]
+    public UnionMember4(ApiEnum<string, UnionMember4IntersectionMember1Type> type)
+        : this()
+    {
+        this.Type = type;
+    }
 }
 
 class UnionMember4FromRaw : IFromRawJson<UnionMember4>
@@ -2709,30 +2687,22 @@ class UnionMember4FromRaw : IFromRawJson<UnionMember4>
 )]
 public sealed record class UnionMember4IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember4IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember4IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember4IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember4IntersectionMember1() { }
@@ -2764,6 +2734,15 @@ public sealed record class UnionMember4IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember4IntersectionMember1(
+        ApiEnum<string, UnionMember4IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
@@ -2979,24 +2958,16 @@ public sealed record class UnionMember5 : JsonModel
         }
     }
 
-    public ApiEnum<string, UnionMember5IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember5IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember5IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalQuoteNode(UnionMember5 unionMember5) =>
@@ -3035,7 +3006,7 @@ public sealed record class UnionMember5 : JsonModel
             }
         }
         this.TextStyle?.Validate();
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember5() { }
@@ -3064,13 +3035,6 @@ public sealed record class UnionMember5 : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
-
-    [SetsRequiredMembers]
-    public UnionMember5(string content)
-        : this()
-    {
-        this.Content = content;
-    }
 }
 
 class UnionMember5FromRaw : IFromRawJson<UnionMember5>
@@ -3088,30 +3052,22 @@ class UnionMember5FromRaw : IFromRawJson<UnionMember5>
 )]
 public sealed record class UnionMember5IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember5IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember5IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember5IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember5IntersectionMember1() { }
@@ -3143,6 +3099,15 @@ public sealed record class UnionMember5IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember5IntersectionMember1(
+        ApiEnum<string, UnionMember5IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
@@ -3369,24 +3334,16 @@ public sealed record class UnionMember6 : JsonModel
         init { this._rawData.Set("padding", value); }
     }
 
-    public ApiEnum<string, UnionMember6IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember6IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember6IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalListNode(UnionMember6 unionMember6) =>
@@ -3430,7 +3387,7 @@ public sealed record class UnionMember6 : JsonModel
             }
         }
         _ = this.Padding;
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember6() { }
@@ -3476,30 +3433,22 @@ class UnionMember6FromRaw : IFromRawJson<UnionMember6>
 )]
 public sealed record class UnionMember6IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember6IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember6IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember6IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember6IntersectionMember1() { }
@@ -3531,6 +3480,15 @@ public sealed record class UnionMember6IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember6IntersectionMember1(
+        ApiEnum<string, UnionMember6IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 
@@ -3671,24 +3629,16 @@ public sealed record class UnionMember7 : JsonModel
         }
     }
 
-    public ApiEnum<string, UnionMember7IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember7IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember7IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     public static implicit operator ElementalHtmlNode(UnionMember7 unionMember7) =>
@@ -3717,7 +3667,7 @@ public sealed record class UnionMember7 : JsonModel
                 item.Validate();
             }
         }
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember7() { }
@@ -3746,13 +3696,6 @@ public sealed record class UnionMember7 : JsonModel
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
-
-    [SetsRequiredMembers]
-    public UnionMember7(string content)
-        : this()
-    {
-        this.Content = content;
-    }
 }
 
 class UnionMember7FromRaw : IFromRawJson<UnionMember7>
@@ -3770,30 +3713,22 @@ class UnionMember7FromRaw : IFromRawJson<UnionMember7>
 )]
 public sealed record class UnionMember7IntersectionMember1 : JsonModel
 {
-    public ApiEnum<string, UnionMember7IntersectionMember1Type>? Type
+    public required ApiEnum<string, UnionMember7IntersectionMember1Type> Type
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<
+            return this._rawData.GetNotNullClass<
                 ApiEnum<string, UnionMember7IntersectionMember1Type>
             >("type");
         }
-        init
-        {
-            if (value == null)
-            {
-                return;
-            }
-
-            this._rawData.Set("type", value);
-        }
+        init { this._rawData.Set("type", value); }
     }
 
     /// <inheritdoc/>
     public override void Validate()
     {
-        this.Type?.Validate();
+        this.Type.Validate();
     }
 
     public UnionMember7IntersectionMember1() { }
@@ -3825,6 +3760,15 @@ public sealed record class UnionMember7IntersectionMember1 : JsonModel
     )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember7IntersectionMember1(
+        ApiEnum<string, UnionMember7IntersectionMember1Type> type
+    )
+        : this()
+    {
+        this.Type = type;
     }
 }
 

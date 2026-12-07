@@ -868,12 +868,11 @@ public class ElementalChannelNodeWithTypeTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            Type = ElementalChannelNodeWithTypeIntersectionMember1Type.Channel,
         };
 
         Assert.Null(model.Channel);
         Assert.False(model.RawData.ContainsKey("channel"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -983,6 +982,7 @@ public class ElementalChannelNodeWithTypeTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            Type = ElementalChannelNodeWithTypeIntersectionMember1Type.Channel,
         };
 
         model.Validate();
@@ -1095,16 +1095,14 @@ public class ElementalChannelNodeWithTypeTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            Type = ElementalChannelNodeWithTypeIntersectionMember1Type.Channel,
 
             // Null should be interpreted as omitted for these properties
             Channel = null,
-            Type = null,
         };
 
         Assert.Null(model.Channel);
         Assert.False(model.RawData.ContainsKey("channel"));
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
     }
 
     [Fact]
@@ -1214,10 +1212,10 @@ public class ElementalChannelNodeWithTypeTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            Type = ElementalChannelNodeWithTypeIntersectionMember1Type.Channel,
 
             // Null should be interpreted as omitted for these properties
             Channel = null,
-            Type = null,
         };
 
         model.Validate();
@@ -1516,48 +1514,6 @@ public class ElementalChannelNodeWithTypeIntersectionMember1Test : TestBase
         var model = new ElementalChannelNodeWithTypeIntersectionMember1
         {
             Type = ElementalChannelNodeWithTypeIntersectionMember1Type.Channel,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new ElementalChannelNodeWithTypeIntersectionMember1 { };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new ElementalChannelNodeWithTypeIntersectionMember1 { };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
-    {
-        var model = new ElementalChannelNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
-        };
-
-        Assert.Null(model.Type);
-        Assert.False(model.RawData.ContainsKey("type"));
-    }
-
-    [Fact]
-    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new ElementalChannelNodeWithTypeIntersectionMember1
-        {
-            // Null should be interpreted as omitted for these properties
-            Type = null,
         };
 
         model.Validate();
