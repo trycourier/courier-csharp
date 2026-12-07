@@ -21,11 +21,54 @@ public class ElementalTextNodeTest : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -39,11 +82,54 @@ public class ElementalTextNodeTest : TestBase
         string expectedBold = "bold";
         string expectedColor = "color";
         string expectedContent = "content";
+        List<ElementalTextContent> expectedElements =
+        [
+            new()
+            {
+                Type = ElementalTextContentType.String,
+                AltText = "alt_text",
+                Bold = true,
+                Color = "color",
+                Content = "content",
+                DisableTracking = true,
+                FontSize = "font_size",
+                Highlight = "highlight",
+                Href = "href",
+                Italic = true,
+                Src = "src",
+                Strikethrough = true,
+                Underline = true,
+                Width = "width",
+            },
+        ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
         string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedStrikethrough = "strikethrough";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         string expectedUnderline = "underline";
@@ -61,6 +147,12 @@ public class ElementalTextNodeTest : TestBase
         Assert.Equal(expectedBold, model.Bold);
         Assert.Equal(expectedColor, model.Color);
         Assert.Equal(expectedContent, model.Content);
+        Assert.NotNull(model.Elements);
+        Assert.Equal(expectedElements.Count, model.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], model.Elements[i]);
+        }
         Assert.Equal(expectedFontSize, model.FontSize);
         Assert.Equal(expectedFormat, model.Format);
         Assert.Equal(expectedItalic, model.Italic);
@@ -91,11 +183,54 @@ public class ElementalTextNodeTest : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -123,11 +258,54 @@ public class ElementalTextNodeTest : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -148,11 +326,54 @@ public class ElementalTextNodeTest : TestBase
         string expectedBold = "bold";
         string expectedColor = "color";
         string expectedContent = "content";
+        List<ElementalTextContent> expectedElements =
+        [
+            new()
+            {
+                Type = ElementalTextContentType.String,
+                AltText = "alt_text",
+                Bold = true,
+                Color = "color",
+                Content = "content",
+                DisableTracking = true,
+                FontSize = "font_size",
+                Highlight = "highlight",
+                Href = "href",
+                Italic = true,
+                Src = "src",
+                Strikethrough = true,
+                Underline = true,
+                Width = "width",
+            },
+        ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
         string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedStrikethrough = "strikethrough";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         string expectedUnderline = "underline";
@@ -170,6 +391,12 @@ public class ElementalTextNodeTest : TestBase
         Assert.Equal(expectedBold, deserialized.Bold);
         Assert.Equal(expectedColor, deserialized.Color);
         Assert.Equal(expectedContent, deserialized.Content);
+        Assert.NotNull(deserialized.Elements);
+        Assert.Equal(expectedElements.Count, deserialized.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], deserialized.Elements[i]);
+        }
         Assert.Equal(expectedFontSize, deserialized.FontSize);
         Assert.Equal(expectedFormat, deserialized.Format);
         Assert.Equal(expectedItalic, deserialized.Italic);
@@ -200,11 +427,54 @@ public class ElementalTextNodeTest : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -224,11 +494,54 @@ public class ElementalTextNodeTest : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
         };
@@ -252,11 +565,54 @@ public class ElementalTextNodeTest : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
         };
@@ -275,11 +631,54 @@ public class ElementalTextNodeTest : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
 
@@ -308,11 +707,54 @@ public class ElementalTextNodeTest : TestBase
             Ref = "ref",
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             Underline = "underline",
 
@@ -347,6 +789,8 @@ public class ElementalTextNodeTest : TestBase
         Assert.False(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
         Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Elements);
+        Assert.False(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.False(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
@@ -391,6 +835,7 @@ public class ElementalTextNodeTest : TestBase
             Ref = null,
             Bold = null,
             Color = null,
+            Elements = null,
             FontSize = null,
             Format = null,
             Italic = null,
@@ -412,6 +857,8 @@ public class ElementalTextNodeTest : TestBase
         Assert.True(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
         Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Elements);
+        Assert.True(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.True(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
@@ -443,6 +890,7 @@ public class ElementalTextNodeTest : TestBase
             Ref = null,
             Bold = null,
             Color = null,
+            Elements = null,
             FontSize = null,
             Format = null,
             Italic = null,
@@ -468,11 +916,54 @@ public class ElementalTextNodeTest : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -495,11 +986,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -509,11 +1043,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         string expectedBold = "bold";
         string expectedColor = "color";
         string expectedContent = "content";
+        List<ElementalTextContent> expectedElements =
+        [
+            new()
+            {
+                Type = ElementalTextContentType.String,
+                AltText = "alt_text",
+                Bold = true,
+                Color = "color",
+                Content = "content",
+                DisableTracking = true,
+                FontSize = "font_size",
+                Highlight = "highlight",
+                Href = "href",
+                Italic = true,
+                Src = "src",
+                Strikethrough = true,
+                Underline = true,
+                Width = "width",
+            },
+        ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
         string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedStrikethrough = "strikethrough";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         string expectedUnderline = "underline";
@@ -522,6 +1099,12 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         Assert.Equal(expectedBold, model.Bold);
         Assert.Equal(expectedColor, model.Color);
         Assert.Equal(expectedContent, model.Content);
+        Assert.NotNull(model.Elements);
+        Assert.Equal(expectedElements.Count, model.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], model.Elements[i]);
+        }
         Assert.Equal(expectedFontSize, model.FontSize);
         Assert.Equal(expectedFormat, model.Format);
         Assert.Equal(expectedItalic, model.Italic);
@@ -548,11 +1131,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -576,11 +1202,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -597,11 +1266,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         string expectedBold = "bold";
         string expectedColor = "color";
         string expectedContent = "content";
+        List<ElementalTextContent> expectedElements =
+        [
+            new()
+            {
+                Type = ElementalTextContentType.String,
+                AltText = "alt_text",
+                Bold = true,
+                Color = "color",
+                Content = "content",
+                DisableTracking = true,
+                FontSize = "font_size",
+                Highlight = "highlight",
+                Href = "href",
+                Italic = true,
+                Src = "src",
+                Strikethrough = true,
+                Underline = true,
+                Width = "width",
+            },
+        ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
         string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
-        Dictionary<string, LocalesItem> expectedLocales = new() { { "foo", new("content") } };
+        Dictionary<string, LocalesItem> expectedLocales = new()
+        {
+            {
+                "foo",
+                new()
+                {
+                    Content = "content",
+                    Elements =
+                    [
+                        new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                    ],
+                    Href = "href",
+                    Raw = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
+                    Src = "src",
+                    Title = "title",
+                }
+            },
+        };
         string expectedStrikethrough = "strikethrough";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
         string expectedUnderline = "underline";
@@ -610,6 +1322,12 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         Assert.Equal(expectedBold, deserialized.Bold);
         Assert.Equal(expectedColor, deserialized.Color);
         Assert.Equal(expectedContent, deserialized.Content);
+        Assert.NotNull(deserialized.Elements);
+        Assert.Equal(expectedElements.Count, deserialized.Elements.Count);
+        for (int i = 0; i < expectedElements.Count; i++)
+        {
+            Assert.Equal(expectedElements[i], deserialized.Elements[i]);
+        }
         Assert.Equal(expectedFontSize, deserialized.FontSize);
         Assert.Equal(expectedFormat, deserialized.Format);
         Assert.Equal(expectedItalic, deserialized.Italic);
@@ -636,11 +1354,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -656,11 +1417,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         {
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -679,11 +1483,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         {
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -699,11 +1546,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         {
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -726,11 +1616,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         {
             Bold = "bold",
             Color = "color",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",
@@ -756,6 +1689,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         Assert.False(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
         Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Elements);
+        Assert.False(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.False(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
@@ -796,6 +1731,7 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
 
             Bold = null,
             Color = null,
+            Elements = null,
             FontSize = null,
             Format = null,
             Italic = null,
@@ -810,6 +1746,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         Assert.True(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
         Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Elements);
+        Assert.True(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.True(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
@@ -838,6 +1776,7 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
 
             Bold = null,
             Color = null,
+            Elements = null,
             FontSize = null,
             Format = null,
             Italic = null,
@@ -860,11 +1799,54 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Bold = "bold",
             Color = "color",
             Content = "content",
+            Elements =
+            [
+                new()
+                {
+                    Type = ElementalTextContentType.String,
+                    AltText = "alt_text",
+                    Bold = true,
+                    Color = "color",
+                    Content = "content",
+                    DisableTracking = true,
+                    FontSize = "font_size",
+                    Highlight = "highlight",
+                    Href = "href",
+                    Italic = true,
+                    Src = "src",
+                    Strikethrough = true,
+                    Underline = true,
+                    Width = "width",
+                },
+            ],
             FontSize = "font_size",
             Format = Format.Markdown,
             Italic = "italic",
             LineHeight = "line_height",
-            Locales = new Dictionary<string, LocalesItem>() { { "foo", new("content") } },
+            Locales = new Dictionary<string, LocalesItem>()
+            {
+                {
+                    "foo",
+                    new()
+                    {
+                        Content = "content",
+                        Elements =
+                        [
+                            new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
+                        ],
+                        Href = "href",
+                        Raw = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
+                        Src = "src",
+                        Title = "title",
+                    }
+                },
+            },
             Strikethrough = "strikethrough",
             TextStyle = TextStyle.Text,
             Underline = "underline",

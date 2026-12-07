@@ -132,6 +132,29 @@ public sealed record class ElementalTextNode : JsonModel
     }
 
     /// <summary>
+    /// The text as inline runs (string, link and img), each with its own styling.
+    /// Set this, `content`, or both. When both are set, Courier uses `elements`
+    /// and ignores `content`.
+    /// </summary>
+    public IReadOnlyList<ElementalTextContent>? Elements
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<ElementalTextContent>>(
+                "elements"
+            );
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<ElementalTextContent>?>(
+                "elements",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// CSS px font size for this text block, e.g. `16px`. Overrides the size of
     /// the `text_style` preset. Email only.
     /// </summary>
@@ -266,6 +289,10 @@ public sealed record class ElementalTextNode : JsonModel
         _ = this.Bold;
         _ = this.Color;
         _ = this.Content;
+        foreach (var item in this.Elements ?? [])
+        {
+            item.Validate();
+        }
         _ = this.FontSize;
         this.Format?.Validate();
         _ = this.Italic;
@@ -397,6 +424,29 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
     }
 
     /// <summary>
+    /// The text as inline runs (string, link and img), each with its own styling.
+    /// Set this, `content`, or both. When both are set, Courier uses `elements`
+    /// and ignores `content`.
+    /// </summary>
+    public IReadOnlyList<ElementalTextContent>? Elements
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<ElementalTextContent>>(
+                "elements"
+            );
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<ElementalTextContent>?>(
+                "elements",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// CSS px font size for this text block, e.g. `16px`. Overrides the size of
     /// the `text_style` preset. Email only.
     /// </summary>
@@ -513,6 +563,10 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
         _ = this.Bold;
         _ = this.Color;
         _ = this.Content;
+        foreach (var item in this.Elements ?? [])
+        {
+            item.Validate();
+        }
         _ = this.FontSize;
         this.Format?.Validate();
         _ = this.Italic;

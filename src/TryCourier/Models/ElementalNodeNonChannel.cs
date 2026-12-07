@@ -45,7 +45,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.If,
                 unionMember4: (x) => x.If,
                 unionMember5: (x) => x.If,
-                unionMember6: (x) => x.If
+                unionMember6: (x) => x.If,
+                unionMember7: (x) => x.If
             );
         }
     }
@@ -61,7 +62,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.Loop,
                 unionMember4: (x) => x.Loop,
                 unionMember5: (x) => x.Loop,
-                unionMember6: (x) => x.Loop
+                unionMember6: (x) => x.Loop,
+                unionMember7: (x) => x.Loop
             );
         }
     }
@@ -77,7 +79,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.Ref,
                 unionMember4: (x) => x.Ref,
                 unionMember5: (x) => x.Ref,
-                unionMember6: (x) => x.Ref
+                unionMember6: (x) => x.Ref,
+                unionMember7: (x) => x.Ref
             );
         }
     }
@@ -93,7 +96,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (_) => null,
                 unionMember4: (x) => x.Color,
                 unionMember5: (_) => null,
-                unionMember6: (_) => null
+                unionMember6: (_) => null,
+                unionMember7: (_) => null
             );
         }
     }
@@ -109,7 +113,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.Content,
                 unionMember4: (_) => null,
                 unionMember5: (x) => x.Content,
-                unionMember6: (x) => x.Content
+                unionMember6: (_) => null,
+                unionMember7: (x) => x.Content
             );
         }
     }
@@ -125,7 +130,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.FontSize,
                 unionMember4: (_) => null,
                 unionMember5: (x) => x.FontSize,
-                unionMember6: (_) => null
+                unionMember6: (x) => x.FontSize,
+                unionMember7: (_) => null
             );
         }
     }
@@ -141,7 +147,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (_) => null,
                 unionMember4: (_) => null,
                 unionMember5: (x) => x.LineHeight,
-                unionMember6: (_) => null
+                unionMember6: (x) => x.LineHeight,
+                unionMember7: (_) => null
             );
         }
     }
@@ -157,7 +164,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.Locales,
                 unionMember4: (_) => null,
                 unionMember5: (x) => x.Locales,
-                unionMember6: (x) => x.Locales
+                unionMember6: (x) => x.Locales,
+                unionMember7: (x) => x.Locales
             );
         }
     }
@@ -173,7 +181,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (_) => null,
                 unionMember4: (_) => null,
                 unionMember5: (x) => x.TextStyle,
-                unionMember6: (_) => null
+                unionMember6: (_) => null,
+                unionMember7: (_) => null
             );
         }
     }
@@ -189,7 +198,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (_) => null,
                 unionMember4: (_) => null,
                 unionMember5: (x) => x.BorderColor,
-                unionMember6: (_) => null
+                unionMember6: (_) => null,
+                unionMember7: (_) => null
             );
         }
     }
@@ -205,7 +215,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.BorderSize,
                 unionMember4: (_) => null,
                 unionMember5: (_) => null,
-                unionMember6: (_) => null
+                unionMember6: (_) => null,
+                unionMember7: (_) => null
             );
         }
     }
@@ -221,7 +232,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.Href,
                 unionMember4: (_) => null,
                 unionMember5: (_) => null,
-                unionMember6: (_) => null
+                unionMember6: (_) => null,
+                unionMember7: (_) => null
             );
         }
     }
@@ -237,7 +249,8 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (x) => x.Padding,
                 unionMember4: (_) => null,
                 unionMember5: (_) => null,
-                unionMember6: (_) => null
+                unionMember6: (x) => x.Padding,
+                unionMember7: (_) => null
             );
         }
     }
@@ -279,6 +292,12 @@ public record class ElementalNodeNonChannel : ModelBase
     }
 
     public ElementalNodeNonChannel(UnionMember6 value, JsonElement? element = null)
+    {
+        this.Value = value;
+        this._element = element;
+    }
+
+    public ElementalNodeNonChannel(UnionMember7 value, JsonElement? element = null)
     {
         this.Value = value;
         this._element = element;
@@ -437,6 +456,27 @@ public record class ElementalNodeNonChannel : ModelBase
     }
 
     /// <summary>
+    /// Returns true and sets the <c>out</c> parameter if the instance was constructed with a variant of
+    /// type <see cref="UnionMember7"/>.
+    ///
+    /// <para>Consider using <see cref="Switch"/> or <see cref="Match"/> if you need to handle every variant.</para>
+    ///
+    /// <example>
+    /// <code>
+    /// if (instance.TryPickUnionMember7(out var value)) {
+    ///     // `value` is of type `UnionMember7`
+    ///     Console.WriteLine(value);
+    /// }
+    /// </code>
+    /// </example>
+    /// </summary>
+    public bool TryPickUnionMember7([NotNullWhen(true)] out UnionMember7? value)
+    {
+        value = this.Value as UnionMember7;
+        return value != null;
+    }
+
+    /// <summary>
     /// Calls the function parameter corresponding to the variant the instance was constructed with.
     ///
     /// <para>Use the <c>TryPick</c> method(s) if you don't need to handle every variant, or <see cref="Match"/>
@@ -456,7 +496,8 @@ public record class ElementalNodeNonChannel : ModelBase
     ///     (UnionMember3 value) =&gt; {...},
     ///     (UnionMember4 value) =&gt; {...},
     ///     (UnionMember5 value) =&gt; {...},
-    ///     (UnionMember6 value) =&gt; {...}
+    ///     (UnionMember6 value) =&gt; {...},
+    ///     (UnionMember7 value) =&gt; {...}
     /// );
     /// </code>
     /// </example>
@@ -468,7 +509,8 @@ public record class ElementalNodeNonChannel : ModelBase
         System::Action<UnionMember3> unionMember3,
         System::Action<UnionMember4> unionMember4,
         System::Action<UnionMember5> unionMember5,
-        System::Action<UnionMember6> unionMember6
+        System::Action<UnionMember6> unionMember6,
+        System::Action<UnionMember7> unionMember7
     )
     {
         switch (this.Value)
@@ -493,6 +535,9 @@ public record class ElementalNodeNonChannel : ModelBase
                 break;
             case UnionMember6 value:
                 unionMember6(value);
+                break;
+            case UnionMember7 value:
+                unionMember7(value);
                 break;
             default:
                 throw new CourierInvalidDataException(
@@ -522,7 +567,8 @@ public record class ElementalNodeNonChannel : ModelBase
     ///     (UnionMember3 value) =&gt; {...},
     ///     (UnionMember4 value) =&gt; {...},
     ///     (UnionMember5 value) =&gt; {...},
-    ///     (UnionMember6 value) =&gt; {...}
+    ///     (UnionMember6 value) =&gt; {...},
+    ///     (UnionMember7 value) =&gt; {...}
     /// );
     /// </code>
     /// </example>
@@ -534,7 +580,8 @@ public record class ElementalNodeNonChannel : ModelBase
         System::Func<UnionMember3, T> unionMember3,
         System::Func<UnionMember4, T> unionMember4,
         System::Func<UnionMember5, T> unionMember5,
-        System::Func<UnionMember6, T> unionMember6
+        System::Func<UnionMember6, T> unionMember6,
+        System::Func<UnionMember7, T> unionMember7
     )
     {
         return this.Value switch
@@ -546,6 +593,7 @@ public record class ElementalNodeNonChannel : ModelBase
             UnionMember4 value => unionMember4(value),
             UnionMember5 value => unionMember5(value),
             UnionMember6 value => unionMember6(value),
+            UnionMember7 value => unionMember7(value),
             _ => throw new CourierInvalidDataException(
                 "Data did not match any variant of ElementalNodeNonChannel"
             ),
@@ -565,6 +613,8 @@ public record class ElementalNodeNonChannel : ModelBase
     public static implicit operator ElementalNodeNonChannel(UnionMember5 value) => new(value);
 
     public static implicit operator ElementalNodeNonChannel(UnionMember6 value) => new(value);
+
+    public static implicit operator ElementalNodeNonChannel(UnionMember7 value) => new(value);
 
     /// <summary>
     /// Validates that the instance was constructed with a known variant and that this variant is valid
@@ -591,7 +641,8 @@ public record class ElementalNodeNonChannel : ModelBase
             (unionMember3) => unionMember3.Validate(),
             (unionMember4) => unionMember4.Validate(),
             (unionMember5) => unionMember5.Validate(),
-            (unionMember6) => unionMember6.Validate()
+            (unionMember6) => unionMember6.Validate(),
+            (unionMember7) => unionMember7.Validate()
         );
     }
 
@@ -622,6 +673,7 @@ public record class ElementalNodeNonChannel : ModelBase
             UnionMember4 _ => 4,
             UnionMember5 _ => 5,
             UnionMember6 _ => 6,
+            UnionMember7 _ => 7,
             _ => -1,
         };
     }
@@ -638,6 +690,44 @@ sealed class ElementalNodeNonChannelConverter : JsonConverter<ElementalNodeNonCh
         var element = JsonSerializer.Deserialize<JsonElement>(ref reader, options);
         ElementalNodeNonChannel? bestMatch = null;
         int bestScore = -1;
+        try
+        {
+            var deserialized = JsonSerializer.Deserialize<UnionMember6>(element, options);
+            if (deserialized != null)
+            {
+                deserialized.Validate();
+                var score =
+                    element.ValueKind == global::System.Text.Json.JsonValueKind.Object
+                        ? global::System.Linq.Enumerable.Count(
+                            element.EnumerateObject(),
+                            property =>
+                                property.Name == "channels"
+                                || property.Name == "if"
+                                || property.Name == "loop"
+                                || property.Name == "ref"
+                                || property.Name == "elements"
+                                || property.Name == "list_type"
+                                || property.Name == "font_size"
+                                || property.Name == "imgHref"
+                                || property.Name == "imgSrc"
+                                || property.Name == "line_height"
+                                || property.Name == "locales"
+                                || property.Name == "padding"
+                                || property.Name == "type"
+                        )
+                        : 0;
+                if (score > bestScore)
+                {
+                    bestMatch = new(deserialized, element);
+                    bestScore = score;
+                }
+            }
+        }
+        catch (System::Exception e) when (e is JsonException || e is CourierInvalidDataException)
+        {
+            // ignore
+        }
+
         try
         {
             var deserialized = JsonSerializer.Deserialize<UnionMember3>(element, options);
@@ -757,7 +847,7 @@ sealed class ElementalNodeNonChannelConverter : JsonConverter<ElementalNodeNonCh
 
         try
         {
-            var deserialized = JsonSerializer.Deserialize<UnionMember6>(element, options);
+            var deserialized = JsonSerializer.Deserialize<UnionMember7>(element, options);
             if (deserialized != null)
             {
                 deserialized.Validate();
@@ -806,6 +896,7 @@ sealed class ElementalNodeNonChannelConverter : JsonConverter<ElementalNodeNonCh
                                 || property.Name == "bold"
                                 || property.Name == "color"
                                 || property.Name == "content"
+                                || property.Name == "elements"
                                 || property.Name == "font_size"
                                 || property.Name == "format"
                                 || property.Name == "italic"
@@ -1029,6 +1120,29 @@ public sealed record class UnionMember0 : JsonModel
     }
 
     /// <summary>
+    /// The text as inline runs (string, link and img), each with its own styling.
+    /// Set this, `content`, or both. When both are set, Courier uses `elements`
+    /// and ignores `content`.
+    /// </summary>
+    public IReadOnlyList<ElementalTextContent>? Elements
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<ElementalTextContent>>(
+                "elements"
+            );
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<ElementalTextContent>?>(
+                "elements",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// CSS px font size for this text block, e.g. `16px`. Overrides the size of
     /// the `text_style` preset. Email only.
     /// </summary>
@@ -1174,6 +1288,7 @@ public sealed record class UnionMember0 : JsonModel
             Bold = unionMember0.Bold,
             Color = unionMember0.Color,
             Content = unionMember0.Content,
+            Elements = unionMember0.Elements,
             FontSize = unionMember0.FontSize,
             Format = unionMember0.Format,
             Italic = unionMember0.Italic,
@@ -1195,6 +1310,10 @@ public sealed record class UnionMember0 : JsonModel
         _ = this.Bold;
         _ = this.Color;
         _ = this.Content;
+        foreach (var item in this.Elements ?? [])
+        {
+            item.Validate();
+        }
         _ = this.FontSize;
         this.Format?.Validate();
         _ = this.Italic;
@@ -3078,9 +3197,8 @@ sealed class UnionMember5IntersectionMember1TypeConverter
 }
 
 /// <summary>
-/// Raw HTML string inside an Elemental document. When rendering a message, this
-/// node is turned into output only for the email channel; for other channels it
-/// produces no blocks.
+/// Renders an ordered (numbered) or unordered (bulleted) list. Each child is a `list-item`.
+/// Lists nest up to 5 levels deep.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<UnionMember6, UnionMember6FromRaw>))]
 public sealed record class UnionMember6 : JsonModel
@@ -3132,16 +3250,90 @@ public sealed record class UnionMember6 : JsonModel
     }
 
     /// <summary>
-    /// Raw HTML string to render inside the notification.
+    /// The list's items.
     /// </summary>
-    public required string Content
+    public required IReadOnlyList<ElementalListItemNode> Elements
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNotNullClass<string>("content");
+            return this._rawData.GetNotNullStruct<ImmutableArray<ElementalListItemNode>>(
+                "elements"
+            );
         }
-        init { this._rawData.Set("content", value); }
+        init
+        {
+            this._rawData.Set<ImmutableArray<ElementalListItemNode>>(
+                "elements",
+                ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// Whether the list is numbered (`ordered`) or bulleted (`unordered`).
+    /// </summary>
+    public required ApiEnum<string, ListType> ListType
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, ListType>>("list_type");
+        }
+        init { this._rawData.Set("list_type", value); }
+    }
+
+    /// <summary>
+    /// CSS px font size for the whole list, e.g. `16px`. Email only.
+    /// </summary>
+    public string? FontSize
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("font_size");
+        }
+        init { this._rawData.Set("font_size", value); }
+    }
+
+    /// <summary>
+    /// A link URL for the bullet image.
+    /// </summary>
+    public string? ImgHref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("imgHref");
+        }
+        init { this._rawData.Set("imgHref", value); }
+    }
+
+    /// <summary>
+    /// The URL of an image to use as the bullet.
+    /// </summary>
+    public string? ImgSrc
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("imgSrc");
+        }
+        init { this._rawData.Set("imgSrc", value); }
+    }
+
+    /// <summary>
+    /// CSS line height for the whole list, as a px value or a unitless multiplier,
+    /// e.g. `24px` or `1.5`. Email only.
+    /// </summary>
+    public string? LineHeight
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("line_height");
+        }
+        init { this._rawData.Set("line_height", value); }
     }
 
     /// <summary>
@@ -3164,6 +3356,19 @@ public sealed record class UnionMember6 : JsonModel
         }
     }
 
+    /// <summary>
+    /// CSS padding for the list.
+    /// </summary>
+    public string? Padding
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("padding");
+        }
+        init { this._rawData.Set("padding", value); }
+    }
+
     public ApiEnum<string, UnionMember6IntersectionMember1Type>? Type
     {
         get
@@ -3184,15 +3389,21 @@ public sealed record class UnionMember6 : JsonModel
         }
     }
 
-    public static implicit operator ElementalHtmlNode(UnionMember6 unionMember6) =>
+    public static implicit operator ElementalListNode(UnionMember6 unionMember6) =>
         new()
         {
             Channels = unionMember6.Channels,
             If = unionMember6.If,
             Loop = unionMember6.Loop,
             Ref = unionMember6.Ref,
-            Content = unionMember6.Content,
+            Elements = unionMember6.Elements,
+            ListType = unionMember6.ListType,
+            FontSize = unionMember6.FontSize,
+            ImgHref = unionMember6.ImgHref,
+            ImgSrc = unionMember6.ImgSrc,
+            LineHeight = unionMember6.LineHeight,
             Locales = unionMember6.Locales,
+            Padding = unionMember6.Padding,
         };
 
     /// <inheritdoc/>
@@ -3202,7 +3413,15 @@ public sealed record class UnionMember6 : JsonModel
         _ = this.If;
         _ = this.Loop;
         _ = this.Ref;
-        _ = this.Content;
+        foreach (var item in this.Elements)
+        {
+            item.Validate();
+        }
+        this.ListType.Validate();
+        _ = this.FontSize;
+        _ = this.ImgHref;
+        _ = this.ImgSrc;
+        _ = this.LineHeight;
         if (this.Locales != null)
         {
             foreach (var item in this.Locales.Values)
@@ -3210,6 +3429,7 @@ public sealed record class UnionMember6 : JsonModel
                 item.Validate();
             }
         }
+        _ = this.Padding;
         this.Type?.Validate();
     }
 
@@ -3238,13 +3458,6 @@ public sealed record class UnionMember6 : JsonModel
     public static UnionMember6 FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-
-    [SetsRequiredMembers]
-    public UnionMember6(string content)
-        : this()
-    {
-        this.Content = content;
     }
 }
 
@@ -3332,7 +3545,7 @@ class UnionMember6IntersectionMember1FromRaw : IFromRawJson<UnionMember6Intersec
 [JsonConverter(typeof(UnionMember6IntersectionMember1TypeConverter))]
 public enum UnionMember6IntersectionMember1Type
 {
-    Html,
+    List,
 }
 
 sealed class UnionMember6IntersectionMember1TypeConverter
@@ -3346,7 +3559,7 @@ sealed class UnionMember6IntersectionMember1TypeConverter
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
-            "html" => UnionMember6IntersectionMember1Type.Html,
+            "list" => UnionMember6IntersectionMember1Type.List,
             _ => (UnionMember6IntersectionMember1Type)(-1),
         };
     }
@@ -3361,7 +3574,301 @@ sealed class UnionMember6IntersectionMember1TypeConverter
             writer,
             value switch
             {
-                UnionMember6IntersectionMember1Type.Html => "html",
+                UnionMember6IntersectionMember1Type.List => "list",
+                _ => throw new CourierInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Raw HTML string inside an Elemental document. When rendering a message, this
+/// node is turned into output only for the email channel; for other channels it
+/// produces no blocks.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<UnionMember7, UnionMember7FromRaw>))]
+public sealed record class UnionMember7 : JsonModel
+{
+    public IReadOnlyList<string>? Channels
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<string>>("channels");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<string>?>(
+                "channels",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    public string? If
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
+    public string? Loop
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("loop");
+        }
+        init { this._rawData.Set("loop", value); }
+    }
+
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
+    }
+
+    /// <summary>
+    /// Raw HTML string to render inside the notification.
+    /// </summary>
+    public required string Content
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("content");
+        }
+        init { this._rawData.Set("content", value); }
+    }
+
+    /// <summary>
+    /// Region specific content. See [locales docs](https://www.courier.com/docs/platform/content/elemental/locales/)
+    /// for more details.
+    /// </summary>
+    public IReadOnlyDictionary<string, LocalesItem>? Locales
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, LocalesItem>>("locales");
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, LocalesItem>?>(
+                "locales",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    public ApiEnum<string, UnionMember7IntersectionMember1Type>? Type
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, UnionMember7IntersectionMember1Type>
+            >("type");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("type", value);
+        }
+    }
+
+    public static implicit operator ElementalHtmlNode(UnionMember7 unionMember7) =>
+        new()
+        {
+            Channels = unionMember7.Channels,
+            If = unionMember7.If,
+            Loop = unionMember7.Loop,
+            Ref = unionMember7.Ref,
+            Content = unionMember7.Content,
+            Locales = unionMember7.Locales,
+        };
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.Channels;
+        _ = this.If;
+        _ = this.Loop;
+        _ = this.Ref;
+        _ = this.Content;
+        if (this.Locales != null)
+        {
+            foreach (var item in this.Locales.Values)
+            {
+                item.Validate();
+            }
+        }
+        this.Type?.Validate();
+    }
+
+    public UnionMember7() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public UnionMember7(UnionMember7 unionMember7)
+        : base(unionMember7) { }
+#pragma warning restore CS8618
+
+    public UnionMember7(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    UnionMember7(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="UnionMember7FromRaw.FromRawUnchecked"/>
+    public static UnionMember7 FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public UnionMember7(string content)
+        : this()
+    {
+        this.Content = content;
+    }
+}
+
+class UnionMember7FromRaw : IFromRawJson<UnionMember7>
+{
+    /// <inheritdoc/>
+    public UnionMember7 FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        UnionMember7.FromRawUnchecked(rawData);
+}
+
+[JsonConverter(
+    typeof(JsonModelConverter<
+        UnionMember7IntersectionMember1,
+        UnionMember7IntersectionMember1FromRaw
+    >)
+)]
+public sealed record class UnionMember7IntersectionMember1 : JsonModel
+{
+    public ApiEnum<string, UnionMember7IntersectionMember1Type>? Type
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, UnionMember7IntersectionMember1Type>
+            >("type");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("type", value);
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Type?.Validate();
+    }
+
+    public UnionMember7IntersectionMember1() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public UnionMember7IntersectionMember1(
+        UnionMember7IntersectionMember1 unionMember7IntersectionMember1
+    )
+        : base(unionMember7IntersectionMember1) { }
+#pragma warning restore CS8618
+
+    public UnionMember7IntersectionMember1(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    UnionMember7IntersectionMember1(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="UnionMember7IntersectionMember1FromRaw.FromRawUnchecked"/>
+    public static UnionMember7IntersectionMember1 FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class UnionMember7IntersectionMember1FromRaw : IFromRawJson<UnionMember7IntersectionMember1>
+{
+    /// <inheritdoc/>
+    public UnionMember7IntersectionMember1 FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => UnionMember7IntersectionMember1.FromRawUnchecked(rawData);
+}
+
+[JsonConverter(typeof(UnionMember7IntersectionMember1TypeConverter))]
+public enum UnionMember7IntersectionMember1Type
+{
+    Html,
+}
+
+sealed class UnionMember7IntersectionMember1TypeConverter
+    : JsonConverter<UnionMember7IntersectionMember1Type>
+{
+    public override UnionMember7IntersectionMember1Type Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "html" => UnionMember7IntersectionMember1Type.Html,
+            _ => (UnionMember7IntersectionMember1Type)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        UnionMember7IntersectionMember1Type value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                UnionMember7IntersectionMember1Type.Html => "html",
                 _ => throw new CourierInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

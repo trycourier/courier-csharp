@@ -23,6 +23,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -33,11 +35,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -66,6 +76,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "20240408T080910.123",
                 },
                 new Invoke::AutomationSendStep()
@@ -76,11 +88,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         { "foo", JsonSerializer.SerializeToElement("bar") },
                     },
+                    IdempotencyExpiry = "idempotency_expiry",
+                    IdempotencyKey = "idempotency_key",
+                    If = "if",
+                    Override = new Dictionary<string, JsonElement>()
+                    {
+                        { "foo", JsonSerializer.SerializeToElement("bar") },
+                    },
                     Profile = new Dictionary<string, JsonElement>()
                     {
                         { "foo", JsonSerializer.SerializeToElement("bar") },
                     },
                     Recipient = "recipient",
+                    Ref = "ref",
                     Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                 },
             ],
@@ -137,6 +157,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -147,11 +169,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -189,6 +219,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -199,11 +231,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -245,6 +285,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -255,11 +297,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -294,6 +344,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -304,11 +356,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -349,6 +409,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -359,11 +421,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -390,6 +460,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -400,11 +472,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -436,6 +516,8 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                     {
                         Action = Invoke::Action.Delay,
                         Duration = "duration",
+                        If = "if",
+                        Ref = "ref",
                         Until = "20240408T080910.123",
                     },
                     new Invoke::AutomationSendStep()
@@ -446,11 +528,19 @@ public class InvokeInvokeAdHocParamsTest : TestBase
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
+                        IdempotencyExpiry = "idempotency_expiry",
+                        IdempotencyKey = "idempotency_key",
+                        If = "if",
+                        Override = new Dictionary<string, JsonElement>()
+                        {
+                            { "foo", JsonSerializer.SerializeToElement("bar") },
+                        },
                         Profile = new Dictionary<string, JsonElement>()
                         {
                             { "foo", JsonSerializer.SerializeToElement("bar") },
                         },
                         Recipient = "recipient",
+                        Ref = "ref",
                         Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                     },
                 ],
@@ -490,6 +580,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -502,6 +594,8 @@ public class AutomationTest : TestBase
             {
                 Action = Invoke::Action.Delay,
                 Duration = "duration",
+                If = "if",
+                Ref = "ref",
                 Until = "until",
             },
         ];
@@ -526,6 +620,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -552,6 +648,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -571,6 +669,8 @@ public class AutomationTest : TestBase
             {
                 Action = Invoke::Action.Delay,
                 Duration = "duration",
+                If = "if",
+                Ref = "ref",
                 Until = "until",
             },
         ];
@@ -595,6 +695,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -615,6 +717,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -635,6 +739,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -654,6 +760,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -676,6 +784,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -697,6 +807,8 @@ public class AutomationTest : TestBase
                 {
                     Action = Invoke::Action.Delay,
                     Duration = "duration",
+                    If = "if",
+                    Ref = "ref",
                     Until = "until",
                 },
             ],
@@ -718,6 +830,8 @@ public class StepTest : TestBase
         {
             Action = Invoke::Action.Delay,
             Duration = "duration",
+            If = "if",
+            Ref = "ref",
             Until = "until",
         };
         value.Validate();
@@ -734,11 +848,19 @@ public class StepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
             Profile = new Dictionary<string, JsonElement>()
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             Recipient = "recipient",
+            Ref = "ref",
             Template = "template",
         };
         value.Validate();
@@ -756,6 +878,27 @@ public class StepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            DataSource = new()
+            {
+                MergeStrategy = Invoke::MergeStrategy.Replace,
+                Webhook = new()
+                {
+                    Method = Invoke::Method.Get,
+                    Url = "url",
+                    Body = "body",
+                    Headers = new Dictionary<string, string>() { { "foo", "string" } },
+                },
+            },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            Ref = "ref",
+            SkipCondition = "skip_condition",
+            Template = "template",
         };
         value.Validate();
     }
@@ -770,8 +913,10 @@ public class StepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            If = "if",
             Merge = Invoke::Merge.None,
             RecipientID = "recipient_id",
+            Ref = "ref",
         };
         value.Validate();
     }
@@ -783,6 +928,8 @@ public class StepTest : TestBase
         {
             Action = Invoke::AutomationCancelStepAction.Cancel,
             CancelationToken = "cancelation_token",
+            If = "if",
+            Ref = "ref",
         };
         value.Validate();
     }
@@ -795,12 +942,14 @@ public class StepTest : TestBase
             Action = Invoke::AutomationFetchDataStepAction.FetchData,
             Webhook = new()
             {
-                Method = Invoke::Method.Get,
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
                 Url = "url",
                 Body = "body",
                 Headers = new Dictionary<string, string>() { { "foo", "string" } },
             },
-            MergeStrategy = Invoke::MergeStrategy.Replace,
+            If = "if",
+            MergeStrategy = Invoke::AutomationFetchDataStepMergeStrategy.Replace,
+            Ref = "ref",
         };
         value.Validate();
     }
@@ -812,6 +961,8 @@ public class StepTest : TestBase
         {
             Action = Invoke::AutomationInvokeStepAction.Invoke,
             Template = "template",
+            If = "if",
+            Ref = "ref",
         };
         value.Validate();
     }
@@ -823,6 +974,8 @@ public class StepTest : TestBase
         {
             Action = Invoke::Action.Delay,
             Duration = "duration",
+            If = "if",
+            Ref = "ref",
             Until = "until",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
@@ -845,11 +998,19 @@ public class StepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
             Profile = new Dictionary<string, JsonElement>()
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             Recipient = "recipient",
+            Ref = "ref",
             Template = "template",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
@@ -873,6 +1034,27 @@ public class StepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            DataSource = new()
+            {
+                MergeStrategy = Invoke::MergeStrategy.Replace,
+                Webhook = new()
+                {
+                    Method = Invoke::Method.Get,
+                    Url = "url",
+                    Body = "body",
+                    Headers = new Dictionary<string, string>() { { "foo", "string" } },
+                },
+            },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            Ref = "ref",
+            SkipCondition = "skip_condition",
+            Template = "template",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Invoke::Step>(
@@ -893,8 +1075,10 @@ public class StepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            If = "if",
             Merge = Invoke::Merge.None,
             RecipientID = "recipient_id",
+            Ref = "ref",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Invoke::Step>(
@@ -912,6 +1096,8 @@ public class StepTest : TestBase
         {
             Action = Invoke::AutomationCancelStepAction.Cancel,
             CancelationToken = "cancelation_token",
+            If = "if",
+            Ref = "ref",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Invoke::Step>(
@@ -930,12 +1116,14 @@ public class StepTest : TestBase
             Action = Invoke::AutomationFetchDataStepAction.FetchData,
             Webhook = new()
             {
-                Method = Invoke::Method.Get,
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
                 Url = "url",
                 Body = "body",
                 Headers = new Dictionary<string, string>() { { "foo", "string" } },
             },
-            MergeStrategy = Invoke::MergeStrategy.Replace,
+            If = "if",
+            MergeStrategy = Invoke::AutomationFetchDataStepMergeStrategy.Replace,
+            Ref = "ref",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Invoke::Step>(
@@ -953,6 +1141,8 @@ public class StepTest : TestBase
         {
             Action = Invoke::AutomationInvokeStepAction.Invoke,
             Template = "template",
+            If = "if",
+            Ref = "ref",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Invoke::Step>(
@@ -973,15 +1163,21 @@ public class AutomationDelayStepTest : TestBase
         {
             Action = Invoke::Action.Delay,
             Duration = "duration",
+            If = "if",
+            Ref = "ref",
             Until = "until",
         };
 
         ApiEnum<string, Invoke::Action> expectedAction = Invoke::Action.Delay;
         string expectedDuration = "duration";
+        string expectedIf = "if";
+        string expectedRef = "ref";
         string expectedUntil = "until";
 
         Assert.Equal(expectedAction, model.Action);
         Assert.Equal(expectedDuration, model.Duration);
+        Assert.Equal(expectedIf, model.If);
+        Assert.Equal(expectedRef, model.Ref);
         Assert.Equal(expectedUntil, model.Until);
     }
 
@@ -992,6 +1188,8 @@ public class AutomationDelayStepTest : TestBase
         {
             Action = Invoke::Action.Delay,
             Duration = "duration",
+            If = "if",
+            Ref = "ref",
             Until = "until",
         };
 
@@ -1011,6 +1209,8 @@ public class AutomationDelayStepTest : TestBase
         {
             Action = Invoke::Action.Delay,
             Duration = "duration",
+            If = "if",
+            Ref = "ref",
             Until = "until",
         };
 
@@ -1023,10 +1223,14 @@ public class AutomationDelayStepTest : TestBase
 
         ApiEnum<string, Invoke::Action> expectedAction = Invoke::Action.Delay;
         string expectedDuration = "duration";
+        string expectedIf = "if";
+        string expectedRef = "ref";
         string expectedUntil = "until";
 
         Assert.Equal(expectedAction, deserialized.Action);
         Assert.Equal(expectedDuration, deserialized.Duration);
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.Equal(expectedRef, deserialized.Ref);
         Assert.Equal(expectedUntil, deserialized.Until);
     }
 
@@ -1037,6 +1241,8 @@ public class AutomationDelayStepTest : TestBase
         {
             Action = Invoke::Action.Delay,
             Duration = "duration",
+            If = "if",
+            Ref = "ref",
             Until = "until",
         };
 
@@ -1050,6 +1256,10 @@ public class AutomationDelayStepTest : TestBase
 
         Assert.Null(model.Duration);
         Assert.False(model.RawData.ContainsKey("duration"));
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
         Assert.Null(model.Until);
         Assert.False(model.RawData.ContainsKey("until"));
     }
@@ -1070,11 +1280,17 @@ public class AutomationDelayStepTest : TestBase
             Action = Invoke::Action.Delay,
 
             Duration = null,
+            If = null,
+            Ref = null,
             Until = null,
         };
 
         Assert.Null(model.Duration);
         Assert.True(model.RawData.ContainsKey("duration"));
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
         Assert.Null(model.Until);
         Assert.True(model.RawData.ContainsKey("until"));
     }
@@ -1087,6 +1303,8 @@ public class AutomationDelayStepTest : TestBase
             Action = Invoke::Action.Delay,
 
             Duration = null,
+            If = null,
+            Ref = null,
             Until = null,
         };
 
@@ -1100,6 +1318,8 @@ public class AutomationDelayStepTest : TestBase
         {
             Action = Invoke::Action.Delay,
             Duration = "duration",
+            If = "if",
+            Ref = "ref",
             Until = "until",
         };
 
@@ -1178,11 +1398,19 @@ public class AutomationSendStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
             Profile = new Dictionary<string, JsonElement>()
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             Recipient = "recipient",
+            Ref = "ref",
             Template = "template",
         };
 
@@ -1193,11 +1421,19 @@ public class AutomationSendStepTest : TestBase
         {
             { "foo", JsonSerializer.SerializeToElement("bar") },
         };
+        string expectedIdempotencyExpiry = "idempotency_expiry";
+        string expectedIdempotencyKey = "idempotency_key";
+        string expectedIf = "if";
+        Dictionary<string, JsonElement> expectedOverride = new()
+        {
+            { "foo", JsonSerializer.SerializeToElement("bar") },
+        };
         Dictionary<string, JsonElement> expectedProfile = new()
         {
             { "foo", JsonSerializer.SerializeToElement("bar") },
         };
         string expectedRecipient = "recipient";
+        string expectedRef = "ref";
         string expectedTemplate = "template";
 
         Assert.Equal(expectedAction, model.Action);
@@ -1210,6 +1446,17 @@ public class AutomationSendStepTest : TestBase
 
             Assert.True(JsonElement.DeepEquals(value, model.Data[item.Key]));
         }
+        Assert.Equal(expectedIdempotencyExpiry, model.IdempotencyExpiry);
+        Assert.Equal(expectedIdempotencyKey, model.IdempotencyKey);
+        Assert.Equal(expectedIf, model.If);
+        Assert.NotNull(model.Override);
+        Assert.Equal(expectedOverride.Count, model.Override.Count);
+        foreach (var item in expectedOverride)
+        {
+            Assert.True(model.Override.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, model.Override[item.Key]));
+        }
         Assert.NotNull(model.Profile);
         Assert.Equal(expectedProfile.Count, model.Profile.Count);
         foreach (var item in expectedProfile)
@@ -1219,6 +1466,7 @@ public class AutomationSendStepTest : TestBase
             Assert.True(JsonElement.DeepEquals(value, model.Profile[item.Key]));
         }
         Assert.Equal(expectedRecipient, model.Recipient);
+        Assert.Equal(expectedRef, model.Ref);
         Assert.Equal(expectedTemplate, model.Template);
     }
 
@@ -1233,11 +1481,19 @@ public class AutomationSendStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
             Profile = new Dictionary<string, JsonElement>()
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             Recipient = "recipient",
+            Ref = "ref",
             Template = "template",
         };
 
@@ -1261,11 +1517,19 @@ public class AutomationSendStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
             Profile = new Dictionary<string, JsonElement>()
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             Recipient = "recipient",
+            Ref = "ref",
             Template = "template",
         };
 
@@ -1283,11 +1547,19 @@ public class AutomationSendStepTest : TestBase
         {
             { "foo", JsonSerializer.SerializeToElement("bar") },
         };
+        string expectedIdempotencyExpiry = "idempotency_expiry";
+        string expectedIdempotencyKey = "idempotency_key";
+        string expectedIf = "if";
+        Dictionary<string, JsonElement> expectedOverride = new()
+        {
+            { "foo", JsonSerializer.SerializeToElement("bar") },
+        };
         Dictionary<string, JsonElement> expectedProfile = new()
         {
             { "foo", JsonSerializer.SerializeToElement("bar") },
         };
         string expectedRecipient = "recipient";
+        string expectedRef = "ref";
         string expectedTemplate = "template";
 
         Assert.Equal(expectedAction, deserialized.Action);
@@ -1300,6 +1572,17 @@ public class AutomationSendStepTest : TestBase
 
             Assert.True(JsonElement.DeepEquals(value, deserialized.Data[item.Key]));
         }
+        Assert.Equal(expectedIdempotencyExpiry, deserialized.IdempotencyExpiry);
+        Assert.Equal(expectedIdempotencyKey, deserialized.IdempotencyKey);
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.NotNull(deserialized.Override);
+        Assert.Equal(expectedOverride.Count, deserialized.Override.Count);
+        foreach (var item in expectedOverride)
+        {
+            Assert.True(deserialized.Override.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, deserialized.Override[item.Key]));
+        }
         Assert.NotNull(deserialized.Profile);
         Assert.Equal(expectedProfile.Count, deserialized.Profile.Count);
         foreach (var item in expectedProfile)
@@ -1309,6 +1592,7 @@ public class AutomationSendStepTest : TestBase
             Assert.True(JsonElement.DeepEquals(value, deserialized.Profile[item.Key]));
         }
         Assert.Equal(expectedRecipient, deserialized.Recipient);
+        Assert.Equal(expectedRef, deserialized.Ref);
         Assert.Equal(expectedTemplate, deserialized.Template);
     }
 
@@ -1323,11 +1607,19 @@ public class AutomationSendStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
             Profile = new Dictionary<string, JsonElement>()
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             Recipient = "recipient",
+            Ref = "ref",
             Template = "template",
         };
 
@@ -1346,10 +1638,20 @@ public class AutomationSendStepTest : TestBase
         Assert.False(model.RawData.ContainsKey("brand"));
         Assert.Null(model.Data);
         Assert.False(model.RawData.ContainsKey("data"));
+        Assert.Null(model.IdempotencyExpiry);
+        Assert.False(model.RawData.ContainsKey("idempotency_expiry"));
+        Assert.Null(model.IdempotencyKey);
+        Assert.False(model.RawData.ContainsKey("idempotency_key"));
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Override);
+        Assert.False(model.RawData.ContainsKey("override"));
         Assert.Null(model.Profile);
         Assert.False(model.RawData.ContainsKey("profile"));
         Assert.Null(model.Recipient);
         Assert.False(model.RawData.ContainsKey("recipient"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
         Assert.Null(model.Template);
         Assert.False(model.RawData.ContainsKey("template"));
     }
@@ -1374,8 +1676,13 @@ public class AutomationSendStepTest : TestBase
 
             Brand = null,
             Data = null,
+            IdempotencyExpiry = null,
+            IdempotencyKey = null,
+            If = null,
+            Override = null,
             Profile = null,
             Recipient = null,
+            Ref = null,
             Template = null,
         };
 
@@ -1383,10 +1690,20 @@ public class AutomationSendStepTest : TestBase
         Assert.True(model.RawData.ContainsKey("brand"));
         Assert.Null(model.Data);
         Assert.True(model.RawData.ContainsKey("data"));
+        Assert.Null(model.IdempotencyExpiry);
+        Assert.True(model.RawData.ContainsKey("idempotency_expiry"));
+        Assert.Null(model.IdempotencyKey);
+        Assert.True(model.RawData.ContainsKey("idempotency_key"));
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Override);
+        Assert.True(model.RawData.ContainsKey("override"));
         Assert.Null(model.Profile);
         Assert.True(model.RawData.ContainsKey("profile"));
         Assert.Null(model.Recipient);
         Assert.True(model.RawData.ContainsKey("recipient"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
         Assert.Null(model.Template);
         Assert.True(model.RawData.ContainsKey("template"));
     }
@@ -1400,8 +1717,13 @@ public class AutomationSendStepTest : TestBase
 
             Brand = null,
             Data = null,
+            IdempotencyExpiry = null,
+            IdempotencyKey = null,
+            If = null,
+            Override = null,
             Profile = null,
             Recipient = null,
+            Ref = null,
             Template = null,
         };
 
@@ -1419,11 +1741,19 @@ public class AutomationSendStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
             Profile = new Dictionary<string, JsonElement>()
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
             Recipient = "recipient",
+            Ref = "ref",
             Template = "template",
         };
 
@@ -1501,6 +1831,27 @@ public class AutomationSendListStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            DataSource = new()
+            {
+                MergeStrategy = Invoke::MergeStrategy.Replace,
+                Webhook = new()
+                {
+                    Method = Invoke::Method.Get,
+                    Url = "url",
+                    Body = "body",
+                    Headers = new Dictionary<string, string>() { { "foo", "string" } },
+                },
+            },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            Ref = "ref",
+            SkipCondition = "skip_condition",
+            Template = "template",
         };
 
         ApiEnum<string, Invoke::AutomationSendListStepAction> expectedAction =
@@ -1511,6 +1862,27 @@ public class AutomationSendListStepTest : TestBase
         {
             { "foo", JsonSerializer.SerializeToElement("bar") },
         };
+        Invoke::DataSource expectedDataSource = new()
+        {
+            MergeStrategy = Invoke::MergeStrategy.Replace,
+            Webhook = new()
+            {
+                Method = Invoke::Method.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+        };
+        string expectedIdempotencyExpiry = "idempotency_expiry";
+        string expectedIdempotencyKey = "idempotency_key";
+        string expectedIf = "if";
+        Dictionary<string, JsonElement> expectedOverride = new()
+        {
+            { "foo", JsonSerializer.SerializeToElement("bar") },
+        };
+        string expectedRef = "ref";
+        string expectedSkipCondition = "skip_condition";
+        string expectedTemplate = "template";
 
         Assert.Equal(expectedAction, model.Action);
         Assert.Equal(expectedList, model.List);
@@ -1523,6 +1895,21 @@ public class AutomationSendListStepTest : TestBase
 
             Assert.True(JsonElement.DeepEquals(value, model.Data[item.Key]));
         }
+        Assert.Equal(expectedDataSource, model.DataSource);
+        Assert.Equal(expectedIdempotencyExpiry, model.IdempotencyExpiry);
+        Assert.Equal(expectedIdempotencyKey, model.IdempotencyKey);
+        Assert.Equal(expectedIf, model.If);
+        Assert.NotNull(model.Override);
+        Assert.Equal(expectedOverride.Count, model.Override.Count);
+        foreach (var item in expectedOverride)
+        {
+            Assert.True(model.Override.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, model.Override[item.Key]));
+        }
+        Assert.Equal(expectedRef, model.Ref);
+        Assert.Equal(expectedSkipCondition, model.SkipCondition);
+        Assert.Equal(expectedTemplate, model.Template);
     }
 
     [Fact]
@@ -1537,6 +1924,27 @@ public class AutomationSendListStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            DataSource = new()
+            {
+                MergeStrategy = Invoke::MergeStrategy.Replace,
+                Webhook = new()
+                {
+                    Method = Invoke::Method.Get,
+                    Url = "url",
+                    Body = "body",
+                    Headers = new Dictionary<string, string>() { { "foo", "string" } },
+                },
+            },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            Ref = "ref",
+            SkipCondition = "skip_condition",
+            Template = "template",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -1560,6 +1968,27 @@ public class AutomationSendListStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            DataSource = new()
+            {
+                MergeStrategy = Invoke::MergeStrategy.Replace,
+                Webhook = new()
+                {
+                    Method = Invoke::Method.Get,
+                    Url = "url",
+                    Body = "body",
+                    Headers = new Dictionary<string, string>() { { "foo", "string" } },
+                },
+            },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            Ref = "ref",
+            SkipCondition = "skip_condition",
+            Template = "template",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -1577,6 +2006,27 @@ public class AutomationSendListStepTest : TestBase
         {
             { "foo", JsonSerializer.SerializeToElement("bar") },
         };
+        Invoke::DataSource expectedDataSource = new()
+        {
+            MergeStrategy = Invoke::MergeStrategy.Replace,
+            Webhook = new()
+            {
+                Method = Invoke::Method.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+        };
+        string expectedIdempotencyExpiry = "idempotency_expiry";
+        string expectedIdempotencyKey = "idempotency_key";
+        string expectedIf = "if";
+        Dictionary<string, JsonElement> expectedOverride = new()
+        {
+            { "foo", JsonSerializer.SerializeToElement("bar") },
+        };
+        string expectedRef = "ref";
+        string expectedSkipCondition = "skip_condition";
+        string expectedTemplate = "template";
 
         Assert.Equal(expectedAction, deserialized.Action);
         Assert.Equal(expectedList, deserialized.List);
@@ -1589,6 +2039,21 @@ public class AutomationSendListStepTest : TestBase
 
             Assert.True(JsonElement.DeepEquals(value, deserialized.Data[item.Key]));
         }
+        Assert.Equal(expectedDataSource, deserialized.DataSource);
+        Assert.Equal(expectedIdempotencyExpiry, deserialized.IdempotencyExpiry);
+        Assert.Equal(expectedIdempotencyKey, deserialized.IdempotencyKey);
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.NotNull(deserialized.Override);
+        Assert.Equal(expectedOverride.Count, deserialized.Override.Count);
+        foreach (var item in expectedOverride)
+        {
+            Assert.True(deserialized.Override.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, deserialized.Override[item.Key]));
+        }
+        Assert.Equal(expectedRef, deserialized.Ref);
+        Assert.Equal(expectedSkipCondition, deserialized.SkipCondition);
+        Assert.Equal(expectedTemplate, deserialized.Template);
     }
 
     [Fact]
@@ -1603,6 +2068,27 @@ public class AutomationSendListStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            DataSource = new()
+            {
+                MergeStrategy = Invoke::MergeStrategy.Replace,
+                Webhook = new()
+                {
+                    Method = Invoke::Method.Get,
+                    Url = "url",
+                    Body = "body",
+                    Headers = new Dictionary<string, string>() { { "foo", "string" } },
+                },
+            },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            Ref = "ref",
+            SkipCondition = "skip_condition",
+            Template = "template",
         };
 
         model.Validate();
@@ -1621,6 +2107,22 @@ public class AutomationSendListStepTest : TestBase
         Assert.False(model.RawData.ContainsKey("brand"));
         Assert.Null(model.Data);
         Assert.False(model.RawData.ContainsKey("data"));
+        Assert.Null(model.DataSource);
+        Assert.False(model.RawData.ContainsKey("data_source"));
+        Assert.Null(model.IdempotencyExpiry);
+        Assert.False(model.RawData.ContainsKey("idempotency_expiry"));
+        Assert.Null(model.IdempotencyKey);
+        Assert.False(model.RawData.ContainsKey("idempotency_key"));
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Override);
+        Assert.False(model.RawData.ContainsKey("override"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
+        Assert.Null(model.SkipCondition);
+        Assert.False(model.RawData.ContainsKey("skip_condition"));
+        Assert.Null(model.Template);
+        Assert.False(model.RawData.ContainsKey("template"));
     }
 
     [Fact]
@@ -1645,12 +2147,36 @@ public class AutomationSendListStepTest : TestBase
 
             Brand = null,
             Data = null,
+            DataSource = null,
+            IdempotencyExpiry = null,
+            IdempotencyKey = null,
+            If = null,
+            Override = null,
+            Ref = null,
+            SkipCondition = null,
+            Template = null,
         };
 
         Assert.Null(model.Brand);
         Assert.True(model.RawData.ContainsKey("brand"));
         Assert.Null(model.Data);
         Assert.True(model.RawData.ContainsKey("data"));
+        Assert.Null(model.DataSource);
+        Assert.True(model.RawData.ContainsKey("data_source"));
+        Assert.Null(model.IdempotencyExpiry);
+        Assert.True(model.RawData.ContainsKey("idempotency_expiry"));
+        Assert.Null(model.IdempotencyKey);
+        Assert.True(model.RawData.ContainsKey("idempotency_key"));
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Override);
+        Assert.True(model.RawData.ContainsKey("override"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
+        Assert.Null(model.SkipCondition);
+        Assert.True(model.RawData.ContainsKey("skip_condition"));
+        Assert.Null(model.Template);
+        Assert.True(model.RawData.ContainsKey("template"));
     }
 
     [Fact]
@@ -1663,6 +2189,14 @@ public class AutomationSendListStepTest : TestBase
 
             Brand = null,
             Data = null,
+            DataSource = null,
+            IdempotencyExpiry = null,
+            IdempotencyKey = null,
+            If = null,
+            Override = null,
+            Ref = null,
+            SkipCondition = null,
+            Template = null,
         };
 
         model.Validate();
@@ -1680,6 +2214,27 @@ public class AutomationSendListStepTest : TestBase
             {
                 { "foo", JsonSerializer.SerializeToElement("bar") },
             },
+            DataSource = new()
+            {
+                MergeStrategy = Invoke::MergeStrategy.Replace,
+                Webhook = new()
+                {
+                    Method = Invoke::Method.Get,
+                    Url = "url",
+                    Body = "body",
+                    Headers = new Dictionary<string, string>() { { "foo", "string" } },
+                },
+            },
+            IdempotencyExpiry = "idempotency_expiry",
+            IdempotencyKey = "idempotency_key",
+            If = "if",
+            Override = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            Ref = "ref",
+            SkipCondition = "skip_condition",
+            Template = "template",
         };
 
         Invoke::AutomationSendListStep copied = new(model);
@@ -1740,481 +2295,14 @@ public class AutomationSendListStepActionTest : TestBase
     }
 }
 
-public class AutomationUpdateProfileStepTest : TestBase
+public class DataSourceTest : TestBase
 {
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new Invoke::AutomationUpdateProfileStep
+        var model = new Invoke::DataSource
         {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-            Merge = Invoke::Merge.None,
-            RecipientID = "recipient_id",
-        };
-
-        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> expectedAction =
-            Invoke::AutomationUpdateProfileStepAction.UpdateProfile;
-        Dictionary<string, JsonElement> expectedProfile = new()
-        {
-            { "foo", JsonSerializer.SerializeToElement("bar") },
-        };
-        ApiEnum<string, Invoke::Merge> expectedMerge = Invoke::Merge.None;
-        string expectedRecipientID = "recipient_id";
-
-        Assert.Equal(expectedAction, model.Action);
-        Assert.Equal(expectedProfile.Count, model.Profile.Count);
-        foreach (var item in expectedProfile)
-        {
-            Assert.True(model.Profile.TryGetValue(item.Key, out var value));
-
-            Assert.True(JsonElement.DeepEquals(value, model.Profile[item.Key]));
-        }
-        Assert.Equal(expectedMerge, model.Merge);
-        Assert.Equal(expectedRecipientID, model.RecipientID);
-    }
-
-    [Fact]
-    public void SerializationRoundtrip_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-            Merge = Invoke::Merge.None,
-            RecipientID = "recipient_id",
-        };
-
-        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationUpdateProfileStep>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(model, deserialized);
-    }
-
-    [Fact]
-    public void FieldRoundtripThroughSerialization_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-            Merge = Invoke::Merge.None,
-            RecipientID = "recipient_id",
-        };
-
-        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationUpdateProfileStep>(
-            element,
-            ModelBase.SerializerOptions
-        );
-        Assert.NotNull(deserialized);
-
-        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> expectedAction =
-            Invoke::AutomationUpdateProfileStepAction.UpdateProfile;
-        Dictionary<string, JsonElement> expectedProfile = new()
-        {
-            { "foo", JsonSerializer.SerializeToElement("bar") },
-        };
-        ApiEnum<string, Invoke::Merge> expectedMerge = Invoke::Merge.None;
-        string expectedRecipientID = "recipient_id";
-
-        Assert.Equal(expectedAction, deserialized.Action);
-        Assert.Equal(expectedProfile.Count, deserialized.Profile.Count);
-        foreach (var item in expectedProfile)
-        {
-            Assert.True(deserialized.Profile.TryGetValue(item.Key, out var value));
-
-            Assert.True(JsonElement.DeepEquals(value, deserialized.Profile[item.Key]));
-        }
-        Assert.Equal(expectedMerge, deserialized.Merge);
-        Assert.Equal(expectedRecipientID, deserialized.RecipientID);
-    }
-
-    [Fact]
-    public void Validation_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-            Merge = Invoke::Merge.None,
-            RecipientID = "recipient_id",
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-        };
-
-        Assert.Null(model.Merge);
-        Assert.False(model.RawData.ContainsKey("merge"));
-        Assert.Null(model.RecipientID);
-        Assert.False(model.RawData.ContainsKey("recipient_id"));
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-
-            Merge = null,
-            RecipientID = null,
-        };
-
-        Assert.Null(model.Merge);
-        Assert.True(model.RawData.ContainsKey("merge"));
-        Assert.Null(model.RecipientID);
-        Assert.True(model.RawData.ContainsKey("recipient_id"));
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-
-            Merge = null,
-            RecipientID = null,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void CopyConstructor_Works()
-    {
-        var model = new Invoke::AutomationUpdateProfileStep
-        {
-            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
-            Profile = new Dictionary<string, JsonElement>()
-            {
-                { "foo", JsonSerializer.SerializeToElement("bar") },
-            },
-            Merge = Invoke::Merge.None,
-            RecipientID = "recipient_id",
-        };
-
-        Invoke::AutomationUpdateProfileStep copied = new(model);
-
-        Assert.Equal(model, copied);
-    }
-}
-
-public class AutomationUpdateProfileStepActionTest : TestBase
-{
-    [Theory]
-    [InlineData(Invoke::AutomationUpdateProfileStepAction.UpdateProfile)]
-    public void Validation_Works(Invoke::AutomationUpdateProfileStepAction rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> value = rawValue;
-        value.Validate();
-    }
-
-    [Fact]
-    public void InvalidEnumValidationThrows_Works()
-    {
-        var value = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
-        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
-
-        Assert.NotNull(value);
-        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
-    }
-
-    [Theory]
-    [InlineData(Invoke::AutomationUpdateProfileStepAction.UpdateProfile)]
-    public void SerializationRoundtrip_Works(Invoke::AutomationUpdateProfileStepAction rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> value = rawValue;
-
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
-        >(json, ModelBase.SerializerOptions);
-
-        Assert.Equal(value, deserialized);
-    }
-
-    [Fact]
-    public void InvalidEnumSerializationRoundtrip_Works()
-    {
-        var value = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
-        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
-        >(json, ModelBase.SerializerOptions);
-
-        Assert.Equal(value, deserialized);
-    }
-}
-
-public class MergeTest : TestBase
-{
-    [Theory]
-    [InlineData(Invoke::Merge.None)]
-    [InlineData(Invoke::Merge.Overwrite)]
-    [InlineData(Invoke::Merge.SoftMerge)]
-    [InlineData(Invoke::Merge.Replace)]
-    public void Validation_Works(Invoke::Merge rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::Merge> value = rawValue;
-        value.Validate();
-    }
-
-    [Fact]
-    public void InvalidEnumValidationThrows_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-
-        Assert.NotNull(value);
-        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
-    }
-
-    [Theory]
-    [InlineData(Invoke::Merge.None)]
-    [InlineData(Invoke::Merge.Overwrite)]
-    [InlineData(Invoke::Merge.SoftMerge)]
-    [InlineData(Invoke::Merge.Replace)]
-    public void SerializationRoundtrip_Works(Invoke::Merge rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::Merge> value = rawValue;
-
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(value, deserialized);
-    }
-
-    [Fact]
-    public void InvalidEnumSerializationRoundtrip_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(value, deserialized);
-    }
-}
-
-public class AutomationCancelStepTest : TestBase
-{
-    [Fact]
-    public void FieldRoundtrip_Works()
-    {
-        var model = new Invoke::AutomationCancelStep
-        {
-            Action = Invoke::AutomationCancelStepAction.Cancel,
-            CancelationToken = "cancelation_token",
-        };
-
-        ApiEnum<string, Invoke::AutomationCancelStepAction> expectedAction =
-            Invoke::AutomationCancelStepAction.Cancel;
-        string expectedCancelationToken = "cancelation_token";
-
-        Assert.Equal(expectedAction, model.Action);
-        Assert.Equal(expectedCancelationToken, model.CancelationToken);
-    }
-
-    [Fact]
-    public void SerializationRoundtrip_Works()
-    {
-        var model = new Invoke::AutomationCancelStep
-        {
-            Action = Invoke::AutomationCancelStepAction.Cancel,
-            CancelationToken = "cancelation_token",
-        };
-
-        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationCancelStep>(
-            json,
-            ModelBase.SerializerOptions
-        );
-
-        Assert.Equal(model, deserialized);
-    }
-
-    [Fact]
-    public void FieldRoundtripThroughSerialization_Works()
-    {
-        var model = new Invoke::AutomationCancelStep
-        {
-            Action = Invoke::AutomationCancelStepAction.Cancel,
-            CancelationToken = "cancelation_token",
-        };
-
-        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationCancelStep>(
-            element,
-            ModelBase.SerializerOptions
-        );
-        Assert.NotNull(deserialized);
-
-        ApiEnum<string, Invoke::AutomationCancelStepAction> expectedAction =
-            Invoke::AutomationCancelStepAction.Cancel;
-        string expectedCancelationToken = "cancelation_token";
-
-        Assert.Equal(expectedAction, deserialized.Action);
-        Assert.Equal(expectedCancelationToken, deserialized.CancelationToken);
-    }
-
-    [Fact]
-    public void Validation_Works()
-    {
-        var model = new Invoke::AutomationCancelStep
-        {
-            Action = Invoke::AutomationCancelStepAction.Cancel,
-            CancelationToken = "cancelation_token",
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void CopyConstructor_Works()
-    {
-        var model = new Invoke::AutomationCancelStep
-        {
-            Action = Invoke::AutomationCancelStepAction.Cancel,
-            CancelationToken = "cancelation_token",
-        };
-
-        Invoke::AutomationCancelStep copied = new(model);
-
-        Assert.Equal(model, copied);
-    }
-}
-
-public class AutomationCancelStepActionTest : TestBase
-{
-    [Theory]
-    [InlineData(Invoke::AutomationCancelStepAction.Cancel)]
-    public void Validation_Works(Invoke::AutomationCancelStepAction rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::AutomationCancelStepAction> value = rawValue;
-        value.Validate();
-    }
-
-    [Fact]
-    public void InvalidEnumValidationThrows_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::AutomationCancelStepAction>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-
-        Assert.NotNull(value);
-        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
-    }
-
-    [Theory]
-    [InlineData(Invoke::AutomationCancelStepAction.Cancel)]
-    public void SerializationRoundtrip_Works(Invoke::AutomationCancelStepAction rawValue)
-    {
-        // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::AutomationCancelStepAction> value = rawValue;
-
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationCancelStepAction>
-        >(json, ModelBase.SerializerOptions);
-
-        Assert.Equal(value, deserialized);
-    }
-
-    [Fact]
-    public void InvalidEnumSerializationRoundtrip_Works()
-    {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::AutomationCancelStepAction>>(
-            JsonSerializer.SerializeToElement("invalid value"),
-            ModelBase.SerializerOptions
-        );
-        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationCancelStepAction>
-        >(json, ModelBase.SerializerOptions);
-
-        Assert.Equal(value, deserialized);
-    }
-}
-
-public class AutomationFetchDataStepTest : TestBase
-{
-    [Fact]
-    public void FieldRoundtrip_Works()
-    {
-        var model = new Invoke::AutomationFetchDataStep
-        {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            MergeStrategy = Invoke::MergeStrategy.Replace,
             Webhook = new()
             {
                 Method = Invoke::Method.Get,
@@ -2222,11 +2310,10 @@ public class AutomationFetchDataStepTest : TestBase
                 Body = "body",
                 Headers = new Dictionary<string, string>() { { "foo", "string" } },
             },
-            MergeStrategy = Invoke::MergeStrategy.Replace,
         };
 
-        ApiEnum<string, Invoke::AutomationFetchDataStepAction> expectedAction =
-            Invoke::AutomationFetchDataStepAction.FetchData;
+        ApiEnum<string, Invoke::MergeStrategy> expectedMergeStrategy =
+            Invoke::MergeStrategy.Replace;
         Invoke::Webhook expectedWebhook = new()
         {
             Method = Invoke::Method.Get,
@@ -2234,20 +2321,17 @@ public class AutomationFetchDataStepTest : TestBase
             Body = "body",
             Headers = new Dictionary<string, string>() { { "foo", "string" } },
         };
-        ApiEnum<string, Invoke::MergeStrategy> expectedMergeStrategy =
-            Invoke::MergeStrategy.Replace;
 
-        Assert.Equal(expectedAction, model.Action);
-        Assert.Equal(expectedWebhook, model.Webhook);
         Assert.Equal(expectedMergeStrategy, model.MergeStrategy);
+        Assert.Equal(expectedWebhook, model.Webhook);
     }
 
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new Invoke::AutomationFetchDataStep
+        var model = new Invoke::DataSource
         {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            MergeStrategy = Invoke::MergeStrategy.Replace,
             Webhook = new()
             {
                 Method = Invoke::Method.Get,
@@ -2255,11 +2339,10 @@ public class AutomationFetchDataStepTest : TestBase
                 Body = "body",
                 Headers = new Dictionary<string, string>() { { "foo", "string" } },
             },
-            MergeStrategy = Invoke::MergeStrategy.Replace,
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationFetchDataStep>(
+        var deserialized = JsonSerializer.Deserialize<Invoke::DataSource>(
             json,
             ModelBase.SerializerOptions
         );
@@ -2270,9 +2353,9 @@ public class AutomationFetchDataStepTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new Invoke::AutomationFetchDataStep
+        var model = new Invoke::DataSource
         {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            MergeStrategy = Invoke::MergeStrategy.Replace,
             Webhook = new()
             {
                 Method = Invoke::Method.Get,
@@ -2280,18 +2363,17 @@ public class AutomationFetchDataStepTest : TestBase
                 Body = "body",
                 Headers = new Dictionary<string, string>() { { "foo", "string" } },
             },
-            MergeStrategy = Invoke::MergeStrategy.Replace,
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationFetchDataStep>(
+        var deserialized = JsonSerializer.Deserialize<Invoke::DataSource>(
             element,
             ModelBase.SerializerOptions
         );
         Assert.NotNull(deserialized);
 
-        ApiEnum<string, Invoke::AutomationFetchDataStepAction> expectedAction =
-            Invoke::AutomationFetchDataStepAction.FetchData;
+        ApiEnum<string, Invoke::MergeStrategy> expectedMergeStrategy =
+            Invoke::MergeStrategy.Replace;
         Invoke::Webhook expectedWebhook = new()
         {
             Method = Invoke::Method.Get,
@@ -2299,39 +2381,17 @@ public class AutomationFetchDataStepTest : TestBase
             Body = "body",
             Headers = new Dictionary<string, string>() { { "foo", "string" } },
         };
-        ApiEnum<string, Invoke::MergeStrategy> expectedMergeStrategy =
-            Invoke::MergeStrategy.Replace;
 
-        Assert.Equal(expectedAction, deserialized.Action);
-        Assert.Equal(expectedWebhook, deserialized.Webhook);
         Assert.Equal(expectedMergeStrategy, deserialized.MergeStrategy);
+        Assert.Equal(expectedWebhook, deserialized.Webhook);
     }
 
     [Fact]
     public void Validation_Works()
     {
-        var model = new Invoke::AutomationFetchDataStep
+        var model = new Invoke::DataSource
         {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
-            Webhook = new()
-            {
-                Method = Invoke::Method.Get,
-                Url = "url",
-                Body = "body",
-                Headers = new Dictionary<string, string>() { { "foo", "string" } },
-            },
             MergeStrategy = Invoke::MergeStrategy.Replace,
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
-    {
-        var model = new Invoke::AutomationFetchDataStep
-        {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
             Webhook = new()
             {
                 Method = Invoke::Method.Get,
@@ -2339,66 +2399,6 @@ public class AutomationFetchDataStepTest : TestBase
                 Body = "body",
                 Headers = new Dictionary<string, string>() { { "foo", "string" } },
             },
-        };
-
-        Assert.Null(model.MergeStrategy);
-        Assert.False(model.RawData.ContainsKey("merge_strategy"));
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesUnsetValidation_Works()
-    {
-        var model = new Invoke::AutomationFetchDataStep
-        {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
-            Webhook = new()
-            {
-                Method = Invoke::Method.Get,
-                Url = "url",
-                Body = "body",
-                Headers = new Dictionary<string, string>() { { "foo", "string" } },
-            },
-        };
-
-        model.Validate();
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
-    {
-        var model = new Invoke::AutomationFetchDataStep
-        {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
-            Webhook = new()
-            {
-                Method = Invoke::Method.Get,
-                Url = "url",
-                Body = "body",
-                Headers = new Dictionary<string, string>() { { "foo", "string" } },
-            },
-
-            MergeStrategy = null,
-        };
-
-        Assert.Null(model.MergeStrategy);
-        Assert.True(model.RawData.ContainsKey("merge_strategy"));
-    }
-
-    [Fact]
-    public void OptionalNullablePropertiesSetToNullValidation_Works()
-    {
-        var model = new Invoke::AutomationFetchDataStep
-        {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
-            Webhook = new()
-            {
-                Method = Invoke::Method.Get,
-                Url = "url",
-                Body = "body",
-                Headers = new Dictionary<string, string>() { { "foo", "string" } },
-            },
-
-            MergeStrategy = null,
         };
 
         model.Validate();
@@ -2407,9 +2407,9 @@ public class AutomationFetchDataStepTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new Invoke::AutomationFetchDataStep
+        var model = new Invoke::DataSource
         {
-            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            MergeStrategy = Invoke::MergeStrategy.Replace,
             Webhook = new()
             {
                 Method = Invoke::Method.Get,
@@ -2417,48 +2417,55 @@ public class AutomationFetchDataStepTest : TestBase
                 Body = "body",
                 Headers = new Dictionary<string, string>() { { "foo", "string" } },
             },
-            MergeStrategy = Invoke::MergeStrategy.Replace,
         };
 
-        Invoke::AutomationFetchDataStep copied = new(model);
+        Invoke::DataSource copied = new(model);
 
         Assert.Equal(model, copied);
     }
 }
 
-public class AutomationFetchDataStepActionTest : TestBase
+public class MergeStrategyTest : TestBase
 {
     [Theory]
-    [InlineData(Invoke::AutomationFetchDataStepAction.FetchData)]
-    public void Validation_Works(Invoke::AutomationFetchDataStepAction rawValue)
+    [InlineData(Invoke::MergeStrategy.Replace)]
+    [InlineData(Invoke::MergeStrategy.Overwrite)]
+    [InlineData(Invoke::MergeStrategy.SoftMerge)]
+    [InlineData(Invoke::MergeStrategy.None)]
+    public void Validation_Works(Invoke::MergeStrategy rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::AutomationFetchDataStepAction> value = rawValue;
+        ApiEnum<string, Invoke::MergeStrategy> value = rawValue;
         value.Validate();
     }
 
     [Fact]
     public void InvalidEnumValidationThrows_Works()
     {
-        var value = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
-        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
 
         Assert.NotNull(value);
         Assert.Throws<CourierInvalidDataException>(() => value.Validate());
     }
 
     [Theory]
-    [InlineData(Invoke::AutomationFetchDataStepAction.FetchData)]
-    public void SerializationRoundtrip_Works(Invoke::AutomationFetchDataStepAction rawValue)
+    [InlineData(Invoke::MergeStrategy.Replace)]
+    [InlineData(Invoke::MergeStrategy.Overwrite)]
+    [InlineData(Invoke::MergeStrategy.SoftMerge)]
+    [InlineData(Invoke::MergeStrategy.None)]
+    public void SerializationRoundtrip_Works(Invoke::MergeStrategy rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::AutomationFetchDataStepAction> value = rawValue;
+        ApiEnum<string, Invoke::MergeStrategy> value = rawValue;
 
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
-        >(json, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+            json,
+            ModelBase.SerializerOptions
+        );
 
         Assert.Equal(value, deserialized);
     }
@@ -2466,13 +2473,15 @@ public class AutomationFetchDataStepActionTest : TestBase
     [Fact]
     public void InvalidEnumSerializationRoundtrip_Works()
     {
-        var value = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
-        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<
-            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
-        >(json, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+            json,
+            ModelBase.SerializerOptions
+        );
 
         Assert.Equal(value, deserialized);
     }
@@ -2712,23 +2721,317 @@ public class MethodTest : TestBase
     }
 }
 
-public class MergeStrategyTest : TestBase
+public class AutomationUpdateProfileStepTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            If = "if",
+            Merge = Invoke::Merge.None,
+            RecipientID = "recipient_id",
+            Ref = "ref",
+        };
+
+        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> expectedAction =
+            Invoke::AutomationUpdateProfileStepAction.UpdateProfile;
+        Dictionary<string, JsonElement> expectedProfile = new()
+        {
+            { "foo", JsonSerializer.SerializeToElement("bar") },
+        };
+        string expectedIf = "if";
+        ApiEnum<string, Invoke::Merge> expectedMerge = Invoke::Merge.None;
+        string expectedRecipientID = "recipient_id";
+        string expectedRef = "ref";
+
+        Assert.Equal(expectedAction, model.Action);
+        Assert.Equal(expectedProfile.Count, model.Profile.Count);
+        foreach (var item in expectedProfile)
+        {
+            Assert.True(model.Profile.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, model.Profile[item.Key]));
+        }
+        Assert.Equal(expectedIf, model.If);
+        Assert.Equal(expectedMerge, model.Merge);
+        Assert.Equal(expectedRecipientID, model.RecipientID);
+        Assert.Equal(expectedRef, model.Ref);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            If = "if",
+            Merge = Invoke::Merge.None,
+            RecipientID = "recipient_id",
+            Ref = "ref",
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationUpdateProfileStep>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            If = "if",
+            Merge = Invoke::Merge.None,
+            RecipientID = "recipient_id",
+            Ref = "ref",
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationUpdateProfileStep>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> expectedAction =
+            Invoke::AutomationUpdateProfileStepAction.UpdateProfile;
+        Dictionary<string, JsonElement> expectedProfile = new()
+        {
+            { "foo", JsonSerializer.SerializeToElement("bar") },
+        };
+        string expectedIf = "if";
+        ApiEnum<string, Invoke::Merge> expectedMerge = Invoke::Merge.None;
+        string expectedRecipientID = "recipient_id";
+        string expectedRef = "ref";
+
+        Assert.Equal(expectedAction, deserialized.Action);
+        Assert.Equal(expectedProfile.Count, deserialized.Profile.Count);
+        foreach (var item in expectedProfile)
+        {
+            Assert.True(deserialized.Profile.TryGetValue(item.Key, out var value));
+
+            Assert.True(JsonElement.DeepEquals(value, deserialized.Profile[item.Key]));
+        }
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.Equal(expectedMerge, deserialized.Merge);
+        Assert.Equal(expectedRecipientID, deserialized.RecipientID);
+        Assert.Equal(expectedRef, deserialized.Ref);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            If = "if",
+            Merge = Invoke::Merge.None,
+            RecipientID = "recipient_id",
+            Ref = "ref",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+        };
+
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Merge);
+        Assert.False(model.RawData.ContainsKey("merge"));
+        Assert.Null(model.RecipientID);
+        Assert.False(model.RawData.ContainsKey("recipient_id"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+
+            If = null,
+            Merge = null,
+            RecipientID = null,
+            Ref = null,
+        };
+
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Merge);
+        Assert.True(model.RawData.ContainsKey("merge"));
+        Assert.Null(model.RecipientID);
+        Assert.True(model.RawData.ContainsKey("recipient_id"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+
+            If = null,
+            Merge = null,
+            RecipientID = null,
+            Ref = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Invoke::AutomationUpdateProfileStep
+        {
+            Action = Invoke::AutomationUpdateProfileStepAction.UpdateProfile,
+            Profile = new Dictionary<string, JsonElement>()
+            {
+                { "foo", JsonSerializer.SerializeToElement("bar") },
+            },
+            If = "if",
+            Merge = Invoke::Merge.None,
+            RecipientID = "recipient_id",
+            Ref = "ref",
+        };
+
+        Invoke::AutomationUpdateProfileStep copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class AutomationUpdateProfileStepActionTest : TestBase
 {
     [Theory]
-    [InlineData(Invoke::MergeStrategy.Replace)]
-    [InlineData(Invoke::MergeStrategy.Overwrite)]
-    [InlineData(Invoke::MergeStrategy.SoftMerge)]
-    public void Validation_Works(Invoke::MergeStrategy rawValue)
+    [InlineData(Invoke::AutomationUpdateProfileStepAction.UpdateProfile)]
+    public void Validation_Works(Invoke::AutomationUpdateProfileStepAction rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::MergeStrategy> value = rawValue;
+        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> value = rawValue;
         value.Validate();
     }
 
     [Fact]
     public void InvalidEnumValidationThrows_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Invoke::AutomationUpdateProfileStepAction.UpdateProfile)]
+    public void SerializationRoundtrip_Works(Invoke::AutomationUpdateProfileStepAction rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationUpdateProfileStepAction> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationUpdateProfileStepAction>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class MergeTest : TestBase
+{
+    [Theory]
+    [InlineData(Invoke::Merge.None)]
+    [InlineData(Invoke::Merge.Overwrite)]
+    [InlineData(Invoke::Merge.SoftMerge)]
+    [InlineData(Invoke::Merge.Replace)]
+    public void Validation_Works(Invoke::Merge rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::Merge> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
             JsonSerializer.SerializeToElement("invalid value"),
             ModelBase.SerializerOptions
         );
@@ -2738,16 +3041,17 @@ public class MergeStrategyTest : TestBase
     }
 
     [Theory]
-    [InlineData(Invoke::MergeStrategy.Replace)]
-    [InlineData(Invoke::MergeStrategy.Overwrite)]
-    [InlineData(Invoke::MergeStrategy.SoftMerge)]
-    public void SerializationRoundtrip_Works(Invoke::MergeStrategy rawValue)
+    [InlineData(Invoke::Merge.None)]
+    [InlineData(Invoke::Merge.Overwrite)]
+    [InlineData(Invoke::Merge.SoftMerge)]
+    [InlineData(Invoke::Merge.Replace)]
+    public void SerializationRoundtrip_Works(Invoke::Merge rawValue)
     {
         // force implicit conversion because Theory can't do that for us
-        ApiEnum<string, Invoke::MergeStrategy> value = rawValue;
+        ApiEnum<string, Invoke::Merge> value = rawValue;
 
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
             json,
             ModelBase.SerializerOptions
         );
@@ -2758,15 +3062,832 @@ public class MergeStrategyTest : TestBase
     [Fact]
     public void InvalidEnumSerializationRoundtrip_Works()
     {
-        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
             JsonSerializer.SerializeToElement("invalid value"),
             ModelBase.SerializerOptions
         );
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::MergeStrategy>>(
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Invoke::Merge>>(
             json,
             ModelBase.SerializerOptions
         );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class AutomationCancelStepTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+            If = "if",
+            Ref = "ref",
+        };
+
+        ApiEnum<string, Invoke::AutomationCancelStepAction> expectedAction =
+            Invoke::AutomationCancelStepAction.Cancel;
+        string expectedCancelationToken = "cancelation_token";
+        string expectedIf = "if";
+        string expectedRef = "ref";
+
+        Assert.Equal(expectedAction, model.Action);
+        Assert.Equal(expectedCancelationToken, model.CancelationToken);
+        Assert.Equal(expectedIf, model.If);
+        Assert.Equal(expectedRef, model.Ref);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+            If = "if",
+            Ref = "ref",
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationCancelStep>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+            If = "if",
+            Ref = "ref",
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationCancelStep>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Invoke::AutomationCancelStepAction> expectedAction =
+            Invoke::AutomationCancelStepAction.Cancel;
+        string expectedCancelationToken = "cancelation_token";
+        string expectedIf = "if";
+        string expectedRef = "ref";
+
+        Assert.Equal(expectedAction, deserialized.Action);
+        Assert.Equal(expectedCancelationToken, deserialized.CancelationToken);
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.Equal(expectedRef, deserialized.Ref);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+            If = "if",
+            Ref = "ref",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+        };
+
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+
+            If = null,
+            Ref = null,
+        };
+
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+
+            If = null,
+            Ref = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Invoke::AutomationCancelStep
+        {
+            Action = Invoke::AutomationCancelStepAction.Cancel,
+            CancelationToken = "cancelation_token",
+            If = "if",
+            Ref = "ref",
+        };
+
+        Invoke::AutomationCancelStep copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class AutomationCancelStepActionTest : TestBase
+{
+    [Theory]
+    [InlineData(Invoke::AutomationCancelStepAction.Cancel)]
+    public void Validation_Works(Invoke::AutomationCancelStepAction rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationCancelStepAction> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::AutomationCancelStepAction>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Invoke::AutomationCancelStepAction.Cancel)]
+    public void SerializationRoundtrip_Works(Invoke::AutomationCancelStepAction rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationCancelStepAction> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationCancelStepAction>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Invoke::AutomationCancelStepAction>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationCancelStepAction>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class AutomationFetchDataStepTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+            If = "if",
+            MergeStrategy = Invoke::AutomationFetchDataStepMergeStrategy.Replace,
+            Ref = "ref",
+        };
+
+        ApiEnum<string, Invoke::AutomationFetchDataStepAction> expectedAction =
+            Invoke::AutomationFetchDataStepAction.FetchData;
+        Invoke::AutomationFetchDataStepWebhook expectedWebhook = new()
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+            Body = "body",
+            Headers = new Dictionary<string, string>() { { "foo", "string" } },
+        };
+        string expectedIf = "if";
+        ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy> expectedMergeStrategy =
+            Invoke::AutomationFetchDataStepMergeStrategy.Replace;
+        string expectedRef = "ref";
+
+        Assert.Equal(expectedAction, model.Action);
+        Assert.Equal(expectedWebhook, model.Webhook);
+        Assert.Equal(expectedIf, model.If);
+        Assert.Equal(expectedMergeStrategy, model.MergeStrategy);
+        Assert.Equal(expectedRef, model.Ref);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+            If = "if",
+            MergeStrategy = Invoke::AutomationFetchDataStepMergeStrategy.Replace,
+            Ref = "ref",
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationFetchDataStep>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+            If = "if",
+            MergeStrategy = Invoke::AutomationFetchDataStepMergeStrategy.Replace,
+            Ref = "ref",
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationFetchDataStep>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Invoke::AutomationFetchDataStepAction> expectedAction =
+            Invoke::AutomationFetchDataStepAction.FetchData;
+        Invoke::AutomationFetchDataStepWebhook expectedWebhook = new()
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+            Body = "body",
+            Headers = new Dictionary<string, string>() { { "foo", "string" } },
+        };
+        string expectedIf = "if";
+        ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy> expectedMergeStrategy =
+            Invoke::AutomationFetchDataStepMergeStrategy.Replace;
+        string expectedRef = "ref";
+
+        Assert.Equal(expectedAction, deserialized.Action);
+        Assert.Equal(expectedWebhook, deserialized.Webhook);
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.Equal(expectedMergeStrategy, deserialized.MergeStrategy);
+        Assert.Equal(expectedRef, deserialized.Ref);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+            If = "if",
+            MergeStrategy = Invoke::AutomationFetchDataStepMergeStrategy.Replace,
+            Ref = "ref",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+        };
+
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.MergeStrategy);
+        Assert.False(model.RawData.ContainsKey("merge_strategy"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+
+            If = null,
+            MergeStrategy = null,
+            Ref = null,
+        };
+
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.MergeStrategy);
+        Assert.True(model.RawData.ContainsKey("merge_strategy"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+
+            If = null,
+            MergeStrategy = null,
+            Ref = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStep
+        {
+            Action = Invoke::AutomationFetchDataStepAction.FetchData,
+            Webhook = new()
+            {
+                Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+                Url = "url",
+                Body = "body",
+                Headers = new Dictionary<string, string>() { { "foo", "string" } },
+            },
+            If = "if",
+            MergeStrategy = Invoke::AutomationFetchDataStepMergeStrategy.Replace,
+            Ref = "ref",
+        };
+
+        Invoke::AutomationFetchDataStep copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class AutomationFetchDataStepActionTest : TestBase
+{
+    [Theory]
+    [InlineData(Invoke::AutomationFetchDataStepAction.FetchData)]
+    public void Validation_Works(Invoke::AutomationFetchDataStepAction rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationFetchDataStepAction> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Invoke::AutomationFetchDataStepAction.FetchData)]
+    public void SerializationRoundtrip_Works(Invoke::AutomationFetchDataStepAction rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationFetchDataStepAction> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepAction>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class AutomationFetchDataStepWebhookTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+            Body = "body",
+            Headers = new Dictionary<string, string>() { { "foo", "string" } },
+        };
+
+        ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod> expectedMethod =
+            Invoke::AutomationFetchDataStepWebhookMethod.Get;
+        string expectedUrl = "url";
+        string expectedBody = "body";
+        Dictionary<string, string> expectedHeaders = new() { { "foo", "string" } };
+
+        Assert.Equal(expectedMethod, model.Method);
+        Assert.Equal(expectedUrl, model.Url);
+        Assert.Equal(expectedBody, model.Body);
+        Assert.NotNull(model.Headers);
+        Assert.Equal(expectedHeaders.Count, model.Headers.Count);
+        foreach (var item in expectedHeaders)
+        {
+            Assert.True(model.Headers.TryGetValue(item.Key, out var value));
+
+            Assert.Equal(value, model.Headers[item.Key]);
+        }
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+            Body = "body",
+            Headers = new Dictionary<string, string>() { { "foo", "string" } },
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationFetchDataStepWebhook>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+            Body = "body",
+            Headers = new Dictionary<string, string>() { { "foo", "string" } },
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Invoke::AutomationFetchDataStepWebhook>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod> expectedMethod =
+            Invoke::AutomationFetchDataStepWebhookMethod.Get;
+        string expectedUrl = "url";
+        string expectedBody = "body";
+        Dictionary<string, string> expectedHeaders = new() { { "foo", "string" } };
+
+        Assert.Equal(expectedMethod, deserialized.Method);
+        Assert.Equal(expectedUrl, deserialized.Url);
+        Assert.Equal(expectedBody, deserialized.Body);
+        Assert.NotNull(deserialized.Headers);
+        Assert.Equal(expectedHeaders.Count, deserialized.Headers.Count);
+        foreach (var item in expectedHeaders)
+        {
+            Assert.True(deserialized.Headers.TryGetValue(item.Key, out var value));
+
+            Assert.Equal(value, deserialized.Headers[item.Key]);
+        }
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+            Body = "body",
+            Headers = new Dictionary<string, string>() { { "foo", "string" } },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+        };
+
+        Assert.Null(model.Body);
+        Assert.False(model.RawData.ContainsKey("body"));
+        Assert.Null(model.Headers);
+        Assert.False(model.RawData.ContainsKey("headers"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+
+            Body = null,
+            Headers = null,
+        };
+
+        Assert.Null(model.Body);
+        Assert.True(model.RawData.ContainsKey("body"));
+        Assert.Null(model.Headers);
+        Assert.True(model.RawData.ContainsKey("headers"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+
+            Body = null,
+            Headers = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Invoke::AutomationFetchDataStepWebhook
+        {
+            Method = Invoke::AutomationFetchDataStepWebhookMethod.Get,
+            Url = "url",
+            Body = "body",
+            Headers = new Dictionary<string, string>() { { "foo", "string" } },
+        };
+
+        Invoke::AutomationFetchDataStepWebhook copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class AutomationFetchDataStepWebhookMethodTest : TestBase
+{
+    [Theory]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Get)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Post)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Put)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Patch)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Delete)]
+    public void Validation_Works(Invoke::AutomationFetchDataStepWebhookMethod rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Get)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Post)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Put)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Patch)]
+    [InlineData(Invoke::AutomationFetchDataStepWebhookMethod.Delete)]
+    public void SerializationRoundtrip_Works(Invoke::AutomationFetchDataStepWebhookMethod rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepWebhookMethod>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class AutomationFetchDataStepMergeStrategyTest : TestBase
+{
+    [Theory]
+    [InlineData(Invoke::AutomationFetchDataStepMergeStrategy.Replace)]
+    [InlineData(Invoke::AutomationFetchDataStepMergeStrategy.Overwrite)]
+    [InlineData(Invoke::AutomationFetchDataStepMergeStrategy.SoftMerge)]
+    public void Validation_Works(Invoke::AutomationFetchDataStepMergeStrategy rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<CourierInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Invoke::AutomationFetchDataStepMergeStrategy.Replace)]
+    [InlineData(Invoke::AutomationFetchDataStepMergeStrategy.Overwrite)]
+    [InlineData(Invoke::AutomationFetchDataStepMergeStrategy.SoftMerge)]
+    public void SerializationRoundtrip_Works(Invoke::AutomationFetchDataStepMergeStrategy rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Invoke::AutomationFetchDataStepMergeStrategy>
+        >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
     }
@@ -2781,14 +3902,20 @@ public class AutomationInvokeStepTest : TestBase
         {
             Action = Invoke::AutomationInvokeStepAction.Invoke,
             Template = "template",
+            If = "if",
+            Ref = "ref",
         };
 
         ApiEnum<string, Invoke::AutomationInvokeStepAction> expectedAction =
             Invoke::AutomationInvokeStepAction.Invoke;
         string expectedTemplate = "template";
+        string expectedIf = "if";
+        string expectedRef = "ref";
 
         Assert.Equal(expectedAction, model.Action);
         Assert.Equal(expectedTemplate, model.Template);
+        Assert.Equal(expectedIf, model.If);
+        Assert.Equal(expectedRef, model.Ref);
     }
 
     [Fact]
@@ -2798,6 +3925,8 @@ public class AutomationInvokeStepTest : TestBase
         {
             Action = Invoke::AutomationInvokeStepAction.Invoke,
             Template = "template",
+            If = "if",
+            Ref = "ref",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2816,6 +3945,8 @@ public class AutomationInvokeStepTest : TestBase
         {
             Action = Invoke::AutomationInvokeStepAction.Invoke,
             Template = "template",
+            If = "if",
+            Ref = "ref",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2828,9 +3959,13 @@ public class AutomationInvokeStepTest : TestBase
         ApiEnum<string, Invoke::AutomationInvokeStepAction> expectedAction =
             Invoke::AutomationInvokeStepAction.Invoke;
         string expectedTemplate = "template";
+        string expectedIf = "if";
+        string expectedRef = "ref";
 
         Assert.Equal(expectedAction, deserialized.Action);
         Assert.Equal(expectedTemplate, deserialized.Template);
+        Assert.Equal(expectedIf, deserialized.If);
+        Assert.Equal(expectedRef, deserialized.Ref);
     }
 
     [Fact]
@@ -2840,6 +3975,68 @@ public class AutomationInvokeStepTest : TestBase
         {
             Action = Invoke::AutomationInvokeStepAction.Invoke,
             Template = "template",
+            If = "if",
+            Ref = "ref",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Invoke::AutomationInvokeStep
+        {
+            Action = Invoke::AutomationInvokeStepAction.Invoke,
+            Template = "template",
+        };
+
+        Assert.Null(model.If);
+        Assert.False(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Ref);
+        Assert.False(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Invoke::AutomationInvokeStep
+        {
+            Action = Invoke::AutomationInvokeStepAction.Invoke,
+            Template = "template",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new Invoke::AutomationInvokeStep
+        {
+            Action = Invoke::AutomationInvokeStepAction.Invoke,
+            Template = "template",
+
+            If = null,
+            Ref = null,
+        };
+
+        Assert.Null(model.If);
+        Assert.True(model.RawData.ContainsKey("if"));
+        Assert.Null(model.Ref);
+        Assert.True(model.RawData.ContainsKey("ref"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Invoke::AutomationInvokeStep
+        {
+            Action = Invoke::AutomationInvokeStepAction.Invoke,
+            Template = "template",
+
+            If = null,
+            Ref = null,
         };
 
         model.Validate();
@@ -2852,6 +4049,8 @@ public class AutomationInvokeStepTest : TestBase
         {
             Action = Invoke::AutomationInvokeStepAction.Invoke,
             Template = "template",
+            If = "if",
+            Ref = "ref",
         };
 
         Invoke::AutomationInvokeStep copied = new(model);

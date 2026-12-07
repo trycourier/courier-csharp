@@ -41,6 +41,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.If,
                 dividerNodeWithType: (x) => x.If,
                 quoteNodeWithType: (x) => x.If,
+                listNodeWithType: (x) => x.If,
                 htmlNodeWithType: (x) => x.If
             );
         }
@@ -58,6 +59,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.Loop,
                 dividerNodeWithType: (x) => x.Loop,
                 quoteNodeWithType: (x) => x.Loop,
+                listNodeWithType: (x) => x.Loop,
                 htmlNodeWithType: (x) => x.Loop
             );
         }
@@ -75,6 +77,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.Ref,
                 dividerNodeWithType: (x) => x.Ref,
                 quoteNodeWithType: (x) => x.Ref,
+                listNodeWithType: (x) => x.Ref,
                 htmlNodeWithType: (x) => x.Ref
             );
         }
@@ -92,6 +95,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (_) => null,
                 dividerNodeWithType: (x) => x.Color,
                 quoteNodeWithType: (_) => null,
+                listNodeWithType: (_) => null,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -109,6 +113,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.Content,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (x) => x.Content,
+                listNodeWithType: (_) => null,
                 htmlNodeWithType: (x) => x.Content
             );
         }
@@ -126,6 +131,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.FontSize,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (x) => x.FontSize,
+                listNodeWithType: (x) => x.FontSize,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -143,6 +149,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (_) => null,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (x) => x.LineHeight,
+                listNodeWithType: (x) => x.LineHeight,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -155,11 +162,12 @@ public record class ElementalNode : ModelBase
             return Match<IReadOnlyDictionary<string, LocalesItem>?>(
                 textNodeWithType: (x) => x.Locales,
                 metaNodeWithType: (_) => null,
-                channelNodeWithType: (_) => null,
+                channelNodeWithType: (x) => x.Locales,
                 imageNodeWithType: (_) => null,
                 actionNodeWithType: (x) => x.Locales,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (x) => x.Locales,
+                listNodeWithType: (x) => x.Locales,
                 htmlNodeWithType: (x) => x.Locales
             );
         }
@@ -177,6 +185,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (_) => null,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (x) => x.TextStyle,
+                listNodeWithType: (_) => null,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -194,6 +203,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.Padding,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (_) => null,
+                listNodeWithType: (x) => x.Padding,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -211,6 +221,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (_) => null,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (x) => x.BorderColor,
+                listNodeWithType: (_) => null,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -228,6 +239,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.BorderSize,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (_) => null,
+                listNodeWithType: (_) => null,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -245,6 +257,7 @@ public record class ElementalNode : ModelBase
                 actionNodeWithType: (x) => x.Href,
                 dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (_) => null,
+                listNodeWithType: (_) => null,
                 htmlNodeWithType: (_) => null
             );
         }
@@ -287,6 +300,12 @@ public record class ElementalNode : ModelBase
     }
 
     public ElementalNode(ElementalQuoteNodeWithType value, JsonElement? element = null)
+    {
+        this.Value = value;
+        this._element = element;
+    }
+
+    public ElementalNode(ElementalListNodeWithType value, JsonElement? element = null)
     {
         this.Value = value;
         this._element = element;
@@ -458,6 +477,27 @@ public record class ElementalNode : ModelBase
 
     /// <summary>
     /// Returns true and sets the <c>out</c> parameter if the instance was constructed with a variant of
+    /// type <see cref="ElementalListNodeWithType"/>.
+    ///
+    /// <para>Consider using <see cref="Switch"/> or <see cref="Match"/> if you need to handle every variant.</para>
+    ///
+    /// <example>
+    /// <code>
+    /// if (instance.TryPickListNodeWithType(out var value)) {
+    ///     // `value` is of type `ElementalListNodeWithType`
+    ///     Console.WriteLine(value);
+    /// }
+    /// </code>
+    /// </example>
+    /// </summary>
+    public bool TryPickListNodeWithType([NotNullWhen(true)] out ElementalListNodeWithType? value)
+    {
+        value = this.Value as ElementalListNodeWithType;
+        return value != null;
+    }
+
+    /// <summary>
+    /// Returns true and sets the <c>out</c> parameter if the instance was constructed with a variant of
     /// type <see cref="ElementalHtmlNodeWithType"/>.
     ///
     /// <para>Consider using <see cref="Switch"/> or <see cref="Match"/> if you need to handle every variant.</para>
@@ -498,6 +538,7 @@ public record class ElementalNode : ModelBase
     ///     (ElementalActionNodeWithType value) =&gt; {...},
     ///     (ElementalDividerNodeWithType value) =&gt; {...},
     ///     (ElementalQuoteNodeWithType value) =&gt; {...},
+    ///     (ElementalListNodeWithType value) =&gt; {...},
     ///     (ElementalHtmlNodeWithType value) =&gt; {...}
     /// );
     /// </code>
@@ -511,6 +552,7 @@ public record class ElementalNode : ModelBase
         System::Action<ElementalActionNodeWithType> actionNodeWithType,
         System::Action<ElementalDividerNodeWithType> dividerNodeWithType,
         System::Action<ElementalQuoteNodeWithType> quoteNodeWithType,
+        System::Action<ElementalListNodeWithType> listNodeWithType,
         System::Action<ElementalHtmlNodeWithType> htmlNodeWithType
     )
     {
@@ -536,6 +578,9 @@ public record class ElementalNode : ModelBase
                 break;
             case ElementalQuoteNodeWithType value:
                 quoteNodeWithType(value);
+                break;
+            case ElementalListNodeWithType value:
+                listNodeWithType(value);
                 break;
             case ElementalHtmlNodeWithType value:
                 htmlNodeWithType(value);
@@ -569,6 +614,7 @@ public record class ElementalNode : ModelBase
     ///     (ElementalActionNodeWithType value) =&gt; {...},
     ///     (ElementalDividerNodeWithType value) =&gt; {...},
     ///     (ElementalQuoteNodeWithType value) =&gt; {...},
+    ///     (ElementalListNodeWithType value) =&gt; {...},
     ///     (ElementalHtmlNodeWithType value) =&gt; {...}
     /// );
     /// </code>
@@ -582,6 +628,7 @@ public record class ElementalNode : ModelBase
         System::Func<ElementalActionNodeWithType, T> actionNodeWithType,
         System::Func<ElementalDividerNodeWithType, T> dividerNodeWithType,
         System::Func<ElementalQuoteNodeWithType, T> quoteNodeWithType,
+        System::Func<ElementalListNodeWithType, T> listNodeWithType,
         System::Func<ElementalHtmlNodeWithType, T> htmlNodeWithType
     )
     {
@@ -594,6 +641,7 @@ public record class ElementalNode : ModelBase
             ElementalActionNodeWithType value => actionNodeWithType(value),
             ElementalDividerNodeWithType value => dividerNodeWithType(value),
             ElementalQuoteNodeWithType value => quoteNodeWithType(value),
+            ElementalListNodeWithType value => listNodeWithType(value),
             ElementalHtmlNodeWithType value => htmlNodeWithType(value),
             _ => throw new CourierInvalidDataException(
                 "Data did not match any variant of ElementalNode"
@@ -614,6 +662,8 @@ public record class ElementalNode : ModelBase
     public static implicit operator ElementalNode(ElementalDividerNodeWithType value) => new(value);
 
     public static implicit operator ElementalNode(ElementalQuoteNodeWithType value) => new(value);
+
+    public static implicit operator ElementalNode(ElementalListNodeWithType value) => new(value);
 
     public static implicit operator ElementalNode(ElementalHtmlNodeWithType value) => new(value);
 
@@ -643,6 +693,7 @@ public record class ElementalNode : ModelBase
             (actionNodeWithType) => actionNodeWithType.Validate(),
             (dividerNodeWithType) => dividerNodeWithType.Validate(),
             (quoteNodeWithType) => quoteNodeWithType.Validate(),
+            (listNodeWithType) => listNodeWithType.Validate(),
             (htmlNodeWithType) => htmlNodeWithType.Validate()
         );
     }
@@ -674,7 +725,8 @@ public record class ElementalNode : ModelBase
             ElementalActionNodeWithType _ => 4,
             ElementalDividerNodeWithType _ => 5,
             ElementalQuoteNodeWithType _ => 6,
-            ElementalHtmlNodeWithType _ => 7,
+            ElementalListNodeWithType _ => 7,
+            ElementalHtmlNodeWithType _ => 8,
             _ => -1,
         };
     }
@@ -691,6 +743,47 @@ sealed class ElementalNodeConverter : JsonConverter<ElementalNode>
         var element = JsonSerializer.Deserialize<JsonElement>(ref reader, options);
         ElementalNode? bestMatch = null;
         int bestScore = -1;
+        try
+        {
+            var deserialized = JsonSerializer.Deserialize<ElementalListNodeWithType>(
+                element,
+                options
+            );
+            if (deserialized != null)
+            {
+                deserialized.Validate();
+                var score =
+                    element.ValueKind == global::System.Text.Json.JsonValueKind.Object
+                        ? global::System.Linq.Enumerable.Count(
+                            element.EnumerateObject(),
+                            property =>
+                                property.Name == "channels"
+                                || property.Name == "if"
+                                || property.Name == "loop"
+                                || property.Name == "ref"
+                                || property.Name == "elements"
+                                || property.Name == "list_type"
+                                || property.Name == "font_size"
+                                || property.Name == "imgHref"
+                                || property.Name == "imgSrc"
+                                || property.Name == "line_height"
+                                || property.Name == "locales"
+                                || property.Name == "padding"
+                                || property.Name == "type"
+                        )
+                        : 0;
+                if (score > bestScore)
+                {
+                    bestMatch = new(deserialized, element);
+                    bestScore = score;
+                }
+            }
+        }
+        catch (System::Exception e) when (e is JsonException || e is CourierInvalidDataException)
+        {
+            // ignore
+        }
+
         try
         {
             var deserialized = JsonSerializer.Deserialize<ElementalActionNodeWithType>(
@@ -874,6 +967,7 @@ sealed class ElementalNodeConverter : JsonConverter<ElementalNode>
                                 || property.Name == "bold"
                                 || property.Name == "color"
                                 || property.Name == "content"
+                                || property.Name == "elements"
                                 || property.Name == "font_size"
                                 || property.Name == "format"
                                 || property.Name == "italic"
@@ -950,8 +1044,10 @@ sealed class ElementalNodeConverter : JsonConverter<ElementalNode>
                                 || property.Name == "ref"
                                 || property.Name == "channel"
                                 || property.Name == "elements"
+                                || property.Name == "font_family"
                                 || property.Name == "font_size"
                                 || property.Name == "line_height"
+                                || property.Name == "locales"
                                 || property.Name == "padding"
                                 || property.Name == "raw"
                                 || property.Name == "type"

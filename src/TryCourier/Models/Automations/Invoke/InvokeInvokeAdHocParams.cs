@@ -351,6 +351,38 @@ public record class Step : ModelBase
         }
     }
 
+    public string? If
+    {
+        get
+        {
+            return Match<string?>(
+                automationDelay: (x) => x.If,
+                automationSend: (x) => x.If,
+                automationSendList: (x) => x.If,
+                automationUpdateProfile: (x) => x.If,
+                automationCancel: (x) => x.If,
+                automationFetchData: (x) => x.If,
+                automationInvoke: (x) => x.If
+            );
+        }
+    }
+
+    public string? Ref
+    {
+        get
+        {
+            return Match<string?>(
+                automationDelay: (x) => x.Ref,
+                automationSend: (x) => x.Ref,
+                automationSendList: (x) => x.Ref,
+                automationUpdateProfile: (x) => x.Ref,
+                automationCancel: (x) => x.Ref,
+                automationFetchData: (x) => x.Ref,
+                automationInvoke: (x) => x.Ref
+            );
+        }
+    }
+
     public string? Brand
     {
         get
@@ -367,6 +399,38 @@ public record class Step : ModelBase
         }
     }
 
+    public string? IdempotencyExpiry
+    {
+        get
+        {
+            return Match<string?>(
+                automationDelay: (_) => null,
+                automationSend: (x) => x.IdempotencyExpiry,
+                automationSendList: (x) => x.IdempotencyExpiry,
+                automationUpdateProfile: (_) => null,
+                automationCancel: (_) => null,
+                automationFetchData: (_) => null,
+                automationInvoke: (_) => null
+            );
+        }
+    }
+
+    public string? IdempotencyKey
+    {
+        get
+        {
+            return Match<string?>(
+                automationDelay: (_) => null,
+                automationSend: (x) => x.IdempotencyKey,
+                automationSendList: (x) => x.IdempotencyKey,
+                automationUpdateProfile: (_) => null,
+                automationCancel: (_) => null,
+                automationFetchData: (_) => null,
+                automationInvoke: (_) => null
+            );
+        }
+    }
+
     public string? Template
     {
         get
@@ -374,7 +438,7 @@ public record class Step : ModelBase
             return Match<string?>(
                 automationDelay: (_) => null,
                 automationSend: (x) => x.Template,
-                automationSendList: (_) => null,
+                automationSendList: (x) => x.Template,
                 automationUpdateProfile: (_) => null,
                 automationCancel: (_) => null,
                 automationFetchData: (_) => null,
@@ -791,7 +855,9 @@ sealed class StepConverter : JsonConverter<Step>
                             property =>
                                 property.Name == "action"
                                 || property.Name == "webhook"
+                                || property.Name == "if"
                                 || property.Name == "merge_strategy"
+                                || property.Name == "ref"
                         )
                         : 0;
                 if (score > bestScore)
@@ -821,6 +887,14 @@ sealed class StepConverter : JsonConverter<Step>
                                 || property.Name == "list"
                                 || property.Name == "brand"
                                 || property.Name == "data"
+                                || property.Name == "data_source"
+                                || property.Name == "idempotency_expiry"
+                                || property.Name == "idempotency_key"
+                                || property.Name == "if"
+                                || property.Name == "override"
+                                || property.Name == "ref"
+                                || property.Name == "skip_condition"
+                                || property.Name == "template"
                         )
                         : 0;
                 if (score > bestScore)
@@ -851,8 +925,10 @@ sealed class StepConverter : JsonConverter<Step>
                             property =>
                                 property.Name == "action"
                                 || property.Name == "profile"
+                                || property.Name == "if"
                                 || property.Name == "merge"
                                 || property.Name == "recipient_id"
+                                || property.Name == "ref"
                         )
                         : 0;
                 if (score > bestScore)
@@ -878,7 +954,10 @@ sealed class StepConverter : JsonConverter<Step>
                         ? global::System.Linq.Enumerable.Count(
                             element.EnumerateObject(),
                             property =>
-                                property.Name == "action" || property.Name == "cancelation_token"
+                                property.Name == "action"
+                                || property.Name == "cancelation_token"
+                                || property.Name == "if"
+                                || property.Name == "ref"
                         )
                         : 0;
                 if (score > bestScore)
@@ -903,7 +982,11 @@ sealed class StepConverter : JsonConverter<Step>
                     element.ValueKind == global::System.Text.Json.JsonValueKind.Object
                         ? global::System.Linq.Enumerable.Count(
                             element.EnumerateObject(),
-                            property => property.Name == "action" || property.Name == "template"
+                            property =>
+                                property.Name == "action"
+                                || property.Name == "template"
+                                || property.Name == "if"
+                                || property.Name == "ref"
                         )
                         : 0;
                 if (score > bestScore)
@@ -931,6 +1014,8 @@ sealed class StepConverter : JsonConverter<Step>
                             property =>
                                 property.Name == "action"
                                 || property.Name == "duration"
+                                || property.Name == "if"
+                                || property.Name == "ref"
                                 || property.Name == "until"
                         )
                         : 0;
@@ -960,8 +1045,13 @@ sealed class StepConverter : JsonConverter<Step>
                                 property.Name == "action"
                                 || property.Name == "brand"
                                 || property.Name == "data"
+                                || property.Name == "idempotency_expiry"
+                                || property.Name == "idempotency_key"
+                                || property.Name == "if"
+                                || property.Name == "override"
                                 || property.Name == "profile"
                                 || property.Name == "recipient"
+                                || property.Name == "ref"
                                 || property.Name == "template"
                         )
                         : 0;
@@ -1013,6 +1103,33 @@ public sealed record class AutomationDelayStep : JsonModel
         init { this._rawData.Set("duration", value); }
     }
 
+    /// <summary>
+    /// A boolean expression that decides whether the step runs. It can read the data
+    /// of earlier steps through their `ref`. Leave it out to always run the step.
+    /// </summary>
+    public string? If
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
+    /// <summary>
+    /// A name for this step, so later steps can read its data.
+    /// </summary>
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
+    }
+
     public string? Until
     {
         get
@@ -1028,6 +1145,8 @@ public sealed record class AutomationDelayStep : JsonModel
     {
         this.Action.Validate();
         _ = this.Duration;
+        _ = this.If;
+        _ = this.Ref;
         _ = this.Until;
     }
 
@@ -1153,6 +1272,70 @@ public sealed record class AutomationSendStep : JsonModel
         }
     }
 
+    /// <summary>
+    /// When the step's idempotency key expires, as a Unix epoch timestamp in seconds
+    /// or an ISO 8601 date string.
+    /// </summary>
+    public string? IdempotencyExpiry
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("idempotency_expiry");
+        }
+        init { this._rawData.Set("idempotency_expiry", value); }
+    }
+
+    /// <summary>
+    /// An idempotency key for the send this step makes, so the step sends at most
+    /// once for the key.
+    /// </summary>
+    public string? IdempotencyKey
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("idempotency_key");
+        }
+        init { this._rawData.Set("idempotency_key", value); }
+    }
+
+    /// <summary>
+    /// A boolean expression that decides whether the step runs. It can read the data
+    /// of earlier steps through their `ref`. Leave it out to always run the step.
+    /// </summary>
+    public string? If
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
+    /// <summary>
+    /// An object merged into the request Courier sends to the provider, to override
+    /// properties or to use provider features Courier doesn't support natively.
+    /// </summary>
+    public IReadOnlyDictionary<string, JsonElement>? Override
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, JsonElement>>(
+                "override"
+            );
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, JsonElement>?>(
+                "override",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
     public IReadOnlyDictionary<string, JsonElement>? Profile
     {
         get
@@ -1179,6 +1362,19 @@ public sealed record class AutomationSendStep : JsonModel
         init { this._rawData.Set("recipient", value); }
     }
 
+    /// <summary>
+    /// A name for this step, so later steps can read its data.
+    /// </summary>
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
+    }
+
     public string? Template
     {
         get
@@ -1195,8 +1391,13 @@ public sealed record class AutomationSendStep : JsonModel
         this.Action.Validate();
         _ = this.Brand;
         _ = this.Data;
+        _ = this.IdempotencyExpiry;
+        _ = this.IdempotencyKey;
+        _ = this.If;
+        _ = this.Override;
         _ = this.Profile;
         _ = this.Recipient;
+        _ = this.Ref;
         _ = this.Template;
     }
 
@@ -1336,6 +1537,123 @@ public sealed record class AutomationSendListStep : JsonModel
         }
     }
 
+    /// <summary>
+    /// Fetches data from a webhook for each subscriber before the send.
+    /// </summary>
+    public DataSource? DataSource
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<DataSource>("data_source");
+        }
+        init { this._rawData.Set("data_source", value); }
+    }
+
+    /// <summary>
+    /// When the step's idempotency key expires, as a Unix epoch timestamp in seconds
+    /// or an ISO 8601 date string.
+    /// </summary>
+    public string? IdempotencyExpiry
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("idempotency_expiry");
+        }
+        init { this._rawData.Set("idempotency_expiry", value); }
+    }
+
+    /// <summary>
+    /// An idempotency key for the send this step makes, so the step sends at most
+    /// once for the key.
+    /// </summary>
+    public string? IdempotencyKey
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("idempotency_key");
+        }
+        init { this._rawData.Set("idempotency_key", value); }
+    }
+
+    /// <summary>
+    /// A boolean expression that decides whether the step runs. It can read the data
+    /// of earlier steps through their `ref`. Leave it out to always run the step.
+    /// </summary>
+    public string? If
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
+    /// <summary>
+    /// An object merged into the request Courier sends to the provider, to override
+    /// properties or to use provider features Courier doesn't support natively.
+    /// </summary>
+    public IReadOnlyDictionary<string, JsonElement>? Override
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, JsonElement>>(
+                "override"
+            );
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, JsonElement>?>(
+                "override",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// A name for this step, so later steps can read its data.
+    /// </summary>
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
+    }
+
+    /// <summary>
+    /// A boolean expression that skips the send when it is true.
+    /// </summary>
+    public string? SkipCondition
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("skip_condition");
+        }
+        init { this._rawData.Set("skip_condition", value); }
+    }
+
+    /// <summary>
+    /// The notification template to send to each subscriber. Leave it out to use
+    /// the `template` set on the automation invoke request.
+    /// </summary>
+    public string? Template
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("template");
+        }
+        init { this._rawData.Set("template", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
@@ -1343,6 +1661,14 @@ public sealed record class AutomationSendListStep : JsonModel
         _ = this.List;
         _ = this.Brand;
         _ = this.Data;
+        this.DataSource?.Validate();
+        _ = this.IdempotencyExpiry;
+        _ = this.IdempotencyKey;
+        _ = this.If;
+        _ = this.Override;
+        _ = this.Ref;
+        _ = this.SkipCondition;
+        _ = this.Template;
     }
 
     public AutomationSendListStep() { }
@@ -1424,6 +1750,266 @@ sealed class AutomationSendListStepActionConverter : JsonConverter<AutomationSen
     }
 }
 
+/// <summary>
+/// Fetches data from a webhook for each subscriber before the send.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<DataSource, DataSourceFromRaw>))]
+public sealed record class DataSource : JsonModel
+{
+    public required ApiEnum<string, MergeStrategy> MergeStrategy
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, MergeStrategy>>("merge_strategy");
+        }
+        init { this._rawData.Set("merge_strategy", value); }
+    }
+
+    public required Webhook Webhook
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<Webhook>("webhook");
+        }
+        init { this._rawData.Set("webhook", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.MergeStrategy.Validate();
+        this.Webhook.Validate();
+    }
+
+    public DataSource() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public DataSource(DataSource dataSource)
+        : base(dataSource) { }
+#pragma warning restore CS8618
+
+    public DataSource(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    DataSource(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="DataSourceFromRaw.FromRawUnchecked"/>
+    public static DataSource FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class DataSourceFromRaw : IFromRawJson<DataSource>
+{
+    /// <inheritdoc/>
+    public DataSource FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        DataSource.FromRawUnchecked(rawData);
+}
+
+[JsonConverter(typeof(MergeStrategyConverter))]
+public enum MergeStrategy
+{
+    Replace,
+    Overwrite,
+    SoftMerge,
+    None,
+}
+
+sealed class MergeStrategyConverter : JsonConverter<MergeStrategy>
+{
+    public override MergeStrategy Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "replace" => MergeStrategy.Replace,
+            "overwrite" => MergeStrategy.Overwrite,
+            "soft-merge" => MergeStrategy.SoftMerge,
+            "none" => MergeStrategy.None,
+            _ => (MergeStrategy)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        MergeStrategy value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                MergeStrategy.Replace => "replace",
+                MergeStrategy.Overwrite => "overwrite",
+                MergeStrategy.SoftMerge => "soft-merge",
+                MergeStrategy.None => "none",
+                _ => throw new CourierInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+[JsonConverter(typeof(JsonModelConverter<Webhook, WebhookFromRaw>))]
+public sealed record class Webhook : JsonModel
+{
+    public required ApiEnum<string, Method> Method
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, Method>>("method");
+        }
+        init { this._rawData.Set("method", value); }
+    }
+
+    public required string Url
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("url");
+        }
+        init { this._rawData.Set("url", value); }
+    }
+
+    public string? Body
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("body");
+        }
+        init { this._rawData.Set("body", value); }
+    }
+
+    public IReadOnlyDictionary<string, string>? Headers
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, string>>("headers");
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, string>?>(
+                "headers",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Method.Validate();
+        _ = this.Url;
+        _ = this.Body;
+        _ = this.Headers;
+    }
+
+    public Webhook() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Webhook(Webhook webhook)
+        : base(webhook) { }
+#pragma warning restore CS8618
+
+    public Webhook(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Webhook(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="WebhookFromRaw.FromRawUnchecked"/>
+    public static Webhook FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class WebhookFromRaw : IFromRawJson<Webhook>
+{
+    /// <inheritdoc/>
+    public Webhook FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Webhook.FromRawUnchecked(rawData);
+}
+
+[JsonConverter(typeof(MethodConverter))]
+public enum Method
+{
+    Get,
+    Post,
+    Put,
+    Patch,
+    Delete,
+}
+
+sealed class MethodConverter : JsonConverter<Method>
+{
+    public override Method Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "GET" => Method.Get,
+            "POST" => Method.Post,
+            "PUT" => Method.Put,
+            "PATCH" => Method.Patch,
+            "DELETE" => Method.Delete,
+            _ => (Method)(-1),
+        };
+    }
+
+    public override void Write(Utf8JsonWriter writer, Method value, JsonSerializerOptions options)
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                Method.Get => "GET",
+                Method.Post => "POST",
+                Method.Put => "PUT",
+                Method.Patch => "PATCH",
+                Method.Delete => "DELETE",
+                _ => throw new CourierInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
 [JsonConverter(
     typeof(JsonModelConverter<AutomationUpdateProfileStep, AutomationUpdateProfileStepFromRaw>)
 )]
@@ -1457,6 +2043,20 @@ public sealed record class AutomationUpdateProfileStep : JsonModel
         }
     }
 
+    /// <summary>
+    /// A boolean expression that decides whether the step runs. It can read the data
+    /// of earlier steps through their `ref`. Leave it out to always run the step.
+    /// </summary>
+    public string? If
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
     public ApiEnum<string, Merge>? Merge
     {
         get
@@ -1477,13 +2077,28 @@ public sealed record class AutomationUpdateProfileStep : JsonModel
         init { this._rawData.Set("recipient_id", value); }
     }
 
+    /// <summary>
+    /// A name for this step, so later steps can read its data.
+    /// </summary>
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         this.Action.Validate();
         _ = this.Profile;
+        _ = this.If;
         this.Merge?.Validate();
         _ = this.RecipientID;
+        _ = this.Ref;
     }
 
     public AutomationUpdateProfileStep() { }
@@ -1637,11 +2252,40 @@ public sealed record class AutomationCancelStep : JsonModel
         init { this._rawData.Set("cancelation_token", value); }
     }
 
+    /// <summary>
+    /// A boolean expression that decides whether the step runs. It can read the data
+    /// of earlier steps through their `ref`. Leave it out to always run the step.
+    /// </summary>
+    public string? If
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
+    /// <summary>
+    /// A name for this step, so later steps can read its data.
+    /// </summary>
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         this.Action.Validate();
         _ = this.CancelationToken;
+        _ = this.If;
+        _ = this.Ref;
     }
 
     public AutomationCancelStep() { }
@@ -1738,24 +2382,53 @@ public sealed record class AutomationFetchDataStep : JsonModel
         init { this._rawData.Set("action", value); }
     }
 
-    public required Webhook Webhook
+    public required AutomationFetchDataStepWebhook Webhook
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNotNullClass<Webhook>("webhook");
+            return this._rawData.GetNotNullClass<AutomationFetchDataStepWebhook>("webhook");
         }
         init { this._rawData.Set("webhook", value); }
     }
 
-    public ApiEnum<string, MergeStrategy>? MergeStrategy
+    /// <summary>
+    /// A boolean expression that decides whether the step runs. It can read the data
+    /// of earlier steps through their `ref`. Leave it out to always run the step.
+    /// </summary>
+    public string? If
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<ApiEnum<string, MergeStrategy>>("merge_strategy");
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
+    public ApiEnum<string, AutomationFetchDataStepMergeStrategy>? MergeStrategy
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, AutomationFetchDataStepMergeStrategy>
+            >("merge_strategy");
         }
         init { this._rawData.Set("merge_strategy", value); }
+    }
+
+    /// <summary>
+    /// A name for this step, so later steps can read its data.
+    /// </summary>
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
     }
 
     /// <inheritdoc/>
@@ -1763,7 +2436,9 @@ public sealed record class AutomationFetchDataStep : JsonModel
     {
         this.Action.Validate();
         this.Webhook.Validate();
+        _ = this.If;
         this.MergeStrategy?.Validate();
+        _ = this.Ref;
     }
 
     public AutomationFetchDataStep() { }
@@ -1845,15 +2520,22 @@ sealed class AutomationFetchDataStepActionConverter : JsonConverter<AutomationFe
     }
 }
 
-[JsonConverter(typeof(JsonModelConverter<Webhook, WebhookFromRaw>))]
-public sealed record class Webhook : JsonModel
+[JsonConverter(
+    typeof(JsonModelConverter<
+        AutomationFetchDataStepWebhook,
+        AutomationFetchDataStepWebhookFromRaw
+    >)
+)]
+public sealed record class AutomationFetchDataStepWebhook : JsonModel
 {
-    public required ApiEnum<string, Method> Method
+    public required ApiEnum<string, AutomationFetchDataStepWebhookMethod> Method
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNotNullClass<ApiEnum<string, Method>>("method");
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, AutomationFetchDataStepWebhookMethod>
+            >("method");
         }
         init { this._rawData.Set("method", value); }
     }
@@ -1903,43 +2585,48 @@ public sealed record class Webhook : JsonModel
         _ = this.Headers;
     }
 
-    public Webhook() { }
+    public AutomationFetchDataStepWebhook() { }
 
 #pragma warning disable CS8618
     [SetsRequiredMembers]
-    public Webhook(Webhook webhook)
-        : base(webhook) { }
+    public AutomationFetchDataStepWebhook(
+        AutomationFetchDataStepWebhook automationFetchDataStepWebhook
+    )
+        : base(automationFetchDataStepWebhook) { }
 #pragma warning restore CS8618
 
-    public Webhook(IReadOnlyDictionary<string, JsonElement> rawData)
+    public AutomationFetchDataStepWebhook(IReadOnlyDictionary<string, JsonElement> rawData)
     {
         this._rawData = new(rawData);
     }
 
 #pragma warning disable CS8618
     [SetsRequiredMembers]
-    Webhook(FrozenDictionary<string, JsonElement> rawData)
+    AutomationFetchDataStepWebhook(FrozenDictionary<string, JsonElement> rawData)
     {
         this._rawData = new(rawData);
     }
 #pragma warning restore CS8618
 
-    /// <inheritdoc cref="WebhookFromRaw.FromRawUnchecked"/>
-    public static Webhook FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    /// <inheritdoc cref="AutomationFetchDataStepWebhookFromRaw.FromRawUnchecked"/>
+    public static AutomationFetchDataStepWebhook FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
     {
         return new(FrozenDictionary.ToFrozenDictionary(rawData));
     }
 }
 
-class WebhookFromRaw : IFromRawJson<Webhook>
+class AutomationFetchDataStepWebhookFromRaw : IFromRawJson<AutomationFetchDataStepWebhook>
 {
     /// <inheritdoc/>
-    public Webhook FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
-        Webhook.FromRawUnchecked(rawData);
+    public AutomationFetchDataStepWebhook FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => AutomationFetchDataStepWebhook.FromRawUnchecked(rawData);
 }
 
-[JsonConverter(typeof(MethodConverter))]
-public enum Method
+[JsonConverter(typeof(AutomationFetchDataStepWebhookMethodConverter))]
+public enum AutomationFetchDataStepWebhookMethod
 {
     Get,
     Post,
@@ -1948,9 +2635,10 @@ public enum Method
     Delete,
 }
 
-sealed class MethodConverter : JsonConverter<Method>
+sealed class AutomationFetchDataStepWebhookMethodConverter
+    : JsonConverter<AutomationFetchDataStepWebhookMethod>
 {
-    public override Method Read(
+    public override AutomationFetchDataStepWebhookMethod Read(
         ref Utf8JsonReader reader,
         System::Type typeToConvert,
         JsonSerializerOptions options
@@ -1958,26 +2646,30 @@ sealed class MethodConverter : JsonConverter<Method>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
-            "GET" => Method.Get,
-            "POST" => Method.Post,
-            "PUT" => Method.Put,
-            "PATCH" => Method.Patch,
-            "DELETE" => Method.Delete,
-            _ => (Method)(-1),
+            "GET" => AutomationFetchDataStepWebhookMethod.Get,
+            "POST" => AutomationFetchDataStepWebhookMethod.Post,
+            "PUT" => AutomationFetchDataStepWebhookMethod.Put,
+            "PATCH" => AutomationFetchDataStepWebhookMethod.Patch,
+            "DELETE" => AutomationFetchDataStepWebhookMethod.Delete,
+            _ => (AutomationFetchDataStepWebhookMethod)(-1),
         };
     }
 
-    public override void Write(Utf8JsonWriter writer, Method value, JsonSerializerOptions options)
+    public override void Write(
+        Utf8JsonWriter writer,
+        AutomationFetchDataStepWebhookMethod value,
+        JsonSerializerOptions options
+    )
     {
         JsonSerializer.Serialize(
             writer,
             value switch
             {
-                Method.Get => "GET",
-                Method.Post => "POST",
-                Method.Put => "PUT",
-                Method.Patch => "PATCH",
-                Method.Delete => "DELETE",
+                AutomationFetchDataStepWebhookMethod.Get => "GET",
+                AutomationFetchDataStepWebhookMethod.Post => "POST",
+                AutomationFetchDataStepWebhookMethod.Put => "PUT",
+                AutomationFetchDataStepWebhookMethod.Patch => "PATCH",
+                AutomationFetchDataStepWebhookMethod.Delete => "DELETE",
                 _ => throw new CourierInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -1987,17 +2679,18 @@ sealed class MethodConverter : JsonConverter<Method>
     }
 }
 
-[JsonConverter(typeof(MergeStrategyConverter))]
-public enum MergeStrategy
+[JsonConverter(typeof(AutomationFetchDataStepMergeStrategyConverter))]
+public enum AutomationFetchDataStepMergeStrategy
 {
     Replace,
     Overwrite,
     SoftMerge,
 }
 
-sealed class MergeStrategyConverter : JsonConverter<MergeStrategy>
+sealed class AutomationFetchDataStepMergeStrategyConverter
+    : JsonConverter<AutomationFetchDataStepMergeStrategy>
 {
-    public override MergeStrategy Read(
+    public override AutomationFetchDataStepMergeStrategy Read(
         ref Utf8JsonReader reader,
         System::Type typeToConvert,
         JsonSerializerOptions options
@@ -2005,16 +2698,16 @@ sealed class MergeStrategyConverter : JsonConverter<MergeStrategy>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
-            "replace" => MergeStrategy.Replace,
-            "overwrite" => MergeStrategy.Overwrite,
-            "soft-merge" => MergeStrategy.SoftMerge,
-            _ => (MergeStrategy)(-1),
+            "replace" => AutomationFetchDataStepMergeStrategy.Replace,
+            "overwrite" => AutomationFetchDataStepMergeStrategy.Overwrite,
+            "soft-merge" => AutomationFetchDataStepMergeStrategy.SoftMerge,
+            _ => (AutomationFetchDataStepMergeStrategy)(-1),
         };
     }
 
     public override void Write(
         Utf8JsonWriter writer,
-        MergeStrategy value,
+        AutomationFetchDataStepMergeStrategy value,
         JsonSerializerOptions options
     )
     {
@@ -2022,9 +2715,9 @@ sealed class MergeStrategyConverter : JsonConverter<MergeStrategy>
             writer,
             value switch
             {
-                MergeStrategy.Replace => "replace",
-                MergeStrategy.Overwrite => "overwrite",
-                MergeStrategy.SoftMerge => "soft-merge",
+                AutomationFetchDataStepMergeStrategy.Replace => "replace",
+                AutomationFetchDataStepMergeStrategy.Overwrite => "overwrite",
+                AutomationFetchDataStepMergeStrategy.SoftMerge => "soft-merge",
                 _ => throw new CourierInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -2059,11 +2752,40 @@ public sealed record class AutomationInvokeStep : JsonModel
         init { this._rawData.Set("template", value); }
     }
 
+    /// <summary>
+    /// A boolean expression that decides whether the step runs. It can read the data
+    /// of earlier steps through their `ref`. Leave it out to always run the step.
+    /// </summary>
+    public string? If
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("if");
+        }
+        init { this._rawData.Set("if", value); }
+    }
+
+    /// <summary>
+    /// A name for this step, so later steps can read its data.
+    /// </summary>
+    public string? Ref
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("ref");
+        }
+        init { this._rawData.Set("ref", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         this.Action.Validate();
         _ = this.Template;
+        _ = this.If;
+        _ = this.Ref;
     }
 
     public AutomationInvokeStep() { }

@@ -43,7 +43,8 @@ public record class AudienceUpdateParams : ParamsBase
     }
 
     /// <summary>
-    /// Filter configuration for audience membership containing an array of filter rules
+    /// The audience's filter: a group of rules (`operator` and `filters`), or a
+    /// single condition (`operator`, `path` and `value`).
     /// </summary>
     public AudienceFilterConfig? Filter
     {

@@ -53,6 +53,10 @@ public interface ITenantService
     /// <summary>
     /// Creates or replaces a tenant from a name, parent, brand, properties, and default
     /// preferences supplied in the request body.
+    ///
+    /// <para>This replaces the whole tenant: a field left out of the body is cleared.
+    /// To change one field, retrieve the tenant first and send it back with your
+    /// change.</para>
     /// </summary>
     Task<Tenant> Update(
         TenantUpdateParams parameters,

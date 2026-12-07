@@ -21,6 +21,8 @@ public class InvokeServiceTest : TestBase
                         {
                             Action = Action.Delay,
                             Duration = "duration",
+                            If = "if",
+                            Ref = "ref",
                             Until = "20240408T080910.123",
                         },
                         new AutomationSendStep()
@@ -31,11 +33,19 @@ public class InvokeServiceTest : TestBase
                             {
                                 { "foo", JsonSerializer.SerializeToElement("bar") },
                             },
+                            IdempotencyExpiry = "idempotency_expiry",
+                            IdempotencyKey = "idempotency_key",
+                            If = "if",
+                            Override = new Dictionary<string, JsonElement>()
+                            {
+                                { "foo", JsonSerializer.SerializeToElement("bar") },
+                            },
                             Profile = new Dictionary<string, JsonElement>()
                             {
                                 { "foo", JsonSerializer.SerializeToElement("bar") },
                             },
                             Recipient = "recipient",
+                            Ref = "ref",
                             Template = "64TP5HKPFTM8VTK1Y75SJDQX9JK0",
                         },
                     ],

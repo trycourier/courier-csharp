@@ -48,7 +48,8 @@ public class ProfileServiceTest : TestBase
                     {
                         Op = "replace",
                         Path = "/email",
-                        Value = "jdoe@example.com",
+                        From = "from",
+                        Value = JsonSerializer.SerializeToElement("jdoe@example.com"),
                     },
                 ],
             },

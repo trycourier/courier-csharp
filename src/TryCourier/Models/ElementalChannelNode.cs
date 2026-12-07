@@ -114,6 +114,21 @@ public sealed record class ElementalChannelNode : JsonModel
     }
 
     /// <summary>
+    /// Email only. The CSS `font-family` stack for the rendered email, such as `Roboto,
+    /// Arial, sans-serif`. Google Fonts are loaded automatically. Defaults to `Helvetica,
+    /// Arial, sans-serif`.
+    /// </summary>
+    public string? FontFamily
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("font_family");
+        }
+        init { this._rawData.Set("font_family", value); }
+    }
+
+    /// <summary>
     /// Email only. Document-level base font size (CSS px, e.g. `16px`) for body
     /// content — text, quote, list and action button labels. Heading styles (`h1`/`h2`/`h3`)
     /// and `subtext` keep their preset sizes.
@@ -140,6 +155,26 @@ public sealed record class ElementalChannelNode : JsonModel
             return this._rawData.GetNullableClass<string>("line_height");
         }
         init { this._rawData.Set("line_height", value); }
+    }
+
+    /// <summary>
+    /// Region specific content. See [locales docs](https://www.courier.com/docs/platform/content/elemental/locales/)
+    /// for more details.
+    /// </summary>
+    public IReadOnlyDictionary<string, LocalesItem>? Locales
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, LocalesItem>>("locales");
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, LocalesItem>?>(
+                "locales",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
     }
 
     /// <summary>
@@ -197,8 +232,16 @@ public sealed record class ElementalChannelNode : JsonModel
         {
             item.Validate();
         }
+        _ = this.FontFamily;
         _ = this.FontSize;
         _ = this.LineHeight;
+        if (this.Locales != null)
+        {
+            foreach (var item in this.Locales.Values)
+            {
+                item.Validate();
+            }
+        }
         _ = this.Padding;
         _ = this.Raw;
     }
@@ -295,6 +338,21 @@ public sealed record class ElementalChannelNodeIntersectionMember1 : JsonModel
     }
 
     /// <summary>
+    /// Email only. The CSS `font-family` stack for the rendered email, such as `Roboto,
+    /// Arial, sans-serif`. Google Fonts are loaded automatically. Defaults to `Helvetica,
+    /// Arial, sans-serif`.
+    /// </summary>
+    public string? FontFamily
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("font_family");
+        }
+        init { this._rawData.Set("font_family", value); }
+    }
+
+    /// <summary>
     /// Email only. Document-level base font size (CSS px, e.g. `16px`) for body
     /// content — text, quote, list and action button labels. Heading styles (`h1`/`h2`/`h3`)
     /// and `subtext` keep their preset sizes.
@@ -321,6 +379,26 @@ public sealed record class ElementalChannelNodeIntersectionMember1 : JsonModel
             return this._rawData.GetNullableClass<string>("line_height");
         }
         init { this._rawData.Set("line_height", value); }
+    }
+
+    /// <summary>
+    /// Region specific content. See [locales docs](https://www.courier.com/docs/platform/content/elemental/locales/)
+    /// for more details.
+    /// </summary>
+    public IReadOnlyDictionary<string, LocalesItem>? Locales
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<FrozenDictionary<string, LocalesItem>>("locales");
+        }
+        init
+        {
+            this._rawData.Set<FrozenDictionary<string, LocalesItem>?>(
+                "locales",
+                value == null ? null : FrozenDictionary.ToFrozenDictionary(value)
+            );
+        }
     }
 
     /// <summary>
@@ -365,8 +443,16 @@ public sealed record class ElementalChannelNodeIntersectionMember1 : JsonModel
         {
             item.Validate();
         }
+        _ = this.FontFamily;
         _ = this.FontSize;
         _ = this.LineHeight;
+        if (this.Locales != null)
+        {
+            foreach (var item in this.Locales.Values)
+            {
+                item.Validate();
+            }
+        }
         _ = this.Padding;
         _ = this.Raw;
     }

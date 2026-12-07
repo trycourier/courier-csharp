@@ -20,7 +20,8 @@ public class ProfileUpdateParamsTest : TestBase
                 {
                     Op = "replace",
                     Path = "/email",
-                    Value = "jdoe@example.com",
+                    From = "from",
+                    Value = JsonSerializer.SerializeToElement("jdoe@example.com"),
                 },
             ],
         };
@@ -32,7 +33,8 @@ public class ProfileUpdateParamsTest : TestBase
             {
                 Op = "replace",
                 Path = "/email",
-                Value = "jdoe@example.com",
+                From = "from",
+                Value = JsonSerializer.SerializeToElement("jdoe@example.com"),
             },
         ];
 
@@ -56,7 +58,8 @@ public class ProfileUpdateParamsTest : TestBase
                 {
                     Op = "replace",
                     Path = "/email",
-                    Value = "jdoe@example.com",
+                    From = "from",
+                    Value = JsonSerializer.SerializeToElement("jdoe@example.com"),
                 },
             ],
         };
@@ -78,7 +81,8 @@ public class ProfileUpdateParamsTest : TestBase
                 {
                     Op = "replace",
                     Path = "/email",
-                    Value = "jdoe@example.com",
+                    From = "from",
+                    Value = JsonSerializer.SerializeToElement("jdoe@example.com"),
                 },
             ],
         };
@@ -98,16 +102,20 @@ public class PatchTest : TestBase
         {
             Op = "op",
             Path = "path",
-            Value = "value",
+            From = "from",
+            Value = JsonSerializer.Deserialize<JsonElement>("{}"),
         };
 
         string expectedOp = "op";
         string expectedPath = "path";
-        string expectedValue = "value";
+        string expectedFrom = "from";
+        JsonElement expectedValue = JsonSerializer.Deserialize<JsonElement>("{}");
 
         Assert.Equal(expectedOp, model.Op);
         Assert.Equal(expectedPath, model.Path);
-        Assert.Equal(expectedValue, model.Value);
+        Assert.Equal(expectedFrom, model.From);
+        Assert.NotNull(model.Value);
+        Assert.True(JsonElement.DeepEquals(expectedValue, model.Value.Value));
     }
 
     [Fact]
@@ -117,7 +125,8 @@ public class PatchTest : TestBase
         {
             Op = "op",
             Path = "path",
-            Value = "value",
+            From = "from",
+            Value = JsonSerializer.Deserialize<JsonElement>("{}"),
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -133,7 +142,8 @@ public class PatchTest : TestBase
         {
             Op = "op",
             Path = "path",
-            Value = "value",
+            From = "from",
+            Value = JsonSerializer.Deserialize<JsonElement>("{}"),
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -142,11 +152,14 @@ public class PatchTest : TestBase
 
         string expectedOp = "op";
         string expectedPath = "path";
-        string expectedValue = "value";
+        string expectedFrom = "from";
+        JsonElement expectedValue = JsonSerializer.Deserialize<JsonElement>("{}");
 
         Assert.Equal(expectedOp, deserialized.Op);
         Assert.Equal(expectedPath, deserialized.Path);
-        Assert.Equal(expectedValue, deserialized.Value);
+        Assert.Equal(expectedFrom, deserialized.From);
+        Assert.NotNull(deserialized.Value);
+        Assert.True(JsonElement.DeepEquals(expectedValue, deserialized.Value.Value));
     }
 
     [Fact]
@@ -156,7 +169,62 @@ public class PatchTest : TestBase
         {
             Op = "op",
             Path = "path",
-            Value = "value",
+            From = "from",
+            Value = JsonSerializer.Deserialize<JsonElement>("{}"),
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Patch { Op = "op", Path = "path" };
+
+        Assert.Null(model.From);
+        Assert.False(model.RawData.ContainsKey("from"));
+        Assert.Null(model.Value);
+        Assert.False(model.RawData.ContainsKey("value"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Patch { Op = "op", Path = "path" };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new Patch
+        {
+            Op = "op",
+            Path = "path",
+
+            // Null should be interpreted as omitted for these properties
+            From = null,
+            Value = null,
+        };
+
+        Assert.Null(model.From);
+        Assert.False(model.RawData.ContainsKey("from"));
+        Assert.Null(model.Value);
+        Assert.False(model.RawData.ContainsKey("value"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Patch
+        {
+            Op = "op",
+            Path = "path",
+
+            // Null should be interpreted as omitted for these properties
+            From = null,
+            Value = null,
         };
 
         model.Validate();
@@ -169,7 +237,8 @@ public class PatchTest : TestBase
         {
             Op = "op",
             Path = "path",
-            Value = "value",
+            From = "from",
+            Value = JsonSerializer.Deserialize<JsonElement>("{}"),
         };
 
         Patch copied = new(model);

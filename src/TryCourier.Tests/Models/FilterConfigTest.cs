@@ -20,11 +20,11 @@ public class FilterConfigTest : TestBase
                     Operator = "operator",
                     Filters = [],
                     Path = "path",
-                    Value = "value",
+                    Value = "string",
                 },
             ],
             Path = "path",
-            Value = "value",
+            Value = "string",
         };
 
         string expectedOperator = "operator";
@@ -35,11 +35,11 @@ public class FilterConfigTest : TestBase
                 Operator = "operator",
                 Filters = [],
                 Path = "path",
-                Value = "value",
+                Value = "string",
             },
         ];
         string expectedPath = "path";
-        string expectedValue = "value";
+        FilterValue expectedValue = "string";
 
         Assert.Equal(expectedOperator, model.Operator);
         Assert.NotNull(model.Filters);
@@ -65,11 +65,11 @@ public class FilterConfigTest : TestBase
                     Operator = "operator",
                     Filters = [],
                     Path = "path",
-                    Value = "value",
+                    Value = "string",
                 },
             ],
             Path = "path",
-            Value = "value",
+            Value = "string",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -94,11 +94,11 @@ public class FilterConfigTest : TestBase
                     Operator = "operator",
                     Filters = [],
                     Path = "path",
-                    Value = "value",
+                    Value = "string",
                 },
             ],
             Path = "path",
-            Value = "value",
+            Value = "string",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -116,11 +116,11 @@ public class FilterConfigTest : TestBase
                 Operator = "operator",
                 Filters = [],
                 Path = "path",
-                Value = "value",
+                Value = "string",
             },
         ];
         string expectedPath = "path";
-        string expectedValue = "value";
+        FilterValue expectedValue = "string";
 
         Assert.Equal(expectedOperator, deserialized.Operator);
         Assert.NotNull(deserialized.Filters);
@@ -146,11 +146,11 @@ public class FilterConfigTest : TestBase
                     Operator = "operator",
                     Filters = [],
                     Path = "path",
-                    Value = "value",
+                    Value = "string",
                 },
             ],
             Path = "path",
-            Value = "value",
+            Value = "string",
         };
 
         model.Validate();
@@ -227,11 +227,11 @@ public class FilterConfigTest : TestBase
                     Operator = "operator",
                     Filters = [],
                     Path = "path",
-                    Value = "value",
+                    Value = "string",
                 },
             ],
             Path = "path",
-            Value = "value",
+            Value = "string",
         };
 
         FilterConfig copied = new(model);

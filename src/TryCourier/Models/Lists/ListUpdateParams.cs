@@ -13,6 +13,10 @@ namespace TryCourier.Models.Lists;
 /// Creates or replaces a list from a name and preferences. Subscribers are managed
 /// through the separate subscriptions endpoints.
 ///
+/// <para>This replaces the list's name and preferences: a field left out of the body
+/// is cleared. To change one field, retrieve the list first and send it back with
+/// your change.</para>
+///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
 /// cause existing derived classes to break.</para>

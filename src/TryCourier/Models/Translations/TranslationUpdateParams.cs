@@ -13,6 +13,10 @@ namespace TryCourier.Models.Translations;
 /// Uploads the translation strings for one domain and locale. Courier uses them
 /// to render localized content for recipients in that locale.
 ///
+/// <para>This replaces the whole `.po` file for the locale: any string left out of
+/// the body is removed. To add or change one string, retrieve the current file first
+/// and send it back with your change.</para>
+///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
 /// cause existing derived classes to break.</para>

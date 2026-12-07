@@ -51,6 +51,10 @@ public interface IListService
     /// <summary>
     /// Creates or replaces a list from a name and preferences. Subscribers are managed
     /// through the separate subscriptions endpoints.
+    ///
+    /// <para>This replaces the list's name and preferences: a field left out of the
+    /// body is cleared. To change one field, retrieve the list first and send it back
+    /// with your change.</para>
     /// </summary>
     Task Update(ListUpdateParams parameters, CancellationToken cancellationToken = default);
 
