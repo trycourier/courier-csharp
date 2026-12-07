@@ -11,7 +11,9 @@ namespace TryCourier.Models;
 /// <summary>
 /// The meta element contains information describing the notification that may  be
 /// used by a particular channel or provider. One important field is the title  field
-/// which will be used as the title for channels that support it.
+/// which will be used as the title for channels that support it. Unlike other elements,
+/// meta does not support `if`. For a conditional subject, use Handlebars in `title`,
+/// for example `{{#if data.isUrgent}}Urgent{{else}}Update{{/if}}`.
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<ElementalMetaNode, ElementalMetaNodeFromRaw>))]
 public sealed record class ElementalMetaNode : JsonModel
@@ -30,16 +32,6 @@ public sealed record class ElementalMetaNode : JsonModel
                 value == null ? null : ImmutableArray.ToImmutableArray(value)
             );
         }
-    }
-
-    public string? If
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("if");
-        }
-        init { this._rawData.Set("if", value); }
     }
 
     public string? Loop
@@ -64,6 +56,7 @@ public sealed record class ElementalMetaNode : JsonModel
 
     /// <summary>
     /// The title to be displayed by supported channels. For example, the email subject.
+    /// Supports Handlebars, which is how to make it conditional.
     /// </summary>
     public string? Title
     {
@@ -75,20 +68,10 @@ public sealed record class ElementalMetaNode : JsonModel
         init { this._rawData.Set("title", value); }
     }
 
-    public static implicit operator ElementalBaseNode(ElementalMetaNode elementalMetaNode) =>
-        new()
-        {
-            Channels = elementalMetaNode.Channels,
-            If = elementalMetaNode.If,
-            Loop = elementalMetaNode.Loop,
-            Ref = elementalMetaNode.Ref,
-        };
-
     /// <inheritdoc/>
     public override void Validate()
     {
         _ = this.Channels;
-        _ = this.If;
         _ = this.Loop;
         _ = this.Ref;
         _ = this.Title;
@@ -129,72 +112,4 @@ class ElementalMetaNodeFromRaw : IFromRawJson<ElementalMetaNode>
     /// <inheritdoc/>
     public ElementalMetaNode FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         ElementalMetaNode.FromRawUnchecked(rawData);
-}
-
-[JsonConverter(
-    typeof(JsonModelConverter<
-        ElementalMetaNodeIntersectionMember1,
-        ElementalMetaNodeIntersectionMember1FromRaw
-    >)
-)]
-public sealed record class ElementalMetaNodeIntersectionMember1 : JsonModel
-{
-    /// <summary>
-    /// The title to be displayed by supported channels. For example, the email subject.
-    /// </summary>
-    public string? Title
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("title");
-        }
-        init { this._rawData.Set("title", value); }
-    }
-
-    /// <inheritdoc/>
-    public override void Validate()
-    {
-        _ = this.Title;
-    }
-
-    public ElementalMetaNodeIntersectionMember1() { }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    public ElementalMetaNodeIntersectionMember1(
-        ElementalMetaNodeIntersectionMember1 elementalMetaNodeIntersectionMember1
-    )
-        : base(elementalMetaNodeIntersectionMember1) { }
-#pragma warning restore CS8618
-
-    public ElementalMetaNodeIntersectionMember1(IReadOnlyDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-
-#pragma warning disable CS8618
-    [SetsRequiredMembers]
-    ElementalMetaNodeIntersectionMember1(FrozenDictionary<string, JsonElement> rawData)
-    {
-        this._rawData = new(rawData);
-    }
-#pragma warning restore CS8618
-
-    /// <inheritdoc cref="ElementalMetaNodeIntersectionMember1FromRaw.FromRawUnchecked"/>
-    public static ElementalMetaNodeIntersectionMember1 FromRawUnchecked(
-        IReadOnlyDictionary<string, JsonElement> rawData
-    )
-    {
-        return new(FrozenDictionary.ToFrozenDictionary(rawData));
-    }
-}
-
-class ElementalMetaNodeIntersectionMember1FromRaw
-    : IFromRawJson<ElementalMetaNodeIntersectionMember1>
-{
-    /// <inheritdoc/>
-    public ElementalMetaNodeIntersectionMember1 FromRawUnchecked(
-        IReadOnlyDictionary<string, JsonElement> rawData
-    ) => ElementalMetaNodeIntersectionMember1.FromRawUnchecked(rawData);
 }

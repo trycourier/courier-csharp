@@ -29,30 +29,13 @@ public record class ElementalNode : ModelBase
         }
     }
 
-    public IReadOnlyList<string>? Channels
-    {
-        get
-        {
-            return Match<IReadOnlyList<string>?>(
-                textNodeWithType: (x) => x.Channels,
-                metaNodeWithType: (x) => x.Channels,
-                channelNodeWithType: (x) => x.Channels,
-                imageNodeWithType: (x) => x.Channels,
-                actionNodeWithType: (x) => x.Channels,
-                dividerNodeWithType: (x) => x.Channels,
-                quoteNodeWithType: (x) => x.Channels,
-                htmlNodeWithType: (x) => x.Channels
-            );
-        }
-    }
-
     public string? If
     {
         get
         {
             return Match<string?>(
                 textNodeWithType: (x) => x.If,
-                metaNodeWithType: (x) => x.If,
+                metaNodeWithType: (_) => null,
                 channelNodeWithType: (x) => x.If,
                 imageNodeWithType: (x) => x.If,
                 actionNodeWithType: (x) => x.If,
@@ -929,7 +912,6 @@ sealed class ElementalNodeConverter : JsonConverter<ElementalNode>
                             element.EnumerateObject(),
                             property =>
                                 property.Name == "channels"
-                                || property.Name == "if"
                                 || property.Name == "loop"
                                 || property.Name == "ref"
                                 || property.Name == "title"

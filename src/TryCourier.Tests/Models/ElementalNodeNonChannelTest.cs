@@ -40,7 +40,6 @@ public class ElementalNodeNonChannelTest : TestBase
         ElementalNodeNonChannel value = new UnionMember1()
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -187,7 +186,6 @@ public class ElementalNodeNonChannelTest : TestBase
         ElementalNodeNonChannel value = new UnionMember1()
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1013,7 +1011,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1021,7 +1018,6 @@ public class UnionMember1Test : TestBase
         };
 
         List<string> expectedChannels = ["string"];
-        string expectedIf = "if";
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedTitle = "title";
@@ -1034,7 +1030,6 @@ public class UnionMember1Test : TestBase
         {
             Assert.Equal(expectedChannels[i], model.Channels[i]);
         }
-        Assert.Equal(expectedIf, model.If);
         Assert.Equal(expectedLoop, model.Loop);
         Assert.Equal(expectedRef, model.Ref);
         Assert.Equal(expectedTitle, model.Title);
@@ -1047,7 +1042,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1069,7 +1063,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1084,7 +1077,6 @@ public class UnionMember1Test : TestBase
         Assert.NotNull(deserialized);
 
         List<string> expectedChannels = ["string"];
-        string expectedIf = "if";
         string expectedLoop = "loop";
         string expectedRef = "ref";
         string expectedTitle = "title";
@@ -1097,7 +1089,6 @@ public class UnionMember1Test : TestBase
         {
             Assert.Equal(expectedChannels[i], deserialized.Channels[i]);
         }
-        Assert.Equal(expectedIf, deserialized.If);
         Assert.Equal(expectedLoop, deserialized.Loop);
         Assert.Equal(expectedRef, deserialized.Ref);
         Assert.Equal(expectedTitle, deserialized.Title);
@@ -1110,7 +1101,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1126,7 +1116,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1142,7 +1131,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1157,7 +1145,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1176,7 +1163,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -1195,8 +1181,6 @@ public class UnionMember1Test : TestBase
 
         Assert.Null(model.Channels);
         Assert.False(model.RawData.ContainsKey("channels"));
-        Assert.Null(model.If);
-        Assert.False(model.RawData.ContainsKey("if"));
         Assert.Null(model.Loop);
         Assert.False(model.RawData.ContainsKey("loop"));
         Assert.Null(model.Ref);
@@ -1221,7 +1205,6 @@ public class UnionMember1Test : TestBase
             Type = UnionMember1IntersectionMember1Type.Meta,
 
             Channels = null,
-            If = null,
             Loop = null,
             Ref = null,
             Title = null,
@@ -1229,8 +1212,6 @@ public class UnionMember1Test : TestBase
 
         Assert.Null(model.Channels);
         Assert.True(model.RawData.ContainsKey("channels"));
-        Assert.Null(model.If);
-        Assert.True(model.RawData.ContainsKey("if"));
         Assert.Null(model.Loop);
         Assert.True(model.RawData.ContainsKey("loop"));
         Assert.Null(model.Ref);
@@ -1247,7 +1228,6 @@ public class UnionMember1Test : TestBase
             Type = UnionMember1IntersectionMember1Type.Meta,
 
             Channels = null,
-            If = null,
             Loop = null,
             Ref = null,
             Title = null,
@@ -1262,7 +1242,6 @@ public class UnionMember1Test : TestBase
         var model = new UnionMember1
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",

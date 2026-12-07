@@ -96,7 +96,6 @@ public class BroadcastServiceTest : TestBase
                         new ElementalMetaNodeWithType()
                         {
                             Channels = ["string"],
-                            If = "if",
                             Loop = "loop",
                             Ref = "ref",
                             Title = "Spring Sale is here",

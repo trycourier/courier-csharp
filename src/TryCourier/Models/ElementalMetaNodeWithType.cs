@@ -13,7 +13,9 @@ namespace TryCourier.Models;
 /// <summary>
 /// The meta element contains information describing the notification that may  be
 /// used by a particular channel or provider. One important field is the title  field
-/// which will be used as the title for channels that support it.
+/// which will be used as the title for channels that support it. Unlike other elements,
+/// meta does not support `if`. For a conditional subject, use Handlebars in `title`,
+/// for example `{{#if data.isUrgent}}Urgent{{else}}Update{{/if}}`.
 /// </summary>
 [JsonConverter(
     typeof(JsonModelConverter<ElementalMetaNodeWithType, ElementalMetaNodeWithTypeFromRaw>)
@@ -34,16 +36,6 @@ public sealed record class ElementalMetaNodeWithType : JsonModel
                 value == null ? null : ImmutableArray.ToImmutableArray(value)
             );
         }
-    }
-
-    public string? If
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("if");
-        }
-        init { this._rawData.Set("if", value); }
     }
 
     public string? Loop
@@ -68,6 +60,7 @@ public sealed record class ElementalMetaNodeWithType : JsonModel
 
     /// <summary>
     /// The title to be displayed by supported channels. For example, the email subject.
+    /// Supports Handlebars, which is how to make it conditional.
     /// </summary>
     public string? Title
     {
@@ -105,7 +98,6 @@ public sealed record class ElementalMetaNodeWithType : JsonModel
         new()
         {
             Channels = elementalMetaNodeWithType.Channels,
-            If = elementalMetaNodeWithType.If,
             Loop = elementalMetaNodeWithType.Loop,
             Ref = elementalMetaNodeWithType.Ref,
             Title = elementalMetaNodeWithType.Title,
@@ -115,7 +107,6 @@ public sealed record class ElementalMetaNodeWithType : JsonModel
     public override void Validate()
     {
         _ = this.Channels;
-        _ = this.If;
         _ = this.Loop;
         _ = this.Ref;
         _ = this.Title;

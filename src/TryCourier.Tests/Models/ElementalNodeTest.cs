@@ -39,7 +39,6 @@ public class ElementalNodeTest : TestBase
         ElementalNode value = new ElementalMetaNodeWithType()
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",
@@ -231,7 +230,6 @@ public class ElementalNodeTest : TestBase
         ElementalNode value = new ElementalMetaNodeWithType()
         {
             Channels = ["string"],
-            If = "if",
             Loop = "loop",
             Ref = "ref",
             Title = "title",

@@ -35,7 +35,6 @@ public class NotificationReplaceParamsTest : TestBase
                                 new Models::UnionMember1()
                                 {
                                     Channels = ["string"],
-                                    If = "if",
                                     Loop = "loop",
                                     Ref = "ref",
                                     Title = "Updated",
@@ -114,7 +113,6 @@ public class NotificationReplaceParamsTest : TestBase
                             new Models::UnionMember1()
                             {
                                 Channels = ["string"],
-                                If = "if",
                                 Loop = "loop",
                                 Ref = "ref",
                                 Title = "Updated",
@@ -202,7 +200,6 @@ public class NotificationReplaceParamsTest : TestBase
                                 new Models::UnionMember1()
                                 {
                                     Channels = ["string"],
-                                    If = "if",
                                     Loop = "loop",
                                     Ref = "ref",
                                     Title = "Updated",
@@ -289,7 +286,6 @@ public class NotificationReplaceParamsTest : TestBase
                                 new Models::UnionMember1()
                                 {
                                     Channels = ["string"],
-                                    If = "if",
                                     Loop = "loop",
                                     Ref = "ref",
                                     Title = "Updated",
@@ -379,7 +375,6 @@ public class NotificationReplaceParamsTest : TestBase
                                 new Models::UnionMember1()
                                 {
                                     Channels = ["string"],
-                                    If = "if",
                                     Loop = "loop",
                                     Ref = "ref",
                                     Title = "Updated",
@@ -467,7 +462,6 @@ public class NotificationReplaceParamsTest : TestBase
                                 new Models::UnionMember1()
                                 {
                                     Channels = ["string"],
-                                    If = "if",
                                     Loop = "loop",
                                     Ref = "ref",
                                     Title = "Updated",
