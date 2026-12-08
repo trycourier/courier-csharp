@@ -1,5 +1,18 @@
 # Changelog
 
+## [8.5.1](https://github.com/trycourier/courier-csharp/compare/v8.5.0...v8.5.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **api:** require type on every Elemental node in requests ([#170](https://github.com/trycourier/courier-csharp/issues/170)) ([fefb07e](https://github.com/trycourier/courier-csharp/commit/fefb07e49e27cd4c8e90136f77aa6cf33d9b83c0))
+
+
+### Documentation
+
+* **api:** correct wait_period and x-idempotency-expiration descriptions ([#171](https://github.com/trycourier/courier-csharp/issues/171)) ([ddd40df](https://github.com/trycourier/courier-csharp/commit/ddd40df79a46e9d3d9aa02ceec02454777d54443))
+* **api:** re-adding a list subscriber keeps their preferences ([#168](https://github.com/trycourier/courier-csharp/issues/168)) ([f9c1d86](https://github.com/trycourier/courier-csharp/commit/f9c1d86982a27d6942fd44bb3a4c3c2973fd73b5))
+
 ## [8.5.0](https://github.com/trycourier/courier-csharp/compare/v8.4.3...v8.5.0) (2026-12-07)
 
 
