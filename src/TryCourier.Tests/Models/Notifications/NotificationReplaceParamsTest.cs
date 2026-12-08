@@ -47,8 +47,9 @@ public class NotificationReplaceParamsTest : TestBase
                                     Loop = "loop",
                                     Ref = "ref",
                                     Align = Models::Align.Left,
-                                    Bold = "bold",
-                                    Color = "color",
+                                    BackgroundColor = "background_color",
+                                    BorderColor = "border_color",
+                                    BorderSize = "border_size",
                                     Content = "Updated content.",
                                     Elements =
                                     [
@@ -72,7 +73,6 @@ public class NotificationReplaceParamsTest : TestBase
                                     ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
-                                    Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
@@ -104,9 +104,8 @@ public class NotificationReplaceParamsTest : TestBase
                                             }
                                         },
                                     },
-                                    Strikethrough = "strikethrough",
+                                    Padding = "padding",
                                     TextStyle = Models::TextStyle.Text,
-                                    Underline = "underline",
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
@@ -196,8 +195,9 @@ public class NotificationReplaceParamsTest : TestBase
                                 Loop = "loop",
                                 Ref = "ref",
                                 Align = Models::Align.Left,
-                                Bold = "bold",
-                                Color = "color",
+                                BackgroundColor = "background_color",
+                                BorderColor = "border_color",
+                                BorderSize = "border_size",
                                 Content = "Updated content.",
                                 Elements =
                                 [
@@ -221,7 +221,6 @@ public class NotificationReplaceParamsTest : TestBase
                                 ],
                                 FontSize = "font_size",
                                 Format = Models::Format.Markdown,
-                                Italic = "italic",
                                 LineHeight = "line_height",
                                 Locales = new Dictionary<string, Models::LocalesItem>()
                                 {
@@ -250,9 +249,8 @@ public class NotificationReplaceParamsTest : TestBase
                                         }
                                     },
                                 },
-                                Strikethrough = "strikethrough",
+                                Padding = "padding",
                                 TextStyle = Models::TextStyle.Text,
-                                Underline = "underline",
                                 Type = Models::UnionMember0IntersectionMember1Type.Text,
                             },
                         ],
@@ -351,8 +349,9 @@ public class NotificationReplaceParamsTest : TestBase
                                     Loop = "loop",
                                     Ref = "ref",
                                     Align = Models::Align.Left,
-                                    Bold = "bold",
-                                    Color = "color",
+                                    BackgroundColor = "background_color",
+                                    BorderColor = "border_color",
+                                    BorderSize = "border_size",
                                     Content = "Updated content.",
                                     Elements =
                                     [
@@ -376,7 +375,6 @@ public class NotificationReplaceParamsTest : TestBase
                                     ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
-                                    Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
@@ -408,9 +406,8 @@ public class NotificationReplaceParamsTest : TestBase
                                             }
                                         },
                                     },
-                                    Strikethrough = "strikethrough",
+                                    Padding = "padding",
                                     TextStyle = Models::TextStyle.Text,
-                                    Underline = "underline",
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
@@ -508,8 +505,9 @@ public class NotificationReplaceParamsTest : TestBase
                                     Loop = "loop",
                                     Ref = "ref",
                                     Align = Models::Align.Left,
-                                    Bold = "bold",
-                                    Color = "color",
+                                    BackgroundColor = "background_color",
+                                    BorderColor = "border_color",
+                                    BorderSize = "border_size",
                                     Content = "Updated content.",
                                     Elements =
                                     [
@@ -533,7 +531,6 @@ public class NotificationReplaceParamsTest : TestBase
                                     ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
-                                    Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
@@ -565,9 +562,8 @@ public class NotificationReplaceParamsTest : TestBase
                                             }
                                         },
                                     },
-                                    Strikethrough = "strikethrough",
+                                    Padding = "padding",
                                     TextStyle = Models::TextStyle.Text,
-                                    Underline = "underline",
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
@@ -668,8 +664,9 @@ public class NotificationReplaceParamsTest : TestBase
                                     Loop = "loop",
                                     Ref = "ref",
                                     Align = Models::Align.Left,
-                                    Bold = "bold",
-                                    Color = "color",
+                                    BackgroundColor = "background_color",
+                                    BorderColor = "border_color",
+                                    BorderSize = "border_size",
                                     Content = "Updated content.",
                                     Elements =
                                     [
@@ -693,7 +690,6 @@ public class NotificationReplaceParamsTest : TestBase
                                     ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
-                                    Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
@@ -725,9 +721,8 @@ public class NotificationReplaceParamsTest : TestBase
                                             }
                                         },
                                     },
-                                    Strikethrough = "strikethrough",
+                                    Padding = "padding",
                                     TextStyle = Models::TextStyle.Text,
-                                    Underline = "underline",
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],
@@ -826,8 +821,9 @@ public class NotificationReplaceParamsTest : TestBase
                                     Loop = "loop",
                                     Ref = "ref",
                                     Align = Models::Align.Left,
-                                    Bold = "bold",
-                                    Color = "color",
+                                    BackgroundColor = "background_color",
+                                    BorderColor = "border_color",
+                                    BorderSize = "border_size",
                                     Content = "Updated content.",
                                     Elements =
                                     [
@@ -851,7 +847,6 @@ public class NotificationReplaceParamsTest : TestBase
                                     ],
                                     FontSize = "font_size",
                                     Format = Models::Format.Markdown,
-                                    Italic = "italic",
                                     LineHeight = "line_height",
                                     Locales = new Dictionary<string, Models::LocalesItem>()
                                     {
@@ -883,9 +878,8 @@ public class NotificationReplaceParamsTest : TestBase
                                             }
                                         },
                                     },
-                                    Strikethrough = "strikethrough",
+                                    Padding = "padding",
                                     TextStyle = Models::TextStyle.Text,
-                                    Underline = "underline",
                                     Type = Models::UnionMember0IntersectionMember1Type.Text,
                                 },
                             ],

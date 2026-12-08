@@ -18,8 +18,9 @@ public class ElementalTextNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -43,7 +44,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -69,9 +69,8 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         List<string> expectedChannels = ["string"];
@@ -79,8 +78,9 @@ public class ElementalTextNodeTest : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         ApiEnum<string, Align> expectedAlign = Align.Left;
-        string expectedBold = "bold";
-        string expectedColor = "color";
+        string expectedBackgroundColor = "background_color";
+        string expectedBorderColor = "border_color";
+        string expectedBorderSize = "border_size";
         string expectedContent = "content";
         List<ElementalTextContent> expectedElements =
         [
@@ -104,7 +104,6 @@ public class ElementalTextNodeTest : TestBase
         ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
-        string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
         Dictionary<string, LocalesItem> expectedLocales = new()
         {
@@ -130,9 +129,8 @@ public class ElementalTextNodeTest : TestBase
                 }
             },
         };
-        string expectedStrikethrough = "strikethrough";
+        string expectedPadding = "padding";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
-        string expectedUnderline = "underline";
 
         Assert.NotNull(model.Channels);
         Assert.Equal(expectedChannels.Count, model.Channels.Count);
@@ -144,8 +142,9 @@ public class ElementalTextNodeTest : TestBase
         Assert.Equal(expectedLoop, model.Loop);
         Assert.Equal(expectedRef, model.Ref);
         Assert.Equal(expectedAlign, model.Align);
-        Assert.Equal(expectedBold, model.Bold);
-        Assert.Equal(expectedColor, model.Color);
+        Assert.Equal(expectedBackgroundColor, model.BackgroundColor);
+        Assert.Equal(expectedBorderColor, model.BorderColor);
+        Assert.Equal(expectedBorderSize, model.BorderSize);
         Assert.Equal(expectedContent, model.Content);
         Assert.NotNull(model.Elements);
         Assert.Equal(expectedElements.Count, model.Elements.Count);
@@ -155,7 +154,6 @@ public class ElementalTextNodeTest : TestBase
         }
         Assert.Equal(expectedFontSize, model.FontSize);
         Assert.Equal(expectedFormat, model.Format);
-        Assert.Equal(expectedItalic, model.Italic);
         Assert.Equal(expectedLineHeight, model.LineHeight);
         Assert.NotNull(model.Locales);
         Assert.Equal(expectedLocales.Count, model.Locales.Count);
@@ -165,9 +163,8 @@ public class ElementalTextNodeTest : TestBase
 
             Assert.Equal(value, model.Locales[item.Key]);
         }
-        Assert.Equal(expectedStrikethrough, model.Strikethrough);
+        Assert.Equal(expectedPadding, model.Padding);
         Assert.Equal(expectedTextStyle, model.TextStyle);
-        Assert.Equal(expectedUnderline, model.Underline);
     }
 
     [Fact]
@@ -180,8 +177,9 @@ public class ElementalTextNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -205,7 +203,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -231,9 +228,8 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -255,8 +251,9 @@ public class ElementalTextNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -280,7 +277,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -306,9 +302,8 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -323,8 +318,9 @@ public class ElementalTextNodeTest : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         ApiEnum<string, Align> expectedAlign = Align.Left;
-        string expectedBold = "bold";
-        string expectedColor = "color";
+        string expectedBackgroundColor = "background_color";
+        string expectedBorderColor = "border_color";
+        string expectedBorderSize = "border_size";
         string expectedContent = "content";
         List<ElementalTextContent> expectedElements =
         [
@@ -348,7 +344,6 @@ public class ElementalTextNodeTest : TestBase
         ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
-        string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
         Dictionary<string, LocalesItem> expectedLocales = new()
         {
@@ -374,9 +369,8 @@ public class ElementalTextNodeTest : TestBase
                 }
             },
         };
-        string expectedStrikethrough = "strikethrough";
+        string expectedPadding = "padding";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
-        string expectedUnderline = "underline";
 
         Assert.NotNull(deserialized.Channels);
         Assert.Equal(expectedChannels.Count, deserialized.Channels.Count);
@@ -388,8 +382,9 @@ public class ElementalTextNodeTest : TestBase
         Assert.Equal(expectedLoop, deserialized.Loop);
         Assert.Equal(expectedRef, deserialized.Ref);
         Assert.Equal(expectedAlign, deserialized.Align);
-        Assert.Equal(expectedBold, deserialized.Bold);
-        Assert.Equal(expectedColor, deserialized.Color);
+        Assert.Equal(expectedBackgroundColor, deserialized.BackgroundColor);
+        Assert.Equal(expectedBorderColor, deserialized.BorderColor);
+        Assert.Equal(expectedBorderSize, deserialized.BorderSize);
         Assert.Equal(expectedContent, deserialized.Content);
         Assert.NotNull(deserialized.Elements);
         Assert.Equal(expectedElements.Count, deserialized.Elements.Count);
@@ -399,7 +394,6 @@ public class ElementalTextNodeTest : TestBase
         }
         Assert.Equal(expectedFontSize, deserialized.FontSize);
         Assert.Equal(expectedFormat, deserialized.Format);
-        Assert.Equal(expectedItalic, deserialized.Italic);
         Assert.Equal(expectedLineHeight, deserialized.LineHeight);
         Assert.NotNull(deserialized.Locales);
         Assert.Equal(expectedLocales.Count, deserialized.Locales.Count);
@@ -409,9 +403,8 @@ public class ElementalTextNodeTest : TestBase
 
             Assert.Equal(value, deserialized.Locales[item.Key]);
         }
-        Assert.Equal(expectedStrikethrough, deserialized.Strikethrough);
+        Assert.Equal(expectedPadding, deserialized.Padding);
         Assert.Equal(expectedTextStyle, deserialized.TextStyle);
-        Assert.Equal(expectedUnderline, deserialized.Underline);
     }
 
     [Fact]
@@ -424,8 +417,9 @@ public class ElementalTextNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -449,7 +443,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -475,9 +468,8 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         model.Validate();
@@ -492,8 +484,9 @@ public class ElementalTextNodeTest : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -516,7 +509,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -542,8 +534,7 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
         };
 
         Assert.Null(model.Align);
@@ -563,8 +554,9 @@ public class ElementalTextNodeTest : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -587,7 +579,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -613,8 +604,7 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
         };
 
         model.Validate();
@@ -629,8 +619,9 @@ public class ElementalTextNodeTest : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -653,7 +644,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -679,8 +669,7 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -705,8 +694,9 @@ public class ElementalTextNodeTest : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -729,7 +719,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -755,8 +744,7 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -785,26 +773,24 @@ public class ElementalTextNodeTest : TestBase
         Assert.False(model.RawData.ContainsKey("loop"));
         Assert.Null(model.Ref);
         Assert.False(model.RawData.ContainsKey("ref"));
-        Assert.Null(model.Bold);
-        Assert.False(model.RawData.ContainsKey("bold"));
-        Assert.Null(model.Color);
-        Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.BackgroundColor);
+        Assert.False(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.BorderColor);
+        Assert.False(model.RawData.ContainsKey("border_color"));
+        Assert.Null(model.BorderSize);
+        Assert.False(model.RawData.ContainsKey("border_size"));
         Assert.Null(model.Elements);
         Assert.False(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.False(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
         Assert.False(model.RawData.ContainsKey("format"));
-        Assert.Null(model.Italic);
-        Assert.False(model.RawData.ContainsKey("italic"));
         Assert.Null(model.LineHeight);
         Assert.False(model.RawData.ContainsKey("line_height"));
         Assert.Null(model.Locales);
         Assert.False(model.RawData.ContainsKey("locales"));
-        Assert.Null(model.Strikethrough);
-        Assert.False(model.RawData.ContainsKey("strikethrough"));
-        Assert.Null(model.Underline);
-        Assert.False(model.RawData.ContainsKey("underline"));
+        Assert.Null(model.Padding);
+        Assert.False(model.RawData.ContainsKey("padding"));
     }
 
     [Fact]
@@ -833,16 +819,15 @@ public class ElementalTextNodeTest : TestBase
             If = null,
             Loop = null,
             Ref = null,
-            Bold = null,
-            Color = null,
+            BackgroundColor = null,
+            BorderColor = null,
+            BorderSize = null,
             Elements = null,
             FontSize = null,
             Format = null,
-            Italic = null,
             LineHeight = null,
             Locales = null,
-            Strikethrough = null,
-            Underline = null,
+            Padding = null,
         };
 
         Assert.Null(model.Channels);
@@ -853,26 +838,24 @@ public class ElementalTextNodeTest : TestBase
         Assert.True(model.RawData.ContainsKey("loop"));
         Assert.Null(model.Ref);
         Assert.True(model.RawData.ContainsKey("ref"));
-        Assert.Null(model.Bold);
-        Assert.True(model.RawData.ContainsKey("bold"));
-        Assert.Null(model.Color);
-        Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.BackgroundColor);
+        Assert.True(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.BorderColor);
+        Assert.True(model.RawData.ContainsKey("border_color"));
+        Assert.Null(model.BorderSize);
+        Assert.True(model.RawData.ContainsKey("border_size"));
         Assert.Null(model.Elements);
         Assert.True(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.True(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
         Assert.True(model.RawData.ContainsKey("format"));
-        Assert.Null(model.Italic);
-        Assert.True(model.RawData.ContainsKey("italic"));
         Assert.Null(model.LineHeight);
         Assert.True(model.RawData.ContainsKey("line_height"));
         Assert.Null(model.Locales);
         Assert.True(model.RawData.ContainsKey("locales"));
-        Assert.Null(model.Strikethrough);
-        Assert.True(model.RawData.ContainsKey("strikethrough"));
-        Assert.Null(model.Underline);
-        Assert.True(model.RawData.ContainsKey("underline"));
+        Assert.Null(model.Padding);
+        Assert.True(model.RawData.ContainsKey("padding"));
     }
 
     [Fact]
@@ -888,16 +871,15 @@ public class ElementalTextNodeTest : TestBase
             If = null,
             Loop = null,
             Ref = null,
-            Bold = null,
-            Color = null,
+            BackgroundColor = null,
+            BorderColor = null,
+            BorderSize = null,
             Elements = null,
             FontSize = null,
             Format = null,
-            Italic = null,
             LineHeight = null,
             Locales = null,
-            Strikethrough = null,
-            Underline = null,
+            Padding = null,
         };
 
         model.Validate();
@@ -913,8 +895,9 @@ public class ElementalTextNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -938,7 +921,6 @@ public class ElementalTextNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -964,9 +946,8 @@ public class ElementalTextNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         ElementalTextNode copied = new(model);
@@ -983,8 +964,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         var model = new ElementalTextNodeIntersectionMember1
         {
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1008,7 +990,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1034,14 +1015,14 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         ApiEnum<string, Align> expectedAlign = Align.Left;
-        string expectedBold = "bold";
-        string expectedColor = "color";
+        string expectedBackgroundColor = "background_color";
+        string expectedBorderColor = "border_color";
+        string expectedBorderSize = "border_size";
         string expectedContent = "content";
         List<ElementalTextContent> expectedElements =
         [
@@ -1065,7 +1046,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
-        string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
         Dictionary<string, LocalesItem> expectedLocales = new()
         {
@@ -1091,13 +1071,13 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                 }
             },
         };
-        string expectedStrikethrough = "strikethrough";
+        string expectedPadding = "padding";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
-        string expectedUnderline = "underline";
 
         Assert.Equal(expectedAlign, model.Align);
-        Assert.Equal(expectedBold, model.Bold);
-        Assert.Equal(expectedColor, model.Color);
+        Assert.Equal(expectedBackgroundColor, model.BackgroundColor);
+        Assert.Equal(expectedBorderColor, model.BorderColor);
+        Assert.Equal(expectedBorderSize, model.BorderSize);
         Assert.Equal(expectedContent, model.Content);
         Assert.NotNull(model.Elements);
         Assert.Equal(expectedElements.Count, model.Elements.Count);
@@ -1107,7 +1087,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         }
         Assert.Equal(expectedFontSize, model.FontSize);
         Assert.Equal(expectedFormat, model.Format);
-        Assert.Equal(expectedItalic, model.Italic);
         Assert.Equal(expectedLineHeight, model.LineHeight);
         Assert.NotNull(model.Locales);
         Assert.Equal(expectedLocales.Count, model.Locales.Count);
@@ -1117,9 +1096,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
 
             Assert.Equal(value, model.Locales[item.Key]);
         }
-        Assert.Equal(expectedStrikethrough, model.Strikethrough);
+        Assert.Equal(expectedPadding, model.Padding);
         Assert.Equal(expectedTextStyle, model.TextStyle);
-        Assert.Equal(expectedUnderline, model.Underline);
     }
 
     [Fact]
@@ -1128,8 +1106,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         var model = new ElementalTextNodeIntersectionMember1
         {
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1153,7 +1132,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1179,9 +1157,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -1199,8 +1176,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         var model = new ElementalTextNodeIntersectionMember1
         {
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1224,7 +1202,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1250,9 +1227,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -1263,8 +1239,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         Assert.NotNull(deserialized);
 
         ApiEnum<string, Align> expectedAlign = Align.Left;
-        string expectedBold = "bold";
-        string expectedColor = "color";
+        string expectedBackgroundColor = "background_color";
+        string expectedBorderColor = "border_color";
+        string expectedBorderSize = "border_size";
         string expectedContent = "content";
         List<ElementalTextContent> expectedElements =
         [
@@ -1288,7 +1265,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
-        string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
         Dictionary<string, LocalesItem> expectedLocales = new()
         {
@@ -1314,13 +1290,13 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                 }
             },
         };
-        string expectedStrikethrough = "strikethrough";
+        string expectedPadding = "padding";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
-        string expectedUnderline = "underline";
 
         Assert.Equal(expectedAlign, deserialized.Align);
-        Assert.Equal(expectedBold, deserialized.Bold);
-        Assert.Equal(expectedColor, deserialized.Color);
+        Assert.Equal(expectedBackgroundColor, deserialized.BackgroundColor);
+        Assert.Equal(expectedBorderColor, deserialized.BorderColor);
+        Assert.Equal(expectedBorderSize, deserialized.BorderSize);
         Assert.Equal(expectedContent, deserialized.Content);
         Assert.NotNull(deserialized.Elements);
         Assert.Equal(expectedElements.Count, deserialized.Elements.Count);
@@ -1330,7 +1306,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         }
         Assert.Equal(expectedFontSize, deserialized.FontSize);
         Assert.Equal(expectedFormat, deserialized.Format);
-        Assert.Equal(expectedItalic, deserialized.Italic);
         Assert.Equal(expectedLineHeight, deserialized.LineHeight);
         Assert.NotNull(deserialized.Locales);
         Assert.Equal(expectedLocales.Count, deserialized.Locales.Count);
@@ -1340,9 +1315,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
 
             Assert.Equal(value, deserialized.Locales[item.Key]);
         }
-        Assert.Equal(expectedStrikethrough, deserialized.Strikethrough);
+        Assert.Equal(expectedPadding, deserialized.Padding);
         Assert.Equal(expectedTextStyle, deserialized.TextStyle);
-        Assert.Equal(expectedUnderline, deserialized.Underline);
     }
 
     [Fact]
@@ -1351,8 +1325,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         var model = new ElementalTextNodeIntersectionMember1
         {
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1376,7 +1351,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1402,9 +1376,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         model.Validate();
@@ -1415,8 +1388,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
     {
         var model = new ElementalTextNodeIntersectionMember1
         {
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1439,7 +1413,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1465,9 +1438,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         Assert.Null(model.Align);
@@ -1481,8 +1453,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
     {
         var model = new ElementalTextNodeIntersectionMember1
         {
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1505,7 +1478,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1531,9 +1503,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         model.Validate();
@@ -1544,8 +1515,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
     {
         var model = new ElementalTextNodeIntersectionMember1
         {
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1568,7 +1540,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1594,9 +1565,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -1614,8 +1584,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
     {
         var model = new ElementalTextNodeIntersectionMember1
         {
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1638,7 +1609,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1664,9 +1634,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
 
             // Null should be interpreted as omitted for these properties
             Align = null,
@@ -1685,28 +1654,26 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Content = "content",
         };
 
-        Assert.Null(model.Bold);
-        Assert.False(model.RawData.ContainsKey("bold"));
-        Assert.Null(model.Color);
-        Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.BackgroundColor);
+        Assert.False(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.BorderColor);
+        Assert.False(model.RawData.ContainsKey("border_color"));
+        Assert.Null(model.BorderSize);
+        Assert.False(model.RawData.ContainsKey("border_size"));
         Assert.Null(model.Elements);
         Assert.False(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.False(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
         Assert.False(model.RawData.ContainsKey("format"));
-        Assert.Null(model.Italic);
-        Assert.False(model.RawData.ContainsKey("italic"));
         Assert.Null(model.LineHeight);
         Assert.False(model.RawData.ContainsKey("line_height"));
         Assert.Null(model.Locales);
         Assert.False(model.RawData.ContainsKey("locales"));
-        Assert.Null(model.Strikethrough);
-        Assert.False(model.RawData.ContainsKey("strikethrough"));
+        Assert.Null(model.Padding);
+        Assert.False(model.RawData.ContainsKey("padding"));
         Assert.Null(model.TextStyle);
         Assert.False(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Underline);
-        Assert.False(model.RawData.ContainsKey("underline"));
     }
 
     [Fact]
@@ -1729,41 +1696,38 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Align = Align.Left,
             Content = "content",
 
-            Bold = null,
-            Color = null,
+            BackgroundColor = null,
+            BorderColor = null,
+            BorderSize = null,
             Elements = null,
             FontSize = null,
             Format = null,
-            Italic = null,
             LineHeight = null,
             Locales = null,
-            Strikethrough = null,
+            Padding = null,
             TextStyle = null,
-            Underline = null,
         };
 
-        Assert.Null(model.Bold);
-        Assert.True(model.RawData.ContainsKey("bold"));
-        Assert.Null(model.Color);
-        Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.BackgroundColor);
+        Assert.True(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.BorderColor);
+        Assert.True(model.RawData.ContainsKey("border_color"));
+        Assert.Null(model.BorderSize);
+        Assert.True(model.RawData.ContainsKey("border_size"));
         Assert.Null(model.Elements);
         Assert.True(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.True(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
         Assert.True(model.RawData.ContainsKey("format"));
-        Assert.Null(model.Italic);
-        Assert.True(model.RawData.ContainsKey("italic"));
         Assert.Null(model.LineHeight);
         Assert.True(model.RawData.ContainsKey("line_height"));
         Assert.Null(model.Locales);
         Assert.True(model.RawData.ContainsKey("locales"));
-        Assert.Null(model.Strikethrough);
-        Assert.True(model.RawData.ContainsKey("strikethrough"));
+        Assert.Null(model.Padding);
+        Assert.True(model.RawData.ContainsKey("padding"));
         Assert.Null(model.TextStyle);
         Assert.True(model.RawData.ContainsKey("text_style"));
-        Assert.Null(model.Underline);
-        Assert.True(model.RawData.ContainsKey("underline"));
     }
 
     [Fact]
@@ -1774,17 +1738,16 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             Align = Align.Left,
             Content = "content",
 
-            Bold = null,
-            Color = null,
+            BackgroundColor = null,
+            BorderColor = null,
+            BorderSize = null,
             Elements = null,
             FontSize = null,
             Format = null,
-            Italic = null,
             LineHeight = null,
             Locales = null,
-            Strikethrough = null,
+            Padding = null,
             TextStyle = null,
-            Underline = null,
         };
 
         model.Validate();
@@ -1796,8 +1759,9 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
         var model = new ElementalTextNodeIntersectionMember1
         {
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1821,7 +1785,6 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1847,9 +1810,8 @@ public class ElementalTextNodeIntersectionMember1Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
         };
 
         ElementalTextNodeIntersectionMember1 copied = new(model);

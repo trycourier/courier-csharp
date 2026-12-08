@@ -31,8 +31,9 @@ public class TemplateReplaceParamsTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -56,7 +57,6 @@ public class TemplateReplaceParamsTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -82,9 +82,8 @@ public class TemplateReplaceParamsTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -113,8 +112,9 @@ public class TemplateReplaceParamsTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -138,7 +138,6 @@ public class TemplateReplaceParamsTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -164,9 +163,8 @@ public class TemplateReplaceParamsTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -205,8 +203,9 @@ public class TemplateReplaceParamsTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -230,7 +229,6 @@ public class TemplateReplaceParamsTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -256,9 +254,8 @@ public class TemplateReplaceParamsTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -295,8 +292,9 @@ public class TemplateReplaceParamsTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -320,7 +318,6 @@ public class TemplateReplaceParamsTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -346,9 +343,8 @@ public class TemplateReplaceParamsTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -388,8 +384,9 @@ public class TemplateReplaceParamsTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -413,7 +410,6 @@ public class TemplateReplaceParamsTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -439,9 +435,8 @@ public class TemplateReplaceParamsTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -481,8 +476,9 @@ public class TemplateReplaceParamsTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -506,7 +502,6 @@ public class TemplateReplaceParamsTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -532,9 +527,8 @@ public class TemplateReplaceParamsTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -572,8 +566,9 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -597,7 +592,6 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -623,9 +617,8 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -648,8 +641,9 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -673,7 +667,6 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -699,9 +692,8 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -739,8 +731,9 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -764,7 +757,6 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -790,9 +782,8 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -829,8 +820,9 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -854,7 +846,6 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -880,9 +871,8 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -912,8 +902,9 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -937,7 +928,6 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -963,9 +953,8 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1003,8 +992,9 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -1028,7 +1018,6 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -1054,9 +1043,8 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -1087,8 +1075,9 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -1112,7 +1101,6 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -1138,9 +1126,8 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -1235,8 +1222,9 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1260,7 +1248,6 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1286,9 +1273,8 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1304,8 +1290,9 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -1329,7 +1316,6 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -1355,9 +1341,8 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
             },
         ];
@@ -1386,8 +1371,9 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1411,7 +1397,6 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1437,9 +1422,8 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1469,8 +1453,9 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1494,7 +1479,6 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1520,9 +1504,8 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1545,8 +1528,9 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -1570,7 +1554,6 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -1596,9 +1579,8 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
             },
         ];
@@ -1627,8 +1609,9 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1652,7 +1635,6 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1678,9 +1660,8 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1704,8 +1685,9 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1729,7 +1711,6 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1755,9 +1736,8 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],

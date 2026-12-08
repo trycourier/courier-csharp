@@ -12,17 +12,20 @@ public class NotificationListParamsTest : TestBase
         {
             Cursor = "cursor",
             EventID = "event_id",
+            Limit = 1,
             Notes = true,
             Tags = "tags",
         };
 
         string expectedCursor = "cursor";
         string expectedEventID = "event_id";
+        long expectedLimit = 1;
         bool expectedNotes = true;
         string expectedTags = "tags";
 
         Assert.Equal(expectedCursor, parameters.Cursor);
         Assert.Equal(expectedEventID, parameters.EventID);
+        Assert.Equal(expectedLimit, parameters.Limit);
         Assert.Equal(expectedNotes, parameters.Notes);
         Assert.Equal(expectedTags, parameters.Tags);
     }
@@ -34,6 +37,8 @@ public class NotificationListParamsTest : TestBase
 
         Assert.Null(parameters.EventID);
         Assert.False(parameters.RawQueryData.ContainsKey("event_id"));
+        Assert.Null(parameters.Limit);
+        Assert.False(parameters.RawQueryData.ContainsKey("limit"));
         Assert.Null(parameters.Tags);
         Assert.False(parameters.RawQueryData.ContainsKey("tags"));
     }
@@ -48,11 +53,14 @@ public class NotificationListParamsTest : TestBase
 
             // Null should be interpreted as omitted for these properties
             EventID = null,
+            Limit = null,
             Tags = null,
         };
 
         Assert.Null(parameters.EventID);
         Assert.False(parameters.RawQueryData.ContainsKey("event_id"));
+        Assert.Null(parameters.Limit);
+        Assert.False(parameters.RawQueryData.ContainsKey("limit"));
         Assert.Null(parameters.Tags);
         Assert.False(parameters.RawQueryData.ContainsKey("tags"));
     }
@@ -60,7 +68,12 @@ public class NotificationListParamsTest : TestBase
     [Fact]
     public void OptionalNullableParamsUnsetAreNotSet_Works()
     {
-        var parameters = new NotificationListParams { EventID = "event_id", Tags = "tags" };
+        var parameters = new NotificationListParams
+        {
+            EventID = "event_id",
+            Limit = 1,
+            Tags = "tags",
+        };
 
         Assert.Null(parameters.Cursor);
         Assert.False(parameters.RawQueryData.ContainsKey("cursor"));
@@ -74,6 +87,7 @@ public class NotificationListParamsTest : TestBase
         var parameters = new NotificationListParams
         {
             EventID = "event_id",
+            Limit = 1,
             Tags = "tags",
 
             Cursor = null,
@@ -93,6 +107,7 @@ public class NotificationListParamsTest : TestBase
         {
             Cursor = "cursor",
             EventID = "event_id",
+            Limit = 1,
             Notes = true,
             Tags = "tags",
         };
@@ -102,7 +117,7 @@ public class NotificationListParamsTest : TestBase
         Assert.True(
             TestBase.UrisEqual(
                 new Uri(
-                    "https://api.courier.com/notifications?cursor=cursor&event_id=event_id&notes=true&tags=tags"
+                    "https://api.courier.com/notifications?cursor=cursor&event_id=event_id&limit=1&notes=true&tags=tags"
                 ),
                 url
             )
@@ -116,6 +131,7 @@ public class NotificationListParamsTest : TestBase
         {
             Cursor = "cursor",
             EventID = "event_id",
+            Limit = 1,
             Notes = true,
             Tags = "tags",
         };

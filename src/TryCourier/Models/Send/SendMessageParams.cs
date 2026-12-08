@@ -344,6 +344,11 @@ public sealed record class Message : JsonModel
         init { this._rawData.Set("routing", value); }
     }
 
+    /// <summary>
+    /// The template to send: a workspace template's id or alias. To send a tenant's
+    /// own version of a template, use `tenant/&lt;template_id&gt;` (the word `tenant`
+    /// is literal) and set the tenant in `context.tenant_id`.
+    /// </summary>
     public string? Template
     {
         get

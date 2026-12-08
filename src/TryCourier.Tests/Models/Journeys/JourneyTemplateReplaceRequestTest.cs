@@ -28,8 +28,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -53,7 +54,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -79,9 +79,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -108,8 +107,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -133,7 +133,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -159,9 +158,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -196,8 +194,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -221,7 +220,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -247,9 +245,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -290,8 +287,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -315,7 +313,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -341,9 +338,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -377,8 +373,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -402,7 +399,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -428,9 +424,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -465,8 +460,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -490,7 +486,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -516,9 +511,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -553,8 +547,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -578,7 +573,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -604,9 +598,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -641,8 +634,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -666,7 +660,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -692,9 +685,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -728,8 +720,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -753,7 +746,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -779,9 +771,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -819,8 +810,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -844,7 +836,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -870,9 +861,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -909,8 +899,9 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "content",
                             Elements =
                             [
@@ -934,7 +925,6 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -960,9 +950,8 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],
@@ -1000,8 +989,9 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -1025,7 +1015,6 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -1051,9 +1040,8 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -1076,8 +1064,9 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1101,7 +1090,6 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1127,9 +1115,8 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1169,8 +1156,9 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -1194,7 +1182,6 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -1220,9 +1207,8 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -1259,8 +1245,9 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -1284,7 +1271,6 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -1310,9 +1296,8 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -1342,8 +1327,9 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1367,7 +1353,6 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1393,9 +1378,8 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1435,8 +1419,9 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -1460,7 +1445,6 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -1486,9 +1470,8 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -1519,8 +1502,9 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         Loop = "loop",
                         Ref = "ref",
                         Align = Align.Left,
-                        Bold = "bold",
-                        Color = "color",
+                        BackgroundColor = "background_color",
+                        BorderColor = "border_color",
+                        BorderSize = "border_size",
                         Content = "content",
                         Elements =
                         [
@@ -1544,7 +1528,6 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         ],
                         FontSize = "font_size",
                         Format = Format.Markdown,
-                        Italic = "italic",
                         LineHeight = "line_height",
                         Locales = new Dictionary<string, LocalesItem>()
                         {
@@ -1570,9 +1553,8 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                                 }
                             },
                         },
-                        Strikethrough = "strikethrough",
+                        Padding = "padding",
                         TextStyle = TextStyle.Text,
-                        Underline = "underline",
                         Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                     },
                 ],
@@ -1669,8 +1651,9 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1694,7 +1677,6 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1720,9 +1702,8 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1738,8 +1719,9 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -1763,7 +1745,6 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -1789,9 +1770,8 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
             },
         ];
@@ -1820,8 +1800,9 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1845,7 +1826,6 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1871,9 +1851,8 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1904,8 +1883,9 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1929,7 +1909,6 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1955,9 +1934,8 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -1981,8 +1959,9 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -2006,7 +1985,6 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -2032,9 +2010,8 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
             },
         ];
@@ -2063,8 +2040,9 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2088,7 +2066,6 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2114,9 +2091,8 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -2140,8 +2116,9 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2165,7 +2142,6 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2191,9 +2167,8 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],

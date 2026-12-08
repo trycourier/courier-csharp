@@ -85,16 +85,50 @@ public record class ElementalNodeNonChannel : ModelBase
         }
     }
 
-    public string? Color
+    public string? BackgroundColor
     {
         get
         {
             return Match<string?>(
-                unionMember0: (x) => x.Color,
+                unionMember0: (x) => x.BackgroundColor,
                 unionMember1: (_) => null,
                 unionMember2: (_) => null,
+                unionMember3: (x) => x.BackgroundColor,
+                unionMember4: (_) => null,
+                unionMember5: (_) => null,
+                unionMember6: (_) => null,
+                unionMember7: (_) => null
+            );
+        }
+    }
+
+    public string? BorderColor
+    {
+        get
+        {
+            return Match<string?>(
+                unionMember0: (x) => x.BorderColor,
+                unionMember1: (_) => null,
+                unionMember2: (x) => x.BorderColor,
                 unionMember3: (_) => null,
-                unionMember4: (x) => x.Color,
+                unionMember4: (_) => null,
+                unionMember5: (x) => x.BorderColor,
+                unionMember6: (_) => null,
+                unionMember7: (_) => null
+            );
+        }
+    }
+
+    public string? BorderSize
+    {
+        get
+        {
+            return Match<string?>(
+                unionMember0: (x) => x.BorderSize,
+                unionMember1: (_) => null,
+                unionMember2: (x) => x.BorderSize,
+                unionMember3: (x) => x.BorderSize,
+                unionMember4: (_) => null,
                 unionMember5: (_) => null,
                 unionMember6: (_) => null,
                 unionMember7: (_) => null
@@ -170,6 +204,23 @@ public record class ElementalNodeNonChannel : ModelBase
         }
     }
 
+    public string? Padding
+    {
+        get
+        {
+            return Match<string?>(
+                unionMember0: (x) => x.Padding,
+                unionMember1: (_) => null,
+                unionMember2: (x) => x.Padding,
+                unionMember3: (x) => x.Padding,
+                unionMember4: (_) => null,
+                unionMember5: (_) => null,
+                unionMember6: (x) => x.Padding,
+                unionMember7: (_) => null
+            );
+        }
+    }
+
     public ApiEnum<string, TextStyle>? TextStyle
     {
         get
@@ -181,40 +232,6 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember3: (_) => null,
                 unionMember4: (_) => null,
                 unionMember5: (x) => x.TextStyle,
-                unionMember6: (_) => null,
-                unionMember7: (_) => null
-            );
-        }
-    }
-
-    public string? BorderColor
-    {
-        get
-        {
-            return Match<string?>(
-                unionMember0: (_) => null,
-                unionMember1: (_) => null,
-                unionMember2: (x) => x.BorderColor,
-                unionMember3: (_) => null,
-                unionMember4: (_) => null,
-                unionMember5: (x) => x.BorderColor,
-                unionMember6: (_) => null,
-                unionMember7: (_) => null
-            );
-        }
-    }
-
-    public string? BorderSize
-    {
-        get
-        {
-            return Match<string?>(
-                unionMember0: (_) => null,
-                unionMember1: (_) => null,
-                unionMember2: (x) => x.BorderSize,
-                unionMember3: (x) => x.BorderSize,
-                unionMember4: (_) => null,
-                unionMember5: (_) => null,
                 unionMember6: (_) => null,
                 unionMember7: (_) => null
             );
@@ -233,23 +250,6 @@ public record class ElementalNodeNonChannel : ModelBase
                 unionMember4: (_) => null,
                 unionMember5: (_) => null,
                 unionMember6: (_) => null,
-                unionMember7: (_) => null
-            );
-        }
-    }
-
-    public string? Padding
-    {
-        get
-        {
-            return Match<string?>(
-                unionMember0: (_) => null,
-                unionMember1: (_) => null,
-                unionMember2: (x) => x.Padding,
-                unionMember3: (x) => x.Padding,
-                unionMember4: (_) => null,
-                unionMember5: (_) => null,
-                unionMember6: (x) => x.Padding,
                 unionMember7: (_) => null
             );
         }
@@ -893,18 +893,17 @@ sealed class ElementalNodeNonChannelConverter : JsonConverter<ElementalNodeNonCh
                                 || property.Name == "loop"
                                 || property.Name == "ref"
                                 || property.Name == "align"
-                                || property.Name == "bold"
-                                || property.Name == "color"
+                                || property.Name == "background_color"
+                                || property.Name == "border_color"
+                                || property.Name == "border_size"
                                 || property.Name == "content"
                                 || property.Name == "elements"
                                 || property.Name == "font_size"
                                 || property.Name == "format"
-                                || property.Name == "italic"
                                 || property.Name == "line_height"
                                 || property.Name == "locales"
-                                || property.Name == "strikethrough"
+                                || property.Name == "padding"
                                 || property.Name == "text_style"
-                                || property.Name == "underline"
                                 || property.Name == "type"
                         )
                         : 0;
@@ -1072,29 +1071,42 @@ public sealed record class UnionMember0 : JsonModel
     }
 
     /// <summary>
-    /// Apply bold to the text
+    /// A background color for the text block. Any valid CSS color value.
     /// </summary>
-    public string? Bold
+    public string? BackgroundColor
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("bold");
+            return this._rawData.GetNullableClass<string>("background_color");
         }
-        init { this._rawData.Set("bold", value); }
+        init { this._rawData.Set("background_color", value); }
     }
 
     /// <summary>
-    /// Specifies the color of text. Can be any valid css color value
+    /// A border color for the text block. Any valid CSS color value.
     /// </summary>
-    public string? Color
+    public string? BorderColor
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("color");
+            return this._rawData.GetNullableClass<string>("border_color");
         }
-        init { this._rawData.Set("color", value); }
+        init { this._rawData.Set("border_color", value); }
+    }
+
+    /// <summary>
+    /// The border width for the text block, e.g. `1px`.
+    /// </summary>
+    public string? BorderSize
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("border_size");
+        }
+        init { this._rawData.Set("border_size", value); }
     }
 
     /// <summary>
@@ -1167,19 +1179,6 @@ public sealed record class UnionMember0 : JsonModel
     }
 
     /// <summary>
-    /// Apply italics to the text
-    /// </summary>
-    public string? Italic
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("italic");
-        }
-        init { this._rawData.Set("italic", value); }
-    }
-
-    /// <summary>
     /// CSS line height for this text block, as a px value or a unitless multiplier,
     /// e.g. `24px` or `1.5`. Email only.
     /// </summary>
@@ -1214,16 +1213,16 @@ public sealed record class UnionMember0 : JsonModel
     }
 
     /// <summary>
-    /// Apply a strike through the text
+    /// CSS padding for the text block, e.g. `8px 16px`.
     /// </summary>
-    public string? Strikethrough
+    public string? Padding
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("strikethrough");
+            return this._rawData.GetNullableClass<string>("padding");
         }
-        init { this._rawData.Set("strikethrough", value); }
+        init { this._rawData.Set("padding", value); }
     }
 
     public ApiEnum<string, TextStyle>? TextStyle
@@ -1242,19 +1241,6 @@ public sealed record class UnionMember0 : JsonModel
 
             this._rawData.Set("text_style", value);
         }
-    }
-
-    /// <summary>
-    /// Apply an underline to the text
-    /// </summary>
-    public string? Underline
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("underline");
-        }
-        init { this._rawData.Set("underline", value); }
     }
 
     public required ApiEnum<string, UnionMember0IntersectionMember1Type> Type
@@ -1277,18 +1263,17 @@ public sealed record class UnionMember0 : JsonModel
             Loop = unionMember0.Loop,
             Ref = unionMember0.Ref,
             Align = unionMember0.Align,
-            Bold = unionMember0.Bold,
-            Color = unionMember0.Color,
+            BackgroundColor = unionMember0.BackgroundColor,
+            BorderColor = unionMember0.BorderColor,
+            BorderSize = unionMember0.BorderSize,
             Content = unionMember0.Content,
             Elements = unionMember0.Elements,
             FontSize = unionMember0.FontSize,
             Format = unionMember0.Format,
-            Italic = unionMember0.Italic,
             LineHeight = unionMember0.LineHeight,
             Locales = unionMember0.Locales,
-            Strikethrough = unionMember0.Strikethrough,
+            Padding = unionMember0.Padding,
             TextStyle = unionMember0.TextStyle,
-            Underline = unionMember0.Underline,
         };
 
     /// <inheritdoc/>
@@ -1299,8 +1284,9 @@ public sealed record class UnionMember0 : JsonModel
         _ = this.Loop;
         _ = this.Ref;
         this.Align?.Validate();
-        _ = this.Bold;
-        _ = this.Color;
+        _ = this.BackgroundColor;
+        _ = this.BorderColor;
+        _ = this.BorderSize;
         _ = this.Content;
         foreach (var item in this.Elements ?? [])
         {
@@ -1308,7 +1294,6 @@ public sealed record class UnionMember0 : JsonModel
         }
         _ = this.FontSize;
         this.Format?.Validate();
-        _ = this.Italic;
         _ = this.LineHeight;
         if (this.Locales != null)
         {
@@ -1317,9 +1302,8 @@ public sealed record class UnionMember0 : JsonModel
                 item.Validate();
             }
         }
-        _ = this.Strikethrough;
+        _ = this.Padding;
         this.TextStyle?.Validate();
-        _ = this.Underline;
         this.Type.Validate();
     }
 

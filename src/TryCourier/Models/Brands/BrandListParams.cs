@@ -31,6 +31,27 @@ public record class BrandListParams : ParamsBase
         init { this._rawQueryData.Set("cursor", value); }
     }
 
+    /// <summary>
+    /// The number of brands to return per page. Defaults to 100, which is also the maximum.
+    /// </summary>
+    public long? Limit
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableStruct<long>("limit");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawQueryData.Set("limit", value);
+        }
+    }
+
     public BrandListParams() { }
 
 #pragma warning disable CS8618

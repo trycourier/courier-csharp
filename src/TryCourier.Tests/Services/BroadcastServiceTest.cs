@@ -109,8 +109,9 @@ public class BroadcastServiceTest : TestBase
                             Loop = "loop",
                             Ref = "ref",
                             Align = Align.Left,
-                            Bold = "bold",
-                            Color = "color",
+                            BackgroundColor = "background_color",
+                            BorderColor = "border_color",
+                            BorderSize = "border_size",
                             Content = "Hello! Check out our spring sale.",
                             Elements =
                             [
@@ -134,7 +135,6 @@ public class BroadcastServiceTest : TestBase
                             ],
                             FontSize = "font_size",
                             Format = Format.Markdown,
-                            Italic = "italic",
                             LineHeight = "line_height",
                             Locales = new Dictionary<string, LocalesItem>()
                             {
@@ -160,9 +160,8 @@ public class BroadcastServiceTest : TestBase
                                     }
                                 },
                             },
-                            Strikethrough = "strikethrough",
+                            Padding = "padding",
                             TextStyle = TextStyle.Text,
-                            Underline = "underline",
                             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                         },
                     ],

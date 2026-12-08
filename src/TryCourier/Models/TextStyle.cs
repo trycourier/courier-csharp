@@ -11,6 +11,7 @@ public enum TextStyle
     Text,
     H1,
     H2,
+    H3,
     Subtext,
 }
 
@@ -27,6 +28,7 @@ sealed class TextStyleConverter : JsonConverter<TextStyle>
             "text" => TextStyle.Text,
             "h1" => TextStyle.H1,
             "h2" => TextStyle.H2,
+            "h3" => TextStyle.H3,
             "subtext" => TextStyle.Subtext,
             _ => (TextStyle)(-1),
         };
@@ -45,6 +47,7 @@ sealed class TextStyleConverter : JsonConverter<TextStyle>
                 TextStyle.Text => "text",
                 TextStyle.H1 => "h1",
                 TextStyle.H2 => "h2",
+                TextStyle.H3 => "h3",
                 TextStyle.Subtext => "subtext",
                 _ => throw new CourierInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
