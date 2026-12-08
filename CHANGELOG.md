@@ -1,5 +1,13 @@
 # Changelog
 
+## [8.5.2](https://github.com/trycourier/courier-csharp/compare/v8.5.1...v8.5.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **api:** accept full alignment on text elements ([#174](https://github.com/trycourier/courier-csharp/issues/174)) ([f9489bd](https://github.com/trycourier/courier-csharp/commit/f9489bd1785f1c33305f54c48c96669bfefcf692))
+* **api:** match text element fields and list limits to what the API accepts ([#172](https://github.com/trycourier/courier-csharp/issues/172)) ([af065dc](https://github.com/trycourier/courier-csharp/commit/af065dc5759fd50c91ec4129b75da0b06205a9ce))
+
 ## [8.5.1](https://github.com/trycourier/courier-csharp/compare/v8.5.0...v8.5.1) (2026-12-07)
 
 
