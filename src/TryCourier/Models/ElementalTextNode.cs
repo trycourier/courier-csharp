@@ -605,6 +605,7 @@ public enum Align
     Left,
     Center,
     Right,
+    Full,
 }
 
 sealed class AlignConverter : JsonConverter<Align>
@@ -620,6 +621,7 @@ sealed class AlignConverter : JsonConverter<Align>
             "left" => Align.Left,
             "center" => Align.Center,
             "right" => Align.Right,
+            "full" => Align.Full,
             _ => (Align)(-1),
         };
     }
@@ -633,6 +635,7 @@ sealed class AlignConverter : JsonConverter<Align>
                 Align.Left => "left",
                 Align.Center => "center",
                 Align.Right => "right",
+                Align.Full => "full",
                 _ => throw new CourierInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
