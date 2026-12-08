@@ -1826,6 +1826,7 @@ public class AlignTest : TestBase
     [InlineData(Align.Left)]
     [InlineData(Align.Center)]
     [InlineData(Align.Right)]
+    [InlineData(Align.Full)]
     public void Validation_Works(Align rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -1849,6 +1850,7 @@ public class AlignTest : TestBase
     [InlineData(Align.Left)]
     [InlineData(Align.Center)]
     [InlineData(Align.Right)]
+    [InlineData(Align.Full)]
     public void SerializationRoundtrip_Works(Align rawValue)
     {
         // force implicit conversion because Theory can't do that for us
