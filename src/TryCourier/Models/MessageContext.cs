@@ -11,7 +11,8 @@ namespace TryCourier.Models;
 public sealed record class MessageContext : JsonModel
 {
     /// <summary>
-    /// Tenant id used to load brand/default preferences/context.
+    /// Tenant id used to load brand/default preferences/context. Also selects the
+    /// tenant whose template a `tenant/&lt;template_id&gt;` send renders.
     /// </summary>
     public string? TenantID
     {

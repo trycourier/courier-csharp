@@ -12,12 +12,12 @@ public class ScheduleListInstancesParamsTest : TestBase
         {
             ScheduleID = "schedule_id",
             Cursor = "cursor",
-            Limit = 100,
+            Limit = 1,
         };
 
         string expectedScheduleID = "schedule_id";
         string expectedCursor = "cursor";
-        long expectedLimit = 100;
+        long expectedLimit = 1;
 
         Assert.Equal(expectedScheduleID, parameters.ScheduleID);
         Assert.Equal(expectedCursor, parameters.Cursor);
@@ -60,7 +60,7 @@ public class ScheduleListInstancesParamsTest : TestBase
         {
             ScheduleID = "schedule_id",
             Cursor = "cursor",
-            Limit = 100,
+            Limit = 1,
         };
 
         var url = parameters.Url(new() { ApiKey = "My API Key" });
@@ -68,7 +68,7 @@ public class ScheduleListInstancesParamsTest : TestBase
         Assert.True(
             TestBase.UrisEqual(
                 new Uri(
-                    "https://api.courier.com/digests/schedules/schedule_id/instances?cursor=cursor&limit=100"
+                    "https://api.courier.com/digests/schedules/schedule_id/instances?cursor=cursor&limit=1"
                 ),
                 url
             )
@@ -82,7 +82,7 @@ public class ScheduleListInstancesParamsTest : TestBase
         {
             ScheduleID = "schedule_id",
             Cursor = "cursor",
-            Limit = 100,
+            Limit = 1,
         };
 
         ScheduleListInstancesParams copied = new(parameters);

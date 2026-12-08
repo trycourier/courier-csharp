@@ -53,6 +53,28 @@ public record class NotificationListParams : ParamsBase
     }
 
     /// <summary>
+    /// The number of templates to return per page. Defaults to 25, with a maximum
+    /// of 100.
+    /// </summary>
+    public long? Limit
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableStruct<long>("limit");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawQueryData.Set("limit", value);
+        }
+    }
+
+    /// <summary>
     /// Include template notes in the response. Only applies to legacy templates.
     /// </summary>
     public bool? Notes

@@ -26,8 +26,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -51,7 +52,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -77,9 +77,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -131,8 +130,9 @@ public class ElementalChannelNodeTest : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -156,7 +156,6 @@ public class ElementalChannelNodeTest : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -182,9 +181,8 @@ public class ElementalChannelNodeTest : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = UnionMember0IntersectionMember1Type.Text,
             },
         ];
@@ -278,8 +276,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -303,7 +302,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -329,9 +327,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -397,8 +394,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -422,7 +420,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -448,9 +445,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -509,8 +505,9 @@ public class ElementalChannelNodeTest : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -534,7 +531,6 @@ public class ElementalChannelNodeTest : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -560,9 +556,8 @@ public class ElementalChannelNodeTest : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = UnionMember0IntersectionMember1Type.Text,
             },
         ];
@@ -656,8 +651,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -681,7 +677,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -707,9 +702,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -768,8 +762,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -793,7 +788,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -819,9 +813,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -881,8 +874,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -906,7 +900,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -932,9 +925,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -993,8 +985,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1018,7 +1011,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1044,9 +1036,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -1109,8 +1100,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1134,7 +1126,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1160,9 +1151,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -1329,8 +1319,9 @@ public class ElementalChannelNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1354,7 +1345,6 @@ public class ElementalChannelNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1380,9 +1370,8 @@ public class ElementalChannelNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -1443,8 +1432,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1468,7 +1458,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1494,9 +1483,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -1544,8 +1532,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -1569,7 +1558,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -1595,9 +1583,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = UnionMember0IntersectionMember1Type.Text,
             },
         ];
@@ -1678,8 +1665,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1703,7 +1691,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1729,9 +1716,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -1793,8 +1779,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -1818,7 +1805,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -1844,9 +1830,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -1901,8 +1886,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                 Loop = "loop",
                 Ref = "ref",
                 Align = Align.Left,
-                Bold = "bold",
-                Color = "color",
+                BackgroundColor = "background_color",
+                BorderColor = "border_color",
+                BorderSize = "border_size",
                 Content = "content",
                 Elements =
                 [
@@ -1926,7 +1912,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                 ],
                 FontSize = "font_size",
                 Format = Format.Markdown,
-                Italic = "italic",
                 LineHeight = "line_height",
                 Locales = new Dictionary<string, LocalesItem>()
                 {
@@ -1952,9 +1937,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                         }
                     },
                 },
-                Strikethrough = "strikethrough",
+                Padding = "padding",
                 TextStyle = TextStyle.Text,
-                Underline = "underline",
                 Type = UnionMember0IntersectionMember1Type.Text,
             },
         ];
@@ -2035,8 +2019,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2060,7 +2045,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2086,9 +2070,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -2143,8 +2126,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2168,7 +2152,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2194,9 +2177,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -2252,8 +2234,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2277,7 +2260,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2303,9 +2285,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -2360,8 +2341,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2385,7 +2367,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2411,9 +2392,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -2472,8 +2452,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2497,7 +2478,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2523,9 +2503,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -2664,8 +2643,9 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -2689,7 +2669,6 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -2715,9 +2694,8 @@ public class ElementalChannelNodeIntersectionMember1Test : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],

@@ -83,17 +83,53 @@ public record class ElementalNode : ModelBase
         }
     }
 
-    public string? Color
+    public string? BackgroundColor
     {
         get
         {
             return Match<string?>(
-                textNodeWithType: (x) => x.Color,
+                textNodeWithType: (x) => x.BackgroundColor,
                 metaNodeWithType: (_) => null,
                 channelNodeWithType: (_) => null,
                 imageNodeWithType: (_) => null,
+                actionNodeWithType: (x) => x.BackgroundColor,
+                dividerNodeWithType: (_) => null,
+                quoteNodeWithType: (_) => null,
+                listNodeWithType: (_) => null,
+                htmlNodeWithType: (_) => null
+            );
+        }
+    }
+
+    public string? BorderColor
+    {
+        get
+        {
+            return Match<string?>(
+                textNodeWithType: (x) => x.BorderColor,
+                metaNodeWithType: (_) => null,
+                channelNodeWithType: (_) => null,
+                imageNodeWithType: (x) => x.BorderColor,
                 actionNodeWithType: (_) => null,
-                dividerNodeWithType: (x) => x.Color,
+                dividerNodeWithType: (_) => null,
+                quoteNodeWithType: (x) => x.BorderColor,
+                listNodeWithType: (_) => null,
+                htmlNodeWithType: (_) => null
+            );
+        }
+    }
+
+    public string? BorderSize
+    {
+        get
+        {
+            return Match<string?>(
+                textNodeWithType: (x) => x.BorderSize,
+                metaNodeWithType: (_) => null,
+                channelNodeWithType: (_) => null,
+                imageNodeWithType: (x) => x.BorderSize,
+                actionNodeWithType: (x) => x.BorderSize,
+                dividerNodeWithType: (_) => null,
                 quoteNodeWithType: (_) => null,
                 listNodeWithType: (_) => null,
                 htmlNodeWithType: (_) => null
@@ -173,30 +209,12 @@ public record class ElementalNode : ModelBase
         }
     }
 
-    public ApiEnum<string, TextStyle>? TextStyle
-    {
-        get
-        {
-            return Match<ApiEnum<string, TextStyle>?>(
-                textNodeWithType: (x) => x.TextStyle,
-                metaNodeWithType: (_) => null,
-                channelNodeWithType: (_) => null,
-                imageNodeWithType: (_) => null,
-                actionNodeWithType: (_) => null,
-                dividerNodeWithType: (_) => null,
-                quoteNodeWithType: (x) => x.TextStyle,
-                listNodeWithType: (_) => null,
-                htmlNodeWithType: (_) => null
-            );
-        }
-    }
-
     public string? Padding
     {
         get
         {
             return Match<string?>(
-                textNodeWithType: (_) => null,
+                textNodeWithType: (x) => x.Padding,
                 metaNodeWithType: (_) => null,
                 channelNodeWithType: (x) => x.Padding,
                 imageNodeWithType: (x) => x.Padding,
@@ -209,36 +227,18 @@ public record class ElementalNode : ModelBase
         }
     }
 
-    public string? BorderColor
+    public ApiEnum<string, TextStyle>? TextStyle
     {
         get
         {
-            return Match<string?>(
-                textNodeWithType: (_) => null,
+            return Match<ApiEnum<string, TextStyle>?>(
+                textNodeWithType: (x) => x.TextStyle,
                 metaNodeWithType: (_) => null,
                 channelNodeWithType: (_) => null,
-                imageNodeWithType: (x) => x.BorderColor,
+                imageNodeWithType: (_) => null,
                 actionNodeWithType: (_) => null,
                 dividerNodeWithType: (_) => null,
-                quoteNodeWithType: (x) => x.BorderColor,
-                listNodeWithType: (_) => null,
-                htmlNodeWithType: (_) => null
-            );
-        }
-    }
-
-    public string? BorderSize
-    {
-        get
-        {
-            return Match<string?>(
-                textNodeWithType: (_) => null,
-                metaNodeWithType: (_) => null,
-                channelNodeWithType: (_) => null,
-                imageNodeWithType: (x) => x.BorderSize,
-                actionNodeWithType: (x) => x.BorderSize,
-                dividerNodeWithType: (_) => null,
-                quoteNodeWithType: (_) => null,
+                quoteNodeWithType: (x) => x.TextStyle,
                 listNodeWithType: (_) => null,
                 htmlNodeWithType: (_) => null
             );
@@ -964,18 +964,17 @@ sealed class ElementalNodeConverter : JsonConverter<ElementalNode>
                                 || property.Name == "loop"
                                 || property.Name == "ref"
                                 || property.Name == "align"
-                                || property.Name == "bold"
-                                || property.Name == "color"
+                                || property.Name == "background_color"
+                                || property.Name == "border_color"
+                                || property.Name == "border_size"
                                 || property.Name == "content"
                                 || property.Name == "elements"
                                 || property.Name == "font_size"
                                 || property.Name == "format"
-                                || property.Name == "italic"
                                 || property.Name == "line_height"
                                 || property.Name == "locales"
-                                || property.Name == "strikethrough"
+                                || property.Name == "padding"
                                 || property.Name == "text_style"
-                                || property.Name == "underline"
                                 || property.Name == "type"
                         )
                         : 0;

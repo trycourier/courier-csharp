@@ -84,29 +84,42 @@ public sealed record class ElementalTextNode : JsonModel
     }
 
     /// <summary>
-    /// Apply bold to the text
+    /// A background color for the text block. Any valid CSS color value.
     /// </summary>
-    public string? Bold
+    public string? BackgroundColor
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("bold");
+            return this._rawData.GetNullableClass<string>("background_color");
         }
-        init { this._rawData.Set("bold", value); }
+        init { this._rawData.Set("background_color", value); }
     }
 
     /// <summary>
-    /// Specifies the color of text. Can be any valid css color value
+    /// A border color for the text block. Any valid CSS color value.
     /// </summary>
-    public string? Color
+    public string? BorderColor
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("color");
+            return this._rawData.GetNullableClass<string>("border_color");
         }
-        init { this._rawData.Set("color", value); }
+        init { this._rawData.Set("border_color", value); }
+    }
+
+    /// <summary>
+    /// The border width for the text block, e.g. `1px`.
+    /// </summary>
+    public string? BorderSize
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("border_size");
+        }
+        init { this._rawData.Set("border_size", value); }
     }
 
     /// <summary>
@@ -179,19 +192,6 @@ public sealed record class ElementalTextNode : JsonModel
     }
 
     /// <summary>
-    /// Apply italics to the text
-    /// </summary>
-    public string? Italic
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("italic");
-        }
-        init { this._rawData.Set("italic", value); }
-    }
-
-    /// <summary>
     /// CSS line height for this text block, as a px value or a unitless multiplier,
     /// e.g. `24px` or `1.5`. Email only.
     /// </summary>
@@ -226,16 +226,16 @@ public sealed record class ElementalTextNode : JsonModel
     }
 
     /// <summary>
-    /// Apply a strike through the text
+    /// CSS padding for the text block, e.g. `8px 16px`.
     /// </summary>
-    public string? Strikethrough
+    public string? Padding
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("strikethrough");
+            return this._rawData.GetNullableClass<string>("padding");
         }
-        init { this._rawData.Set("strikethrough", value); }
+        init { this._rawData.Set("padding", value); }
     }
 
     public ApiEnum<string, TextStyle>? TextStyle
@@ -256,19 +256,6 @@ public sealed record class ElementalTextNode : JsonModel
         }
     }
 
-    /// <summary>
-    /// Apply an underline to the text
-    /// </summary>
-    public string? Underline
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("underline");
-        }
-        init { this._rawData.Set("underline", value); }
-    }
-
     public static implicit operator ElementalBaseNode(ElementalTextNode elementalTextNode) =>
         new()
         {
@@ -286,8 +273,9 @@ public sealed record class ElementalTextNode : JsonModel
         _ = this.Loop;
         _ = this.Ref;
         this.Align?.Validate();
-        _ = this.Bold;
-        _ = this.Color;
+        _ = this.BackgroundColor;
+        _ = this.BorderColor;
+        _ = this.BorderSize;
         _ = this.Content;
         foreach (var item in this.Elements ?? [])
         {
@@ -295,7 +283,6 @@ public sealed record class ElementalTextNode : JsonModel
         }
         _ = this.FontSize;
         this.Format?.Validate();
-        _ = this.Italic;
         _ = this.LineHeight;
         if (this.Locales != null)
         {
@@ -304,9 +291,8 @@ public sealed record class ElementalTextNode : JsonModel
                 item.Validate();
             }
         }
-        _ = this.Strikethrough;
+        _ = this.Padding;
         this.TextStyle?.Validate();
-        _ = this.Underline;
     }
 
     public ElementalTextNode() { }
@@ -376,29 +362,42 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
     }
 
     /// <summary>
-    /// Apply bold to the text
+    /// A background color for the text block. Any valid CSS color value.
     /// </summary>
-    public string? Bold
+    public string? BackgroundColor
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("bold");
+            return this._rawData.GetNullableClass<string>("background_color");
         }
-        init { this._rawData.Set("bold", value); }
+        init { this._rawData.Set("background_color", value); }
     }
 
     /// <summary>
-    /// Specifies the color of text. Can be any valid css color value
+    /// A border color for the text block. Any valid CSS color value.
     /// </summary>
-    public string? Color
+    public string? BorderColor
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("color");
+            return this._rawData.GetNullableClass<string>("border_color");
         }
-        init { this._rawData.Set("color", value); }
+        init { this._rawData.Set("border_color", value); }
+    }
+
+    /// <summary>
+    /// The border width for the text block, e.g. `1px`.
+    /// </summary>
+    public string? BorderSize
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("border_size");
+        }
+        init { this._rawData.Set("border_size", value); }
     }
 
     /// <summary>
@@ -471,19 +470,6 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
     }
 
     /// <summary>
-    /// Apply italics to the text
-    /// </summary>
-    public string? Italic
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("italic");
-        }
-        init { this._rawData.Set("italic", value); }
-    }
-
-    /// <summary>
     /// CSS line height for this text block, as a px value or a unitless multiplier,
     /// e.g. `24px` or `1.5`. Email only.
     /// </summary>
@@ -518,16 +504,16 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
     }
 
     /// <summary>
-    /// Apply a strike through the text
+    /// CSS padding for the text block, e.g. `8px 16px`.
     /// </summary>
-    public string? Strikethrough
+    public string? Padding
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("strikethrough");
+            return this._rawData.GetNullableClass<string>("padding");
         }
-        init { this._rawData.Set("strikethrough", value); }
+        init { this._rawData.Set("padding", value); }
     }
 
     /// <summary>
@@ -543,25 +529,13 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
         init { this._rawData.Set("text_style", value); }
     }
 
-    /// <summary>
-    /// Apply an underline to the text
-    /// </summary>
-    public string? Underline
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("underline");
-        }
-        init { this._rawData.Set("underline", value); }
-    }
-
     /// <inheritdoc/>
     public override void Validate()
     {
         this.Align?.Validate();
-        _ = this.Bold;
-        _ = this.Color;
+        _ = this.BackgroundColor;
+        _ = this.BorderColor;
+        _ = this.BorderSize;
         _ = this.Content;
         foreach (var item in this.Elements ?? [])
         {
@@ -569,7 +543,6 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
         }
         _ = this.FontSize;
         this.Format?.Validate();
-        _ = this.Italic;
         _ = this.LineHeight;
         if (this.Locales != null)
         {
@@ -578,9 +551,8 @@ public sealed record class ElementalTextNodeIntersectionMember1 : JsonModel
                 item.Validate();
             }
         }
-        _ = this.Strikethrough;
+        _ = this.Padding;
         this.TextStyle?.Validate();
-        _ = this.Underline;
     }
 
     public ElementalTextNodeIntersectionMember1() { }

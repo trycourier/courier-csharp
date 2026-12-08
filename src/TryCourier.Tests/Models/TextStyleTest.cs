@@ -11,6 +11,7 @@ public class TextStyleTest : TestBase
     [InlineData(TextStyle.Text)]
     [InlineData(TextStyle.H1)]
     [InlineData(TextStyle.H2)]
+    [InlineData(TextStyle.H3)]
     [InlineData(TextStyle.Subtext)]
     public void Validation_Works(TextStyle rawValue)
     {
@@ -35,6 +36,7 @@ public class TextStyleTest : TestBase
     [InlineData(TextStyle.Text)]
     [InlineData(TextStyle.H1)]
     [InlineData(TextStyle.H2)]
+    [InlineData(TextStyle.H3)]
     [InlineData(TextStyle.Subtext)]
     public void SerializationRoundtrip_Works(TextStyle rawValue)
     {

@@ -80,8 +80,9 @@ public class TemplateServiceTest : TestBase
                                         Loop = "loop",
                                         Ref = "ref",
                                         Align = Align.Left,
-                                        Bold = "bold",
-                                        Color = "color",
+                                        BackgroundColor = "background_color",
+                                        BorderColor = "border_color",
+                                        BorderSize = "border_size",
                                         Content = "Hello {{name}}",
                                         Elements =
                                         [
@@ -105,7 +106,6 @@ public class TemplateServiceTest : TestBase
                                         ],
                                         FontSize = "font_size",
                                         Format = Format.Markdown,
-                                        Italic = "italic",
                                         LineHeight = "line_height",
                                         Locales = new Dictionary<string, LocalesItem>()
                                         {
@@ -139,9 +139,8 @@ public class TemplateServiceTest : TestBase
                                                 }
                                             },
                                         },
-                                        Strikethrough = "strikethrough",
+                                        Padding = "padding",
                                         TextStyle = TextStyle.Text,
-                                        Underline = "underline",
                                         Type = UnionMember0IntersectionMember1Type.Text,
                                     },
                                 ],

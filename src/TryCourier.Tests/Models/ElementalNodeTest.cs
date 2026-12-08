@@ -17,8 +17,9 @@ public class ElementalNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -42,7 +43,6 @@ public class ElementalNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -68,9 +68,8 @@ public class ElementalNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
         };
         value.Validate();
@@ -109,8 +108,9 @@ public class ElementalNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -134,7 +134,6 @@ public class ElementalNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -160,9 +159,8 @@ public class ElementalNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],
@@ -471,8 +469,9 @@ public class ElementalNodeTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -496,7 +495,6 @@ public class ElementalNodeTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -522,9 +520,8 @@ public class ElementalNodeTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = ElementalTextNodeWithTypeIntersectionMember1Type.Text,
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
@@ -575,8 +572,9 @@ public class ElementalNodeTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -600,7 +598,6 @@ public class ElementalNodeTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, LocalesItem>()
                     {
@@ -626,9 +623,8 @@ public class ElementalNodeTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = TextStyle.Text,
-                    Underline = "underline",
                     Type = UnionMember0IntersectionMember1Type.Text,
                 },
             ],

@@ -11,12 +11,12 @@ public class TenantListParamsTest : TestBase
         var parameters = new TenantListParams
         {
             Cursor = "cursor",
-            Limit = 0,
+            Limit = 1,
             ParentTenantID = "parent_tenant_id",
         };
 
         string expectedCursor = "cursor";
-        long expectedLimit = 0;
+        long expectedLimit = 1;
         string expectedParentTenantID = "parent_tenant_id";
 
         Assert.Equal(expectedCursor, parameters.Cursor);
@@ -61,7 +61,7 @@ public class TenantListParamsTest : TestBase
         TenantListParams parameters = new()
         {
             Cursor = "cursor",
-            Limit = 0,
+            Limit = 1,
             ParentTenantID = "parent_tenant_id",
         };
 
@@ -70,7 +70,7 @@ public class TenantListParamsTest : TestBase
         Assert.True(
             TestBase.UrisEqual(
                 new Uri(
-                    "https://api.courier.com/tenants?cursor=cursor&limit=0&parent_tenant_id=parent_tenant_id"
+                    "https://api.courier.com/tenants?cursor=cursor&limit=1&parent_tenant_id=parent_tenant_id"
                 ),
                 url
             )
@@ -83,7 +83,7 @@ public class TenantListParamsTest : TestBase
         var parameters = new TenantListParams
         {
             Cursor = "cursor",
-            Limit = 0,
+            Limit = 1,
             ParentTenantID = "parent_tenant_id",
         };
 

@@ -3055,8 +3055,9 @@ public class ContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Models::Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -3080,7 +3081,6 @@ public class ContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Models::Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, Models::LocalesItem>()
                     {
@@ -3106,9 +3106,8 @@ public class ContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = Models::TextStyle.Text,
-                    Underline = "underline",
                     Type = Models::ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],
@@ -3145,8 +3144,9 @@ public class ContentTest : TestBase
                     Loop = "loop",
                     Ref = "ref",
                     Align = Models::Align.Left,
-                    Bold = "bold",
-                    Color = "color",
+                    BackgroundColor = "background_color",
+                    BorderColor = "border_color",
+                    BorderSize = "border_size",
                     Content = "content",
                     Elements =
                     [
@@ -3170,7 +3170,6 @@ public class ContentTest : TestBase
                     ],
                     FontSize = "font_size",
                     Format = Models::Format.Markdown,
-                    Italic = "italic",
                     LineHeight = "line_height",
                     Locales = new Dictionary<string, Models::LocalesItem>()
                     {
@@ -3196,9 +3195,8 @@ public class ContentTest : TestBase
                             }
                         },
                     },
-                    Strikethrough = "strikethrough",
+                    Padding = "padding",
                     TextStyle = Models::TextStyle.Text,
-                    Underline = "underline",
                     Type = Models::ElementalTextNodeWithTypeIntersectionMember1Type.Text,
                 },
             ],

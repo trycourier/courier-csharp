@@ -18,8 +18,9 @@ public class ElementalNodeNonChannelTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -43,7 +44,6 @@ public class ElementalNodeNonChannelTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -69,9 +69,8 @@ public class ElementalNodeNonChannelTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
         value.Validate();
@@ -359,8 +358,9 @@ public class ElementalNodeNonChannelTest : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -384,7 +384,6 @@ public class ElementalNodeNonChannelTest : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -410,9 +409,8 @@ public class ElementalNodeNonChannelTest : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
@@ -751,8 +749,9 @@ public class UnionMember0Test : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -776,7 +775,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -802,9 +800,8 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
 
@@ -813,8 +810,9 @@ public class UnionMember0Test : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         ApiEnum<string, Align> expectedAlign = Align.Left;
-        string expectedBold = "bold";
-        string expectedColor = "color";
+        string expectedBackgroundColor = "background_color";
+        string expectedBorderColor = "border_color";
+        string expectedBorderSize = "border_size";
         string expectedContent = "content";
         List<ElementalTextContent> expectedElements =
         [
@@ -838,7 +836,6 @@ public class UnionMember0Test : TestBase
         ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
-        string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
         Dictionary<string, LocalesItem> expectedLocales = new()
         {
@@ -864,9 +861,8 @@ public class UnionMember0Test : TestBase
                 }
             },
         };
-        string expectedStrikethrough = "strikethrough";
+        string expectedPadding = "padding";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
-        string expectedUnderline = "underline";
         ApiEnum<string, UnionMember0IntersectionMember1Type> expectedType =
             UnionMember0IntersectionMember1Type.Text;
 
@@ -880,8 +876,9 @@ public class UnionMember0Test : TestBase
         Assert.Equal(expectedLoop, model.Loop);
         Assert.Equal(expectedRef, model.Ref);
         Assert.Equal(expectedAlign, model.Align);
-        Assert.Equal(expectedBold, model.Bold);
-        Assert.Equal(expectedColor, model.Color);
+        Assert.Equal(expectedBackgroundColor, model.BackgroundColor);
+        Assert.Equal(expectedBorderColor, model.BorderColor);
+        Assert.Equal(expectedBorderSize, model.BorderSize);
         Assert.Equal(expectedContent, model.Content);
         Assert.NotNull(model.Elements);
         Assert.Equal(expectedElements.Count, model.Elements.Count);
@@ -891,7 +888,6 @@ public class UnionMember0Test : TestBase
         }
         Assert.Equal(expectedFontSize, model.FontSize);
         Assert.Equal(expectedFormat, model.Format);
-        Assert.Equal(expectedItalic, model.Italic);
         Assert.Equal(expectedLineHeight, model.LineHeight);
         Assert.NotNull(model.Locales);
         Assert.Equal(expectedLocales.Count, model.Locales.Count);
@@ -901,9 +897,8 @@ public class UnionMember0Test : TestBase
 
             Assert.Equal(value, model.Locales[item.Key]);
         }
-        Assert.Equal(expectedStrikethrough, model.Strikethrough);
+        Assert.Equal(expectedPadding, model.Padding);
         Assert.Equal(expectedTextStyle, model.TextStyle);
-        Assert.Equal(expectedUnderline, model.Underline);
         Assert.Equal(expectedType, model.Type);
     }
 
@@ -917,8 +912,9 @@ public class UnionMember0Test : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -942,7 +938,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -968,9 +963,8 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
 
@@ -993,8 +987,9 @@ public class UnionMember0Test : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1018,7 +1013,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1044,9 +1038,8 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
 
@@ -1062,8 +1055,9 @@ public class UnionMember0Test : TestBase
         string expectedLoop = "loop";
         string expectedRef = "ref";
         ApiEnum<string, Align> expectedAlign = Align.Left;
-        string expectedBold = "bold";
-        string expectedColor = "color";
+        string expectedBackgroundColor = "background_color";
+        string expectedBorderColor = "border_color";
+        string expectedBorderSize = "border_size";
         string expectedContent = "content";
         List<ElementalTextContent> expectedElements =
         [
@@ -1087,7 +1081,6 @@ public class UnionMember0Test : TestBase
         ];
         string expectedFontSize = "font_size";
         ApiEnum<string, Format> expectedFormat = Format.Markdown;
-        string expectedItalic = "italic";
         string expectedLineHeight = "line_height";
         Dictionary<string, LocalesItem> expectedLocales = new()
         {
@@ -1113,9 +1106,8 @@ public class UnionMember0Test : TestBase
                 }
             },
         };
-        string expectedStrikethrough = "strikethrough";
+        string expectedPadding = "padding";
         ApiEnum<string, TextStyle> expectedTextStyle = TextStyle.Text;
-        string expectedUnderline = "underline";
         ApiEnum<string, UnionMember0IntersectionMember1Type> expectedType =
             UnionMember0IntersectionMember1Type.Text;
 
@@ -1129,8 +1121,9 @@ public class UnionMember0Test : TestBase
         Assert.Equal(expectedLoop, deserialized.Loop);
         Assert.Equal(expectedRef, deserialized.Ref);
         Assert.Equal(expectedAlign, deserialized.Align);
-        Assert.Equal(expectedBold, deserialized.Bold);
-        Assert.Equal(expectedColor, deserialized.Color);
+        Assert.Equal(expectedBackgroundColor, deserialized.BackgroundColor);
+        Assert.Equal(expectedBorderColor, deserialized.BorderColor);
+        Assert.Equal(expectedBorderSize, deserialized.BorderSize);
         Assert.Equal(expectedContent, deserialized.Content);
         Assert.NotNull(deserialized.Elements);
         Assert.Equal(expectedElements.Count, deserialized.Elements.Count);
@@ -1140,7 +1133,6 @@ public class UnionMember0Test : TestBase
         }
         Assert.Equal(expectedFontSize, deserialized.FontSize);
         Assert.Equal(expectedFormat, deserialized.Format);
-        Assert.Equal(expectedItalic, deserialized.Italic);
         Assert.Equal(expectedLineHeight, deserialized.LineHeight);
         Assert.NotNull(deserialized.Locales);
         Assert.Equal(expectedLocales.Count, deserialized.Locales.Count);
@@ -1150,9 +1142,8 @@ public class UnionMember0Test : TestBase
 
             Assert.Equal(value, deserialized.Locales[item.Key]);
         }
-        Assert.Equal(expectedStrikethrough, deserialized.Strikethrough);
+        Assert.Equal(expectedPadding, deserialized.Padding);
         Assert.Equal(expectedTextStyle, deserialized.TextStyle);
-        Assert.Equal(expectedUnderline, deserialized.Underline);
         Assert.Equal(expectedType, deserialized.Type);
     }
 
@@ -1166,8 +1157,9 @@ public class UnionMember0Test : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1191,7 +1183,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1217,9 +1208,8 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
 
@@ -1235,8 +1225,9 @@ public class UnionMember0Test : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1259,7 +1250,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1285,8 +1275,7 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
 
@@ -1307,8 +1296,9 @@ public class UnionMember0Test : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1331,7 +1321,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1357,8 +1346,7 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
 
@@ -1374,8 +1362,9 @@ public class UnionMember0Test : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1398,7 +1387,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1424,8 +1412,7 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
             Type = UnionMember0IntersectionMember1Type.Text,
 
             // Null should be interpreted as omitted for these properties
@@ -1451,8 +1438,9 @@ public class UnionMember0Test : TestBase
             If = "if",
             Loop = "loop",
             Ref = "ref",
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Elements =
             [
                 new()
@@ -1475,7 +1463,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1501,8 +1488,7 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
-            Underline = "underline",
+            Padding = "padding",
             Type = UnionMember0IntersectionMember1Type.Text,
 
             // Null should be interpreted as omitted for these properties
@@ -1533,26 +1519,24 @@ public class UnionMember0Test : TestBase
         Assert.False(model.RawData.ContainsKey("loop"));
         Assert.Null(model.Ref);
         Assert.False(model.RawData.ContainsKey("ref"));
-        Assert.Null(model.Bold);
-        Assert.False(model.RawData.ContainsKey("bold"));
-        Assert.Null(model.Color);
-        Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.BackgroundColor);
+        Assert.False(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.BorderColor);
+        Assert.False(model.RawData.ContainsKey("border_color"));
+        Assert.Null(model.BorderSize);
+        Assert.False(model.RawData.ContainsKey("border_size"));
         Assert.Null(model.Elements);
         Assert.False(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.False(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
         Assert.False(model.RawData.ContainsKey("format"));
-        Assert.Null(model.Italic);
-        Assert.False(model.RawData.ContainsKey("italic"));
         Assert.Null(model.LineHeight);
         Assert.False(model.RawData.ContainsKey("line_height"));
         Assert.Null(model.Locales);
         Assert.False(model.RawData.ContainsKey("locales"));
-        Assert.Null(model.Strikethrough);
-        Assert.False(model.RawData.ContainsKey("strikethrough"));
-        Assert.Null(model.Underline);
-        Assert.False(model.RawData.ContainsKey("underline"));
+        Assert.Null(model.Padding);
+        Assert.False(model.RawData.ContainsKey("padding"));
     }
 
     [Fact]
@@ -1583,16 +1567,15 @@ public class UnionMember0Test : TestBase
             If = null,
             Loop = null,
             Ref = null,
-            Bold = null,
-            Color = null,
+            BackgroundColor = null,
+            BorderColor = null,
+            BorderSize = null,
             Elements = null,
             FontSize = null,
             Format = null,
-            Italic = null,
             LineHeight = null,
             Locales = null,
-            Strikethrough = null,
-            Underline = null,
+            Padding = null,
         };
 
         Assert.Null(model.Channels);
@@ -1603,26 +1586,24 @@ public class UnionMember0Test : TestBase
         Assert.True(model.RawData.ContainsKey("loop"));
         Assert.Null(model.Ref);
         Assert.True(model.RawData.ContainsKey("ref"));
-        Assert.Null(model.Bold);
-        Assert.True(model.RawData.ContainsKey("bold"));
-        Assert.Null(model.Color);
-        Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.BackgroundColor);
+        Assert.True(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.BorderColor);
+        Assert.True(model.RawData.ContainsKey("border_color"));
+        Assert.Null(model.BorderSize);
+        Assert.True(model.RawData.ContainsKey("border_size"));
         Assert.Null(model.Elements);
         Assert.True(model.RawData.ContainsKey("elements"));
         Assert.Null(model.FontSize);
         Assert.True(model.RawData.ContainsKey("font_size"));
         Assert.Null(model.Format);
         Assert.True(model.RawData.ContainsKey("format"));
-        Assert.Null(model.Italic);
-        Assert.True(model.RawData.ContainsKey("italic"));
         Assert.Null(model.LineHeight);
         Assert.True(model.RawData.ContainsKey("line_height"));
         Assert.Null(model.Locales);
         Assert.True(model.RawData.ContainsKey("locales"));
-        Assert.Null(model.Strikethrough);
-        Assert.True(model.RawData.ContainsKey("strikethrough"));
-        Assert.Null(model.Underline);
-        Assert.True(model.RawData.ContainsKey("underline"));
+        Assert.Null(model.Padding);
+        Assert.True(model.RawData.ContainsKey("padding"));
     }
 
     [Fact]
@@ -1639,16 +1620,15 @@ public class UnionMember0Test : TestBase
             If = null,
             Loop = null,
             Ref = null,
-            Bold = null,
-            Color = null,
+            BackgroundColor = null,
+            BorderColor = null,
+            BorderSize = null,
             Elements = null,
             FontSize = null,
             Format = null,
-            Italic = null,
             LineHeight = null,
             Locales = null,
-            Strikethrough = null,
-            Underline = null,
+            Padding = null,
         };
 
         model.Validate();
@@ -1664,8 +1644,9 @@ public class UnionMember0Test : TestBase
             Loop = "loop",
             Ref = "ref",
             Align = Align.Left,
-            Bold = "bold",
-            Color = "color",
+            BackgroundColor = "background_color",
+            BorderColor = "border_color",
+            BorderSize = "border_size",
             Content = "content",
             Elements =
             [
@@ -1689,7 +1670,6 @@ public class UnionMember0Test : TestBase
             ],
             FontSize = "font_size",
             Format = Format.Markdown,
-            Italic = "italic",
             LineHeight = "line_height",
             Locales = new Dictionary<string, LocalesItem>()
             {
@@ -1715,9 +1695,8 @@ public class UnionMember0Test : TestBase
                     }
                 },
             },
-            Strikethrough = "strikethrough",
+            Padding = "padding",
             TextStyle = TextStyle.Text,
-            Underline = "underline",
             Type = UnionMember0IntersectionMember1Type.Text,
         };
 
