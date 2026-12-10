@@ -41,6 +41,7 @@ public class TemplateReplaceParamsTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -122,6 +123,7 @@ public class TemplateReplaceParamsTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -213,6 +215,7 @@ public class TemplateReplaceParamsTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -302,6 +305,7 @@ public class TemplateReplaceParamsTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -394,6 +398,7 @@ public class TemplateReplaceParamsTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -486,6 +491,7 @@ public class TemplateReplaceParamsTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -576,6 +582,7 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -651,6 +658,7 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -741,6 +749,7 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -830,6 +839,7 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -912,6 +922,7 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1002,6 +1013,7 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -1085,6 +1097,7 @@ public class TemplateReplaceParamsNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -1232,6 +1245,7 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1300,6 +1314,7 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     {
                         Type = ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -1381,6 +1396,7 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1463,6 +1479,7 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1538,6 +1555,7 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                     {
                         Type = ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -1619,6 +1637,7 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1695,6 +1714,7 @@ public class TemplateReplaceParamsNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",

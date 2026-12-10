@@ -38,6 +38,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -117,6 +118,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -204,6 +206,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -297,6 +300,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -383,6 +387,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -470,6 +475,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -557,6 +563,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -644,6 +651,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -730,6 +738,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -820,6 +829,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -909,6 +919,7 @@ public class JourneyTemplateReplaceRequestTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -999,6 +1010,7 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -1074,6 +1086,7 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1166,6 +1179,7 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -1255,6 +1269,7 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -1337,6 +1352,7 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1429,6 +1445,7 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -1512,6 +1529,7 @@ public class JourneyTemplateReplaceRequestNotificationTest : TestBase
                             {
                                 Type = ElementalTextContentType.String,
                                 AltText = "alt_text",
+                                BackgroundColor = "background_color",
                                 Bold = true,
                                 Color = "color",
                                 Content = "content",
@@ -1661,6 +1679,7 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1729,6 +1748,7 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     {
                         Type = ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -1810,6 +1830,7 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1893,6 +1914,7 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1969,6 +1991,7 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                     {
                         Type = ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -2050,6 +2073,7 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -2126,6 +2150,7 @@ public class JourneyTemplateReplaceRequestNotificationContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",

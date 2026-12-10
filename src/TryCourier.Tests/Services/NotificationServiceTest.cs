@@ -54,6 +54,7 @@ public class NotificationServiceTest : TestBase
                                             {
                                                 Type = ElementalTextContentType.String,
                                                 AltText = "alt_text",
+                                                BackgroundColor = "background_color",
                                                 Bold = true,
                                                 Color = "color",
                                                 Content = "content",
@@ -267,6 +268,7 @@ public class NotificationServiceTest : TestBase
                                         {
                                             Type = ElementalTextContentType.String,
                                             AltText = "alt_text",
+                                            BackgroundColor = "background_color",
                                             Bold = true,
                                             Color = "color",
                                             Content = "content",
@@ -476,6 +478,7 @@ public class NotificationServiceTest : TestBase
                                             {
                                                 Type = ElementalTextContentType.String,
                                                 AltText = "alt_text",
+                                                BackgroundColor = "background_color",
                                                 Bold = true,
                                                 Color = "color",
                                                 Content = "content",

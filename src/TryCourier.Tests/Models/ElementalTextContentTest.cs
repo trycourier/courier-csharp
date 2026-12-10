@@ -14,6 +14,7 @@ public class ElementalTextContentTest : TestBase
         {
             Type = ElementalTextContentType.String,
             AltText = "alt_text",
+            BackgroundColor = "background_color",
             Bold = true,
             Color = "color",
             Content = "content",
@@ -30,6 +31,7 @@ public class ElementalTextContentTest : TestBase
 
         ApiEnum<string, ElementalTextContentType> expectedType = ElementalTextContentType.String;
         string expectedAltText = "alt_text";
+        string expectedBackgroundColor = "background_color";
         bool expectedBold = true;
         string expectedColor = "color";
         string expectedContent = "content";
@@ -45,6 +47,7 @@ public class ElementalTextContentTest : TestBase
 
         Assert.Equal(expectedType, model.Type);
         Assert.Equal(expectedAltText, model.AltText);
+        Assert.Equal(expectedBackgroundColor, model.BackgroundColor);
         Assert.Equal(expectedBold, model.Bold);
         Assert.Equal(expectedColor, model.Color);
         Assert.Equal(expectedContent, model.Content);
@@ -66,6 +69,7 @@ public class ElementalTextContentTest : TestBase
         {
             Type = ElementalTextContentType.String,
             AltText = "alt_text",
+            BackgroundColor = "background_color",
             Bold = true,
             Color = "color",
             Content = "content",
@@ -96,6 +100,7 @@ public class ElementalTextContentTest : TestBase
         {
             Type = ElementalTextContentType.String,
             AltText = "alt_text",
+            BackgroundColor = "background_color",
             Bold = true,
             Color = "color",
             Content = "content",
@@ -119,6 +124,7 @@ public class ElementalTextContentTest : TestBase
 
         ApiEnum<string, ElementalTextContentType> expectedType = ElementalTextContentType.String;
         string expectedAltText = "alt_text";
+        string expectedBackgroundColor = "background_color";
         bool expectedBold = true;
         string expectedColor = "color";
         string expectedContent = "content";
@@ -134,6 +140,7 @@ public class ElementalTextContentTest : TestBase
 
         Assert.Equal(expectedType, deserialized.Type);
         Assert.Equal(expectedAltText, deserialized.AltText);
+        Assert.Equal(expectedBackgroundColor, deserialized.BackgroundColor);
         Assert.Equal(expectedBold, deserialized.Bold);
         Assert.Equal(expectedColor, deserialized.Color);
         Assert.Equal(expectedContent, deserialized.Content);
@@ -155,6 +162,7 @@ public class ElementalTextContentTest : TestBase
         {
             Type = ElementalTextContentType.String,
             AltText = "alt_text",
+            BackgroundColor = "background_color",
             Bold = true,
             Color = "color",
             Content = "content",
@@ -179,6 +187,8 @@ public class ElementalTextContentTest : TestBase
 
         Assert.Null(model.AltText);
         Assert.False(model.RawData.ContainsKey("alt_text"));
+        Assert.Null(model.BackgroundColor);
+        Assert.False(model.RawData.ContainsKey("background_color"));
         Assert.Null(model.Bold);
         Assert.False(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
@@ -222,6 +232,7 @@ public class ElementalTextContentTest : TestBase
 
             // Null should be interpreted as omitted for these properties
             AltText = null,
+            BackgroundColor = null,
             Bold = null,
             Color = null,
             Content = null,
@@ -238,6 +249,8 @@ public class ElementalTextContentTest : TestBase
 
         Assert.Null(model.AltText);
         Assert.False(model.RawData.ContainsKey("alt_text"));
+        Assert.Null(model.BackgroundColor);
+        Assert.False(model.RawData.ContainsKey("background_color"));
         Assert.Null(model.Bold);
         Assert.False(model.RawData.ContainsKey("bold"));
         Assert.Null(model.Color);
@@ -273,6 +286,7 @@ public class ElementalTextContentTest : TestBase
 
             // Null should be interpreted as omitted for these properties
             AltText = null,
+            BackgroundColor = null,
             Bold = null,
             Color = null,
             Content = null,
@@ -297,6 +311,7 @@ public class ElementalTextContentTest : TestBase
         {
             Type = ElementalTextContentType.String,
             AltText = "alt_text",
+            BackgroundColor = "background_color",
             Bold = true,
             Color = "color",
             Content = "content",
