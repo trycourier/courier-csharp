@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.6.0](https://github.com/trycourier/courier-csharp/compare/v8.5.2...v8.6.0) (2026-12-10)
+
+
+### Features
+
+* **api:** add background_color to Elemental text runs ([#175](https://github.com/trycourier/courier-csharp/issues/175)) ([3e4ddae](https://github.com/trycourier/courier-csharp/commit/3e4ddae037ce7ca92abb322cc7affb423205cd85))
+
 ## [8.5.2](https://github.com/trycourier/courier-csharp/compare/v8.5.1...v8.5.2) (2026-12-08)
 
 
