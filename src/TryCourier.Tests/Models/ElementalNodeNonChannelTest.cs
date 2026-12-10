@@ -28,6 +28,7 @@ public class ElementalNodeNonChannelTest : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -368,6 +369,7 @@ public class ElementalNodeNonChannelTest : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -759,6 +761,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -820,6 +823,7 @@ public class UnionMember0Test : TestBase
             {
                 Type = ElementalTextContentType.String,
                 AltText = "alt_text",
+                BackgroundColor = "background_color",
                 Bold = true,
                 Color = "color",
                 Content = "content",
@@ -922,6 +926,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -997,6 +1002,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -1065,6 +1071,7 @@ public class UnionMember0Test : TestBase
             {
                 Type = ElementalTextContentType.String,
                 AltText = "alt_text",
+                BackgroundColor = "background_color",
                 Bold = true,
                 Color = "color",
                 Content = "content",
@@ -1167,6 +1174,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -1234,6 +1242,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -1305,6 +1314,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -1371,6 +1381,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -1447,6 +1458,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",
@@ -1654,6 +1666,7 @@ public class UnionMember0Test : TestBase
                 {
                     Type = ElementalTextContentType.String,
                     AltText = "alt_text",
+                    BackgroundColor = "background_color",
                     Bold = true,
                     Color = "color",
                     Content = "content",

@@ -55,6 +55,7 @@ public class TemplatePutContentParamsTest : TestBase
                                     {
                                         Type = ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -184,6 +185,7 @@ public class TemplatePutContentParamsTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -321,6 +323,7 @@ public class TemplatePutContentParamsTest : TestBase
                                     {
                                         Type = ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -458,6 +461,7 @@ public class TemplatePutContentParamsTest : TestBase
                                     {
                                         Type = ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -598,6 +602,7 @@ public class TemplatePutContentParamsTest : TestBase
                                     {
                                         Type = ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -741,6 +746,7 @@ public class TemplatePutContentParamsTest : TestBase
                                     {
                                         Type = ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -862,6 +868,7 @@ public class TemplatePutContentParamsContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -930,6 +937,7 @@ public class TemplatePutContentParamsContentTest : TestBase
                     {
                         Type = ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -1010,6 +1018,7 @@ public class TemplatePutContentParamsContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1092,6 +1101,7 @@ public class TemplatePutContentParamsContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1167,6 +1177,7 @@ public class TemplatePutContentParamsContentTest : TestBase
                     {
                         Type = ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -1247,6 +1258,7 @@ public class TemplatePutContentParamsContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1323,6 +1335,7 @@ public class TemplatePutContentParamsContentTest : TestBase
                         {
                             Type = ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",

@@ -47,6 +47,28 @@ public sealed record class ElementalTextContent : JsonModel
         }
     }
 
+    /// <summary>
+    /// CSS background color behind the run's text, such as `#FFF59D`. Use a hex,
+    /// `rgb()`, `hsl()`, or named color. Applies to email.
+    /// </summary>
+    public string? BackgroundColor
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("background_color");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("background_color", value);
+        }
+    }
+
     public bool? Bold
     {
         get
@@ -292,6 +314,7 @@ public sealed record class ElementalTextContent : JsonModel
     {
         this.Type.Validate();
         _ = this.AltText;
+        _ = this.BackgroundColor;
         _ = this.Bold;
         _ = this.Color;
         _ = this.Content;

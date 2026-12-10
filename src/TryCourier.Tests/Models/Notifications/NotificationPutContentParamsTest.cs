@@ -53,6 +53,7 @@ public class NotificationPutContentParamsTest : TestBase
                                     {
                                         Type = Models::ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -181,6 +182,7 @@ public class NotificationPutContentParamsTest : TestBase
                                 {
                                     Type = Models::ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
@@ -315,6 +317,7 @@ public class NotificationPutContentParamsTest : TestBase
                                     {
                                         Type = Models::ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -451,6 +454,7 @@ public class NotificationPutContentParamsTest : TestBase
                                     {
                                         Type = Models::ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -590,6 +594,7 @@ public class NotificationPutContentParamsTest : TestBase
                                     {
                                         Type = Models::ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -729,6 +734,7 @@ public class NotificationPutContentParamsTest : TestBase
                                     {
                                         Type = Models::ElementalTextContentType.String,
                                         AltText = "alt_text",
+                                        BackgroundColor = "background_color",
                                         Bold = true,
                                         Color = "color",
                                         Content = "content",
@@ -850,6 +856,7 @@ public class ContentTest : TestBase
                         {
                             Type = Models::ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -918,6 +925,7 @@ public class ContentTest : TestBase
                     {
                         Type = Models::ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -998,6 +1006,7 @@ public class ContentTest : TestBase
                         {
                             Type = Models::ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1077,6 +1086,7 @@ public class ContentTest : TestBase
                         {
                             Type = Models::ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1152,6 +1162,7 @@ public class ContentTest : TestBase
                     {
                         Type = Models::ElementalTextContentType.String,
                         AltText = "alt_text",
+                        BackgroundColor = "background_color",
                         Bold = true,
                         Color = "color",
                         Content = "content",
@@ -1232,6 +1243,7 @@ public class ContentTest : TestBase
                         {
                             Type = Models::ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",
@@ -1308,6 +1320,7 @@ public class ContentTest : TestBase
                         {
                             Type = Models::ElementalTextContentType.String,
                             AltText = "alt_text",
+                            BackgroundColor = "background_color",
                             Bold = true,
                             Color = "color",
                             Content = "content",

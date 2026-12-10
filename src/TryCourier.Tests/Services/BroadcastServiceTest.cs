@@ -119,6 +119,7 @@ public class BroadcastServiceTest : TestBase
                                 {
                                     Type = ElementalTextContentType.String,
                                     AltText = "alt_text",
+                                    BackgroundColor = "background_color",
                                     Bold = true,
                                     Color = "color",
                                     Content = "content",
