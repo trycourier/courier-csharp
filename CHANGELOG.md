@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.6.1](https://github.com/trycourier/courier-csharp/compare/v8.6.0...v8.6.1) (2026-12-11)
+
+
+### Documentation
+
+* **api:** describe Handlebars variables by content scope on Elemental fields ([#177](https://github.com/trycourier/courier-csharp/issues/177)) ([a9d9f9d](https://github.com/trycourier/courier-csharp/commit/a9d9f9deb1aec5192bc03600a0fad4fde9b91320))
+
 ## [8.6.0](https://github.com/trycourier/courier-csharp/compare/v8.5.2...v8.6.0) (2026-12-10)
 
 
