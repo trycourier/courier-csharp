@@ -48,7 +48,10 @@ public sealed record class ElementalContent : JsonModel
     /// Under `default`, `data` is spread onto the root, so `{{name}}` resolves and
     /// `{{data.name}}` renders as an empty string. Templates saved in Design Studio
     /// are `strict`. When omitted, the content is `default`. A write that replaces
-    /// a template's content resets it to `default` unless the request sends `scope` again.
+    /// a template's content resets it to `default` unless the request sends `scope`
+    /// again. Under `default`, the `tenant` namespace and built-in values such as
+    /// `{{recipient}}` aren't on the root either, so `{{tenant.name}}` renders empty.
+    /// Reach the tenant with `{{path "tenant.name"}}` there.
     /// </summary>
     public ApiEnum<string, Scope>? Scope
     {
@@ -122,7 +125,10 @@ class ElementalContentFromRaw : IFromRawJson<ElementalContent>
 /// `default`, `data` is spread onto the root, so `{{name}}` resolves and `{{data.name}}`
 /// renders as an empty string. Templates saved in Design Studio are `strict`. When
 /// omitted, the content is `default`. A write that replaces a template's content
-/// resets it to `default` unless the request sends `scope` again.
+/// resets it to `default` unless the request sends `scope` again. Under `default`,
+/// the `tenant` namespace and built-in values such as `{{recipient}}` aren't on the
+/// root either, so `{{tenant.name}}` renders empty. Reach the tenant with `{{path
+/// "tenant.name"}}` there.
 /// </summary>
 [JsonConverter(typeof(ScopeConverter))]
 public enum Scope
