@@ -63,7 +63,14 @@ public sealed record class ElementalActionNode : JsonModel
     }
 
     /// <summary>
-    /// The text content of the action shown to the user.
+    /// The text content of the action shown to the user. Supports Handlebars. How
+    /// a variable resolves depends on the content's `scope`. Under `strict`, which
+    /// every notification template uses, write `{{data.name}}`, `{{profile.email}}`,
+    /// `{{tenant.name}}`, or `{{$.item.name}}` inside a `loop`, because a bare `{{name}}`
+    /// renders as an empty string. Under `default`, which inline `message.content`
+    /// and tenant templates use when `scope` is left out, `{{name}}` reads the send's
+    /// `data` and `{{data.name}}` renders as an empty string. Block helpers such
+    /// as `{{#if ...}}` and partials work under both.
     /// </summary>
     public required string Content
     {
@@ -76,7 +83,8 @@ public sealed record class ElementalActionNode : JsonModel
     }
 
     /// <summary>
-    /// The target URL of the action.
+    /// The target URL of the action. Supports Handlebars, resolved the same way
+    /// as `content`.
     /// </summary>
     public required string Href
     {
@@ -321,7 +329,14 @@ class ElementalActionNodeFromRaw : IFromRawJson<ElementalActionNode>
 public sealed record class IntersectionMember1 : JsonModel
 {
     /// <summary>
-    /// The text content of the action shown to the user.
+    /// The text content of the action shown to the user. Supports Handlebars. How
+    /// a variable resolves depends on the content's `scope`. Under `strict`, which
+    /// every notification template uses, write `{{data.name}}`, `{{profile.email}}`,
+    /// `{{tenant.name}}`, or `{{$.item.name}}` inside a `loop`, because a bare `{{name}}`
+    /// renders as an empty string. Under `default`, which inline `message.content`
+    /// and tenant templates use when `scope` is left out, `{{name}}` reads the send's
+    /// `data` and `{{data.name}}` renders as an empty string. Block helpers such
+    /// as `{{#if ...}}` and partials work under both.
     /// </summary>
     public required string Content
     {
@@ -334,7 +349,8 @@ public sealed record class IntersectionMember1 : JsonModel
     }
 
     /// <summary>
-    /// The target URL of the action.
+    /// The target URL of the action. Supports Handlebars, resolved the same way
+    /// as `content`.
     /// </summary>
     public required string Href
     {
