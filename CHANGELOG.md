@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.6.2](https://github.com/trycourier/courier-csharp/compare/v8.6.1...v8.6.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **api:** document the 409 when another save changed the draft [C-23367] ([#179](https://github.com/trycourier/courier-csharp/issues/179)) ([53e86c8](https://github.com/trycourier/courier-csharp/commit/53e86c8c18a28392f81db158393d47bfe25d542e))
+
 ## [8.6.1](https://github.com/trycourier/courier-csharp/compare/v8.6.0...v8.6.1) (2026-12-11)
 
 
