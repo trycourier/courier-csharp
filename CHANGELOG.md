@@ -1,5 +1,13 @@
 # Changelog
 
+## [8.6.3](https://github.com/trycourier/courier-csharp/compare/v8.6.2...v8.6.3) (2026-12-18)
+
+
+### Documentation
+
+* **api:** list GPT-6.3 Astra in JourneyAINode model ids [C-23640] ([#181](https://github.com/trycourier/courier-csharp/issues/181)) ([c985265](https://github.com/trycourier/courier-csharp/commit/c9852652b3339a7f4ef8a94f55650804f708cb5a))
+* fix namespace and member names in AGENTS.md ([#183](https://github.com/trycourier/courier-csharp/issues/183)) ([5bb8b5c](https://github.com/trycourier/courier-csharp/commit/5bb8b5cefdeb9ea0d8ce384ea1e008a784bbac0c))
+
 ## [8.6.2](https://github.com/trycourier/courier-csharp/compare/v8.6.1...v8.6.2) (2026-12-15)
 
 
