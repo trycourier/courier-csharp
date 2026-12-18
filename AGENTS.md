@@ -5,7 +5,7 @@ Courier is a notifications API for sending messages across email, SMS, push, in-
 ## Setup
 
 ```csharp
-using Courier;
+using TryCourier;
 
 CourierClient client = new(); // reads COURIER_API_KEY from env
 ```
@@ -13,9 +13,11 @@ CourierClient client = new(); // reads COURIER_API_KEY from env
 ## Core pattern
 
 ```csharp
-using Courier.Models;
-using Courier.Models.Send;
+using System;
+using System.Collections.Generic;
 using System.Text.Json;
+using TryCourier.Models;
+using TryCourier.Models.Send;
 
 var response = await client.Send.Message(new SendMessageParams
 {
@@ -30,7 +32,7 @@ var response = await client.Send.Message(new SendMessageParams
     },
 });
 
-Console.WriteLine(response.RequestId);
+Console.WriteLine(response.RequestID);
 ```
 
 ## Key rules
@@ -38,19 +40,19 @@ Console.WriteLine(response.RequestId);
 - Use `routing.method: "single"` (fallback chain) unless the user explicitly asks for parallel delivery (`"all"`).
 - Use `client.Profiles.Create()` for partial profile updates (it merges). Use `client.Profiles.Replace()` only when fully replacing all profile data.
 - Test and production use different API keys from the same workspace. Always confirm which environment before sending.
-- For transactional sends (OTP, orders, billing), pass an `Idempotency-Key` header to prevent duplicates.
+- For transactional sends (OTP, orders, billing), set `IdempotencyKey` on `SendMessageParams` (sent as the `Idempotency-Key` header) to prevent duplicates.
 - Bulk sends are a 3-step flow: `client.Bulk.CreateJob()` → `client.Bulk.AddUsers()` → `client.Bulk.RunJob()`.
-- `RequestId` from a single-recipient send doubles as the `message_id`. For multi-recipient sends, each recipient gets a unique `message_id`.
+- `RequestID` from a single-recipient send doubles as the `message_id`. For multi-recipient sends, each recipient gets a unique `message_id`.
 - All service methods return `Task<T>` and should be awaited.
 
 ## Concepts
 
 - `Template` — notification template ID from the Courier dashboard
-- `Routing.Method` — `"single"` = try channels in order until one succeeds; `"all"` = send on every channel simultaneously
-- `TenantId` — multi-tenant context; affects brand and preference defaults for the message
-- `ListId` — send to all subscribers of a named list
+- `Routing.Method` — `Method.Single` (`"single"`) = try channels in order until one succeeds; `Method.All` (`"all"`) = send on every channel simultaneously
+- `TenantID` (on `UserRecipient`, or `Message.Context`) — multi-tenant context; affects brand and preference defaults for the message
+- `ListID` (on `ListRecipient`) — send to all subscribers of a named list
 - `UserRecipient` — registered user whose profile has channel addresses
-- Ad-hoc recipients: pass email or phone directly in the `To` field (no stored profile needed)
+- Ad-hoc recipients: set `Email` or `PhoneNumber` on the `UserRecipient` in `To` (no stored profile needed)
 
 ## More context
 
