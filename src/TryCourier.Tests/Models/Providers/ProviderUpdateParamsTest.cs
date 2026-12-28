@@ -14,22 +14,22 @@ public class ProviderUpdateParamsTest : TestBase
         {
             ID = "id",
             Provider = "sendgrid",
-            Alias = "alias",
+            Alias = "sendgrid-marketing",
             Settings = new Dictionary<string, JsonElement>()
             {
                 { "api_key", JsonSerializer.SerializeToElement("bar") },
             },
-            Title = "Production SendGrid",
+            Title = "title",
         };
 
         string expectedID = "id";
         string expectedProvider = "sendgrid";
-        string expectedAlias = "alias";
+        string expectedAlias = "sendgrid-marketing";
         Dictionary<string, JsonElement> expectedSettings = new()
         {
             { "api_key", JsonSerializer.SerializeToElement("bar") },
         };
-        string expectedTitle = "Production SendGrid";
+        string expectedTitle = "title";
 
         Assert.Equal(expectedID, parameters.ID);
         Assert.Equal(expectedProvider, parameters.Provider);
@@ -97,12 +97,12 @@ public class ProviderUpdateParamsTest : TestBase
         {
             ID = "id",
             Provider = "sendgrid",
-            Alias = "alias",
+            Alias = "sendgrid-marketing",
             Settings = new Dictionary<string, JsonElement>()
             {
                 { "api_key", JsonSerializer.SerializeToElement("bar") },
             },
-            Title = "Production SendGrid",
+            Title = "title",
         };
 
         ProviderUpdateParams copied = new(parameters);

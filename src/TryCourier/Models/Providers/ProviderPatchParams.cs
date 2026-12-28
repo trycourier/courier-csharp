@@ -15,8 +15,8 @@ namespace TryCourier.Models.Providers;
 /// <summary>
 /// Applies JSON Patch (RFC 6902) operations to a provider configuration and keeps
 /// every field the operations don't touch. Paths address the provider as it is returned:
-/// /title, /alias and /settings/&lt;key&gt;. The operations apply in order, and
-/// if one fails, nothing is saved.
+/// /alias and /settings/&lt;key&gt;. The operations apply in order, and if one fails,
+/// nothing is saved.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
@@ -34,11 +34,11 @@ public record class ProviderPatchParams : ParamsBase
 
     /// <summary>
     /// Operations to apply, in order. Paths address the provider as it is returned:
-    /// `/title`, `/alias`, `/provider`, and `/settings/&lt;key&gt;` with the snake_case
-    /// setting keys, including nested paths such as `/settings/rate_limit/rate`.
-    /// If any operation fails, for example a `test`, nothing is saved and the request
-    /// returns a 400. The result can't change `provider`, remove `title`, or add
-    /// other top-level fields. Removing `/alias` clears it.
+    /// `/alias`, `/provider`, and `/settings/&lt;key&gt;` with the snake_case setting
+    /// keys, including nested paths such as `/settings/rate_limit/rate`. If any
+    /// operation fails, for example a `test`, nothing is saved and the request returns
+    /// a 400. The result can't change `provider` or add other top-level fields. Removing
+    /// `/alias` clears it.
     /// </summary>
     public required IReadOnlyList<Patch> Patch
     {
