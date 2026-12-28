@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.6.5](https://github.com/trycourier/courier-csharp/compare/v8.6.4...v8.6.5) (2026-12-28)
+
+
+### Documentation
+
+* **api:** remove the provider title from the API reference ([#186](https://github.com/trycourier/courier-csharp/issues/186)) ([2e9efb1](https://github.com/trycourier/courier-csharp/commit/2e9efb1fd40217747b700aa383fbb4216f38f46c))
+
 ## [8.6.4](https://github.com/trycourier/courier-csharp/compare/v8.6.3...v8.6.4) (2026-12-28)
 
 
