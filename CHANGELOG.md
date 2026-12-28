@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.6.4](https://github.com/trycourier/courier-csharp/compare/v8.6.3...v8.6.4) (2026-12-28)
+
+
+### Chores
+
+* **api:** regenerate SDK ([#184](https://github.com/trycourier/courier-csharp/issues/184)) ([6608c6e](https://github.com/trycourier/courier-csharp/commit/6608c6ec60ed801e6ab1fb9ce476c91740403541))
+
 ## [8.6.3](https://github.com/trycourier/courier-csharp/compare/v8.6.2...v8.6.3) (2026-12-18)
 
 
