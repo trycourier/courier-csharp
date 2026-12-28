@@ -14,23 +14,23 @@ public class ProviderCreateParamsTest : TestBase
         var parameters = new ProviderCreateParams
         {
             Provider = "sendgrid",
-            Alias = "alias",
+            Alias = "sendgrid-marketing",
             Settings = new Dictionary<string, JsonElement>()
             {
                 { "api_key", JsonSerializer.SerializeToElement("bar") },
             },
-            Title = "Production SendGrid",
+            Title = "title",
             IdempotencyKey = "order-ORD-456-user-123",
             XIdempotencyExpiration = "604800",
         };
 
         string expectedProvider = "sendgrid";
-        string expectedAlias = "alias";
+        string expectedAlias = "sendgrid-marketing";
         Dictionary<string, JsonElement> expectedSettings = new()
         {
             { "api_key", JsonSerializer.SerializeToElement("bar") },
         };
-        string expectedTitle = "Production SendGrid";
+        string expectedTitle = "title";
         string expectedIdempotencyKey = "order-ORD-456-user-123";
         string expectedXIdempotencyExpiration = "604800";
 
@@ -129,12 +129,12 @@ public class ProviderCreateParamsTest : TestBase
         var parameters = new ProviderCreateParams
         {
             Provider = "sendgrid",
-            Alias = "alias",
+            Alias = "sendgrid-marketing",
             Settings = new Dictionary<string, JsonElement>()
             {
                 { "api_key", JsonSerializer.SerializeToElement("bar") },
             },
-            Title = "Production SendGrid",
+            Title = "title",
             IdempotencyKey = "order-ORD-456-user-123",
             XIdempotencyExpiration = "604800",
         };

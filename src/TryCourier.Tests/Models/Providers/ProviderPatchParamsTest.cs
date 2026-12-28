@@ -20,9 +20,9 @@ public class ProviderPatchParamsTest : TestBase
                 new()
                 {
                     Op = Op.Replace,
-                    Path = "/title",
+                    Path = "/alias",
                     From = "from",
-                    Value = JsonSerializer.SerializeToElement("Production SendGrid"),
+                    Value = JsonSerializer.SerializeToElement("sendgrid-marketing"),
                 },
                 new()
                 {
@@ -40,9 +40,9 @@ public class ProviderPatchParamsTest : TestBase
             new()
             {
                 Op = Op.Replace,
-                Path = "/title",
+                Path = "/alias",
                 From = "from",
-                Value = JsonSerializer.SerializeToElement("Production SendGrid"),
+                Value = JsonSerializer.SerializeToElement("sendgrid-marketing"),
             },
             new()
             {
@@ -72,9 +72,9 @@ public class ProviderPatchParamsTest : TestBase
                 new()
                 {
                     Op = Op.Replace,
-                    Path = "/title",
+                    Path = "/alias",
                     From = "from",
-                    Value = JsonSerializer.SerializeToElement("Production SendGrid"),
+                    Value = JsonSerializer.SerializeToElement("sendgrid-marketing"),
                 },
                 new()
                 {
@@ -102,9 +102,9 @@ public class ProviderPatchParamsTest : TestBase
                 new()
                 {
                     Op = Op.Replace,
-                    Path = "/title",
+                    Path = "/alias",
                     From = "from",
-                    Value = JsonSerializer.SerializeToElement("Production SendGrid"),
+                    Value = JsonSerializer.SerializeToElement("sendgrid-marketing"),
                 },
                 new()
                 {

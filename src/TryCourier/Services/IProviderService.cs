@@ -43,7 +43,7 @@ public interface IProviderService
 
     /// <summary>
     /// Returns one configured provider by id, including its channel, provider key,
-    /// alias, title, and current settings.
+    /// alias, and current settings.
     /// </summary>
     Task<Provider> Retrieve(
         ProviderRetrieveParams parameters,
@@ -102,8 +102,8 @@ public interface IProviderService
     /// <summary>
     /// Applies JSON Patch (RFC 6902) operations to a provider configuration and keeps
     /// every field the operations don't touch. Paths address the provider as it is
-    /// returned: /title, /alias and /settings/&lt;key&gt;. The operations apply in
-    /// order, and if one fails, nothing is saved.
+    /// returned: /alias and /settings/&lt;key&gt;. The operations apply in order, and
+    /// if one fails, nothing is saved.
     /// </summary>
     Task<Provider> Patch(
         ProviderPatchParams parameters,
